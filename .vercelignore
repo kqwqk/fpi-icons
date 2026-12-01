@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.log
+raw-svg/
+packages/*/dist/
+packages/static/svg/
+packages/static/manifest.json
+site/dist/
+site/public/data/
+tools/preview-sheet.html
+coverage/
