@@ -21,8 +21,8 @@ export function SetsPage({ catalog, lang, onOpenSet, onSelectIcon }: SetsPagePro
 
   return (
     <main>
-      <div className="fpi-article-header">
-        <h1>{t.sets.title}</h1>
+      <div className="fpi-page-head">
+        <h1 className="fpi-page-title">{t.sets.title}</h1>
       </div>
 
       <div className="fpi-sets-grid">

@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
-import { Button, ContextMenu, SearchField, Slider, Toolbar, ToolbarTitle } from 'glisse';
+import { Button, ContextMenu, SearchField } from 'glisse';
 import { getCopy } from '../i18n';
 import type { CatalogData, IconItem, Lang } from '../types';
 import { buildSvgString, downloadSvgFile } from '../utils/svg';
@@ -15,20 +15,9 @@ interface IconsBrowserProps {
   selectedSet: string | null;
   onSetChange: (setId: string | null) => void;
   previewColor: string;
-  onPreviewColorChange: (color: string) => void;
   previewSize: number;
-  onPreviewSizeChange: (size: number) => void;
   onSelectIcon: (icon: IconItem) => void;
 }
-
-const COLOR_PRESETS = [
-  { id: 'ink', value: 'currentColor', swatch: '#0a0a0a' },
-  { id: 'blue', value: '#0088FF', swatch: '#0088FF' },
-  { id: 'emerald', value: '#34C759', swatch: '#34C759' },
-  { id: 'teal', value: '#0D9488', swatch: '#0D9488' },
-  { id: 'amber', value: '#F59E0B', swatch: '#F59E0B' },
-  { id: 'violet', value: '#AF52DE', swatch: '#AF52DE' },
-];
 
 export function IconsBrowser({
   catalog,
@@ -40,9 +29,7 @@ export function IconsBrowser({
   selectedSet,
   onSetChange,
   previewColor,
-  onPreviewColorChange,
   previewSize,
-  onPreviewSizeChange,
   onSelectIcon,
 }: IconsBrowserProps) {
   const t = getCopy(lang);
@@ -94,59 +81,19 @@ export function IconsBrowser({
     onSetChange(null);
   }
 
-  const hasFilters = Boolean(query || selectedCategory || selectedSet);
-
   return (
     <div>
-      <div className="fpi-browser-toolbar-wrap" data-glisse-backdrop="true">
-        <Toolbar
-          aria-label="Icons Toolbar"
-          items={[
-            <ToolbarTitle key="title" title={activeTitle} subtitle={`${filtered.length}`} />,
-            'spacer',
-            <SearchField
-              key="search"
-              ref={searchRef}
-              size="sm"
-              placeholder={t.browser.searchPlaceholder}
-              value={query}
-              onValueChange={onQueryChange}
-              style={{ minWidth: 220 }}
-            />,
-            hasFilters ? (
-              <Button key="reset" size="sm" variant="glass" onClick={resetAllFilters}>
-                {t.browser.resetFilters}
-              </Button>
-            ) : null,
-          ]}
+      <div className="fpi-page-head">
+        <h1 className="fpi-page-title">{activeTitle}</h1>
+        <SearchField
+          ref={searchRef}
+          size="md"
+          placeholder=""
+          aria-label={t.browser.searchPlaceholder}
+          value={query}
+          onValueChange={onQueryChange}
+          className="fpi-page-search"
         />
-      </div>
-
-      <div className="fpi-browser-controls">
-        <div className="fpi-swatches">
-          {COLOR_PRESETS.map((c) => (
-            <button
-              key={c.id}
-              className={`fpi-swatch ${previewColor === c.value ? 'active' : ''}`}
-              style={{ background: c.swatch }}
-              aria-label={c.id}
-              onClick={() => onPreviewColorChange(c.value)}
-            />
-          ))}
-        </div>
-
-        <div className="fpi-control-group">
-          <div className="fpi-slider-wrap">
-            <Slider
-              min={16}
-              max={48}
-              value={previewSize}
-              onValueChange={onPreviewSizeChange}
-              aria-label="Icon size"
-            />
-          </div>
-          <span className="mono">{previewSize}px</span>
-        </div>
       </div>
 
       {filtered.length === 0 ? (

@@ -1,12 +1,25 @@
-import { Button, Glass, SidebarTrigger, useSidebar } from 'glisse';
+import { Button, Glass, SidebarTrigger, Slider, useSidebar } from 'glisse';
 import { getCopy } from '../i18n';
 import type { Lang, PageTab, Theme } from '../types';
+
+const COLOR_PRESETS = [
+  { id: 'ink', value: 'currentColor', swatch: 'var(--fg)' },
+  { id: 'blue', value: '#0088FF', swatch: '#0088FF' },
+  { id: 'emerald', value: '#34C759', swatch: '#34C759' },
+  { id: 'teal', value: '#0D9488', swatch: '#0D9488' },
+  { id: 'amber', value: '#F59E0B', swatch: '#F59E0B' },
+  { id: 'violet', value: '#AF52DE', swatch: '#AF52DE' },
+];
 
 interface TopUtilityBarProps {
   lang: Lang;
   theme: Theme;
   tab: PageTab;
   selectedLabel?: string;
+  previewColor: string;
+  onPreviewColorChange: (color: string) => void;
+  previewSize: number;
+  onPreviewSizeChange: (size: number) => void;
   onToggleLang: () => void;
   onToggleTheme: () => void;
   onGoHome: () => void;
@@ -17,6 +30,10 @@ export function TopUtilityBar({
   theme,
   tab,
   selectedLabel,
+  previewColor,
+  onPreviewColorChange,
+  previewSize,
+  onPreviewSizeChange,
   onToggleLang,
   onToggleTheme,
   onGoHome,
@@ -44,13 +61,42 @@ export function TopUtilityBar({
         <div className={showTrigger ? '' : 'site-bar-trigger-hidden'}>
           <SidebarTrigger size="sm" aria-label={t.nav.toggleSidebar} />
         </div>
-        {showTrigger && (
-          <Glass className="fpi-utility-capsule">
-            <Button size="sm" variant="glass" onClick={onGoHome}>
-              {t.brand}
-            </Button>
-            <span className="fpi-capsule-pill">{currentLabel}</span>
-          </Glass>
+        {tab === 'icons' ? (
+          <div className="fpi-topbar-controls">
+            <div className="fpi-swatches">
+              {COLOR_PRESETS.map((c) => (
+                <button
+                  key={c.id}
+                  className={`fpi-swatch ${previewColor === c.value ? 'active' : ''}`}
+                  style={{ background: c.swatch }}
+                  aria-label={c.id}
+                  onClick={() => onPreviewColorChange(c.value)}
+                />
+              ))}
+            </div>
+
+            <div className="fpi-control-group">
+              <div className="fpi-slider-wrap">
+                <Slider
+                  min={16}
+                  max={48}
+                  value={previewSize}
+                  onValueChange={onPreviewSizeChange}
+                  aria-label="Icon size"
+                />
+              </div>
+              <span className="mono">{previewSize}px</span>
+            </div>
+          </div>
+        ) : (
+          showTrigger && (
+            <Glass className="fpi-utility-capsule">
+              <Button size="sm" variant="glass" onClick={onGoHome}>
+                {t.brand}
+              </Button>
+              <span className="fpi-capsule-pill">{currentLabel}</span>
+            </Glass>
+          )
         )}
       </div>
 

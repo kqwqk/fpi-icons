@@ -160,12 +160,16 @@ export function App() {
           theme={theme}
           tab={tab}
           selectedLabel={activeFilterLabel}
+          previewColor={previewColor}
+          onPreviewColorChange={setPreviewColor}
+          previewSize={previewSize}
+          onPreviewSizeChange={setPreviewSize}
           onToggleLang={() => setLang((l) => (l === 'zh' ? 'en' : 'zh'))}
           onToggleTheme={() => setTheme((th) => (th === 'light' ? 'dark' : 'light'))}
           onGoHome={() => handleNavigate('home')}
         />
 
-        <div className={`fpi-main ${tab === 'icons' ? 'wide' : ''}`}>
+        <div className={`fpi-main ${tab === 'icons' || tab === 'sets' ? 'wide' : ''}`}>
           {tab === 'home' && (
             <HomePage
               catalog={catalog}
@@ -186,9 +190,7 @@ export function App() {
               selectedSet={selectedSet}
               onSetChange={setSelectedSet}
               previewColor={previewColor}
-              onPreviewColorChange={setPreviewColor}
               previewSize={previewSize}
-              onPreviewSizeChange={setPreviewSize}
               onSelectIcon={(ic) => setActiveIconSlug(ic.slug)}
             />
           )}
