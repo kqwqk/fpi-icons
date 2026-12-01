@@ -20,7 +20,8 @@
       "九宫格"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -44,7 +45,8 @@
       "notification"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -70,7 +72,8 @@
       "label"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -95,7 +98,8 @@
       "office"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -119,7 +123,8 @@
       "announce"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -141,7 +146,8 @@
       "schedule"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -161,7 +167,8 @@
       "photo"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -187,7 +194,8 @@
       "file"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -210,7 +218,8 @@
       "tick"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -237,7 +246,8 @@
       "tick"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -263,7 +273,8 @@
       "broom"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -285,7 +296,8 @@
       "hour"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -309,7 +321,8 @@
       "schedule"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -331,7 +344,8 @@
       "cross"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -356,7 +370,8 @@
       "dismiss"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -377,7 +392,8 @@
       "directory"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -397,7 +413,8 @@
       "save"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -419,7 +436,8 @@
       "write"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -443,7 +461,8 @@
       "preview"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -468,7 +487,8 @@
       "hidden"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -491,7 +511,8 @@
       "media"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -513,7 +534,8 @@
       "sheet"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -538,7 +560,8 @@
       "page"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -559,7 +582,8 @@
       "funnel"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -582,7 +606,8 @@
       "auth"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -602,7 +627,8 @@
       "directory"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -624,7 +650,8 @@
       "support"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -670,7 +697,8 @@
       "gallery"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -692,7 +720,8 @@
       "about"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -715,7 +744,8 @@
       "feedback"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -741,7 +771,8 @@
       "permit"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -763,7 +794,8 @@
       "items"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -785,7 +817,8 @@
       "remove"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -810,7 +843,8 @@
       "移除"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -836,7 +870,8 @@
       "pending"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -856,7 +891,8 @@
       "misc"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -877,7 +913,8 @@
       "media"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -901,7 +938,8 @@
       "media"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -928,7 +966,8 @@
       "telephone"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -954,7 +993,8 @@
       "phone-off"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -976,7 +1016,8 @@
       "start"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1000,7 +1041,8 @@
       "media"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1023,7 +1065,8 @@
       "zoom-in"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1049,7 +1092,8 @@
       "add"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1073,7 +1117,8 @@
       "selected"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1097,7 +1142,8 @@
       "空心圆"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1119,7 +1165,8 @@
       "sync"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1145,7 +1192,8 @@
       "plan"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1169,7 +1217,8 @@
       "表单"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1190,7 +1239,8 @@
       "backward"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1213,7 +1263,8 @@
       "crop"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1281,7 +1332,8 @@
       "export"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1307,7 +1359,8 @@
       "expand"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1329,7 +1382,8 @@
       "order"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1350,7 +1404,8 @@
       "favorite"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1374,7 +1429,8 @@
       "favorite"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1395,7 +1451,8 @@
       "media"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1419,7 +1476,8 @@
       "media"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1440,7 +1498,8 @@
       "grid"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1465,7 +1524,8 @@
       "todo"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1487,7 +1547,8 @@
       "skin"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1508,7 +1569,8 @@
       "remove"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1529,7 +1591,8 @@
       "cloud-upload"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1554,7 +1617,8 @@
       "avatar"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1578,7 +1642,8 @@
       "record"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1602,7 +1667,8 @@
       "media"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1627,7 +1693,8 @@
       "conference"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
