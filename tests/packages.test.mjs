@@ -133,7 +133,7 @@ describe('FPI Icons packages', async () => {
 
   it('maintains /line subpath export parity and stroke rendering across packages', async () => {
     const lineMetaIcons = metaIcons.filter((i) => Array.isArray(i.styles) && i.styles.includes('line'));
-    expect(lineMetaIcons.length).toBe(160);
+    expect(lineMetaIcons.length).toBe(208);
 
     const coreLine = await import('../packages/core/dist/line/index.js');
     const reactLine = await import('../packages/react/dist/line/index.js');
@@ -172,6 +172,10 @@ describe('FPI Icons packages', async () => {
     const reactCrosshairLine = renderToStaticMarkup(React.createElement(reactLine.Crosshair, { size: 24 }));
     expect(reactCrosshairLine).toContain('stroke="currentColor"');
     expect(coreLine.FlameHazard).toBeDefined();
+
+    const reactVocsLine = renderToStaticMarkup(React.createElement(reactLine.Vocs, { size: 24 }));
+    expect(reactVocsLine).toContain('stroke="currentColor"');
+    expect(coreLine.Wildlife).toBeDefined();
 
     const reactCustomLine = renderToStaticMarkup(
       React.createElement(reactLine.Wind, { size: 28, color: '#0088FF', strokeWidth: 2, title: 'Wind' }),

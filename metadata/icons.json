@@ -5741,7 +5741,8 @@
       "大气"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5767,7 +5768,8 @@
       "监测"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5819,7 +5821,8 @@
       "acoustic"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5844,7 +5847,8 @@
       "烟雾"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5869,7 +5873,8 @@
       "燃烧"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5892,7 +5897,8 @@
       "CO2"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5918,7 +5924,8 @@
       "站点"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5943,7 +5950,8 @@
       "排烟"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5968,7 +5976,8 @@
       "排放"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5994,7 +6003,8 @@
       "sensor"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6048,7 +6058,8 @@
       "scrubber"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6073,7 +6084,8 @@
       "绿叶"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6100,7 +6112,8 @@
       "emission"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6125,7 +6138,8 @@
       "降尘"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6151,7 +6165,8 @@
       "移动"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6175,7 +6190,8 @@
       "能源"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6198,7 +6214,8 @@
       "db"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6226,7 +6243,8 @@
       "excavator"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6251,7 +6269,8 @@
       "站点"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6279,7 +6298,8 @@
       "vehicle"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6305,7 +6325,8 @@
       "chimney"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6332,7 +6353,8 @@
       "dust"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6358,7 +6380,8 @@
       "ozone"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6383,7 +6406,8 @@
       "粉尘"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6409,7 +6433,8 @@
       "polluter"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6435,7 +6460,8 @@
       "coating"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6457,7 +6483,8 @@
       "vapor"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6482,7 +6509,8 @@
       "排放"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6506,7 +6534,8 @@
       "声环境"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6529,7 +6558,8 @@
       "organic"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6554,7 +6584,8 @@
       "修复"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6579,7 +6610,8 @@
       "farm"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6605,7 +6637,8 @@
       "agriculture"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6655,7 +6688,8 @@
       "绿水青山"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6678,7 +6712,8 @@
       "fish"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6724,7 +6759,8 @@
       "farm"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6749,7 +6785,8 @@
       "ranch"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6771,7 +6808,8 @@
       "marine"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6797,7 +6835,8 @@
       "保护区"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6822,7 +6861,8 @@
       "livestock"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6844,7 +6884,8 @@
       "crop"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6870,7 +6911,8 @@
       "landscape"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6892,7 +6934,8 @@
       "land"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6914,7 +6957,8 @@
       "grain"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6938,7 +6982,8 @@
       "茶山"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6961,7 +7006,8 @@
       "crop"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6988,7 +7034,8 @@
       "leaf"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7012,7 +7059,8 @@
       "paw"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
