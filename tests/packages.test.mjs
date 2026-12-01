@@ -130,4 +130,72 @@ describe('FPI Icons packages', async () => {
     expect(catalog.total).toBe(metaIcons.length);
     expect(catalog.icons.length).toBe(metaIcons.length);
   });
+
+  it('maintains /line subpath export parity and stroke rendering across packages', async () => {
+    const lineMetaIcons = metaIcons.filter((i) => Array.isArray(i.styles) && i.styles.includes('line'));
+    expect(lineMetaIcons.length).toBe(37);
+
+    const coreLine = await import('../packages/core/dist/line/index.js');
+    const reactLine = await import('../packages/react/dist/line/index.js');
+    const reactLineCjs = require('../packages/react/dist/line/index.cjs');
+    const vueLine = await import('../packages/vue/dist/line/index.js');
+
+    const staticLineDir = path.join(ROOT, 'packages', 'static', 'svg', 'line');
+    const staticLineFiles = fs.readdirSync(staticLineDir).filter((f) => f.endsWith('.svg'));
+    expect(staticLineFiles.length).toBe(lineMetaIcons.length);
+    expect(Object.keys(coreLine.icons).length).toBe(lineMetaIcons.length);
+
+    for (const icon of lineMetaIcons) {
+      expect(coreLine.icons[icon.slug]).toBeDefined();
+      expect(coreLine[icon.componentName]).toBeDefined();
+      expect(reactLine[icon.componentName]).toBeDefined();
+      expect(reactLineCjs[icon.componentName]).toBeDefined();
+      expect(vueLine[icon.componentName]).toBeDefined();
+      expect(fs.existsSync(path.join(staticLineDir, `${icon.slug}.svg`))).toBe(true);
+    }
+
+    const coreLineHtml = coreLine.renderIconToString(coreLine.Sunny, { size: 32, strokeWidth: 2 });
+    expect(coreLineHtml).toContain('fill="none"');
+    expect(coreLineHtml).toContain('stroke="currentColor"');
+    expect(coreLineHtml).toContain('stroke-width="2"');
+    expect(coreLineHtml).toContain('stroke-linecap="round"');
+
+    const reactDefaultLine = renderToStaticMarkup(React.createElement(reactLine.Sunny));
+    expect(reactDefaultLine).toContain('fill="none"');
+    expect(reactDefaultLine).toContain('stroke="currentColor"');
+    expect(reactDefaultLine).toContain('stroke-width="2.5"');
+
+    const reactCustomLine = renderToStaticMarkup(
+      React.createElement(reactLine.Wind, { size: 28, color: '#0088FF', strokeWidth: 2, title: 'Wind' }),
+    );
+    expect(reactCustomLine).toContain('stroke="#0088FF"');
+    expect(reactCustomLine).toContain('stroke-width="2"');
+    expect(reactCustomLine).toContain('<title>Wind</title>');
+
+    const vueApp = createSSRApp({
+      render() {
+        return h(vueLine.Sunny, { size: 24, strokeWidth: 2 });
+      },
+    });
+    const vueHtml = await renderVueToString(vueApp);
+    expect(vueHtml).toContain('fill="none"');
+    expect(vueHtml).toContain('stroke-width="2"');
+
+    const doc = globalThis.document;
+    const el = doc.createElement('fpi-icon');
+    el.setAttribute('name', 'sunny');
+    el.setAttribute('style', 'line');
+    el.setAttribute('stroke-width', '2');
+    doc.body.appendChild(el);
+    expect(el.innerHTML).toContain('fill="none"');
+    expect(el.innerHTML).toContain('stroke-width="2"');
+
+    const catalog = JSON.parse(
+      fs.readFileSync(path.join(ROOT, 'site', 'public', 'data', 'index.json'), 'utf8'),
+    );
+    expect(catalog.lineTotal).toBe(lineMetaIcons.length);
+    const catalogSunny = catalog.icons.find((i) => i.slug === 'sunny');
+    expect(catalogSunny.styles).toEqual(['fill', 'line']);
+    expect(typeof catalogSunny.lineBody).toBe('string');
+  });
 });

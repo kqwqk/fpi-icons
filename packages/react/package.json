@@ -17,6 +17,11 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
+    },
+    "./line": {
+      "types": "./dist/line/index.d.ts",
+      "import": "./dist/line/index.js",
+      "require": "./dist/line/index.cjs"
     }
   },
   "sideEffects": false,

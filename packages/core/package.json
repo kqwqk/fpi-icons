@@ -16,6 +16,10 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
+    "./line": {
+      "types": "./dist/line/index.d.ts",
+      "import": "./dist/line/index.js"
+    },
     "./element": {
       "types": "./dist/element.d.ts",
       "import": "./dist/element.js"
@@ -23,6 +27,10 @@
     "./icons/*": {
       "types": "./dist/icons/*.d.ts",
       "import": "./dist/icons/*.js"
+    },
+    "./line/icons/*": {
+      "types": "./dist/line/icons/*.d.ts",
+      "import": "./dist/line/icons/*.js"
     }
   },
   "sideEffects": [

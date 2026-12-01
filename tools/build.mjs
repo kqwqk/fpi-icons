@@ -6,6 +6,7 @@ import esbuild from 'esbuild';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const FILL_DIR = path.join(ROOT, 'icons', 'fill');
+const LINE_DIR = path.join(ROOT, 'icons', 'line');
 const META_DIR = path.join(ROOT, 'metadata');
 const PKG_DIR = path.join(ROOT, 'packages');
 const SITE_DATA_DIR = path.join(ROOT, 'site', 'public', 'data');
@@ -28,6 +29,13 @@ const ATTR_CAMEL = {
   'fill-rule': 'fillRule',
   'clip-rule': 'clipRule',
   'fill-opacity': 'fillOpacity',
+  'stroke-width': 'strokeWidth',
+  'stroke-linecap': 'strokeLinecap',
+  'stroke-linejoin': 'strokeLinejoin',
+  'stroke-dasharray': 'strokeDasharray',
+  'stroke-dashoffset': 'strokeDashoffset',
+  'stroke-miterlimit': 'strokeMiterlimit',
+  'stroke-opacity': 'strokeOpacity',
 };
 
 /**
@@ -63,60 +71,83 @@ function toReactAttrs(attrs) {
   return mapped;
 }
 
-function buildStatic(iconsData) {
+function buildStatic(iconsData, lineIconsData) {
   const dir = path.join(PKG_DIR, 'static');
   const svgOut = path.join(dir, 'svg');
+  const lineSvgOut = path.join(svgOut, 'line');
   ensureEmptyDir(svgOut);
+  fs.mkdirSync(lineSvgOut, { recursive: true });
+
+  const lineSet = new Set(lineIconsData.map((i) => i.slug));
 
   const manifest = {
     name: 'fpi-icons-static',
     version: VERSION,
     style: 'fill',
+    styles: lineIconsData.length > 0 ? ['fill', 'line'] : ['fill'],
     total: iconsData.length,
+    lineTotal: lineIconsData.length,
     icons: [],
   };
 
   for (const icon of iconsData) {
     const staticSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="currentColor">${icon.body}</svg>\n`;
     fs.writeFileSync(path.join(svgOut, `${icon.slug}.svg`), staticSvg, 'utf8');
-    manifest.icons.push({
+
+    const hasLine = lineSet.has(icon.slug);
+    const entry = {
       slug: icon.slug,
       componentName: icon.componentName,
       zh: icon.zh,
       en: icon.en,
       category: icon.category,
       sets: icon.sets,
+      styles: hasLine ? ['fill', 'line'] : ['fill'],
       file: `svg/${icon.slug}.svg`,
-    });
+    };
+    if (hasLine) {
+      entry.lineFile = `svg/line/${icon.slug}.svg`;
+    }
+    manifest.icons.push(entry);
+  }
+
+  for (const icon of lineIconsData) {
+    const lineSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${icon.lineBody}</svg>\n`;
+    fs.writeFileSync(path.join(lineSvgOut, `${icon.slug}.svg`), lineSvg, 'utf8');
   }
 
   fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n', 'utf8');
   fs.writeFileSync(
     path.join(dir, 'README.md'),
-    `# fpi-icons-static\n\nNormalized 32×32 monochrome (\`currentColor\`) static fill SVGs for **FPI Icons** (${iconsData.length} icons).\n\n\`\`\`html\n<img src="node_modules/fpi-icons-static/svg/aquaculture.svg" width="24" height="24" alt="Aquaculture" />\n\`\`\`\n`,
+    `# fpi-icons-static\n\nNormalized 32×32 monochrome (\`currentColor\`) static SVGs for **FPI Icons** (${iconsData.length} fill icons, ${lineIconsData.length} line icons).\n\n\`\`\`html\n<img src="node_modules/fpi-icons-static/svg/aquaculture.svg" width="24" height="24" alt="Aquaculture" />\n<img src="node_modules/fpi-icons-static/svg/line/aquaculture.svg" width="24" height="24" alt="Aquaculture" />\n\`\`\`\n`,
     'utf8',
   );
 }
 
-async function buildCore(iconsData) {
+async function buildCore(iconsData, lineIconsData) {
   const dir = path.join(PKG_DIR, 'core');
   const dist = path.join(dir, 'dist');
   const iconsDist = path.join(dist, 'icons');
+  const lineDist = path.join(dist, 'line');
+  const lineIconsDist = path.join(lineDist, 'icons');
   const cdnDist = path.join(dist, 'cdn');
   ensureEmptyDir(dist);
   fs.mkdirSync(iconsDist, { recursive: true });
+  fs.mkdirSync(lineIconsDist, { recursive: true });
   fs.mkdirSync(cdnDist, { recursive: true });
 
   const sharedTypes = `export interface IconData {
   readonly name: string;
   readonly componentName: string;
   readonly viewBox: string;
+  readonly style?: 'fill' | 'line';
   readonly body: string;
 }
 
 export interface CreateIconOptions {
   size?: number | string;
   color?: string;
+  strokeWidth?: number | string;
   className?: string;
   title?: string;
   attrs?: Record<string, string | number>;
@@ -128,6 +159,7 @@ export interface CreateIconOptions {
       name: icon.slug,
       componentName: icon.componentName,
       viewBox: '0 0 32 32',
+      style: 'fill',
       body: icon.body,
     };
     fs.writeFileSync(
@@ -135,8 +167,9 @@ export interface CreateIconOptions {
       `export const name = ${JSON.stringify(payload.name)};\n` +
         `export const componentName = ${JSON.stringify(payload.componentName)};\n` +
         `export const viewBox = ${JSON.stringify(payload.viewBox)};\n` +
+        `export const style = 'fill';\n` +
         `export const body = ${JSON.stringify(payload.body)};\n` +
-        `const icon = { name, componentName, viewBox, body };\n` +
+        `const icon = { name, componentName, viewBox, style, body };\n` +
         `export default icon;\n`,
       'utf8',
     );
@@ -145,8 +178,41 @@ export interface CreateIconOptions {
       `export declare const name: ${JSON.stringify(payload.name)};\n` +
         `export declare const componentName: ${JSON.stringify(payload.componentName)};\n` +
         `export declare const viewBox: "0 0 32 32";\n` +
+        `export declare const style: "fill";\n` +
         `export declare const body: string;\n` +
-        `declare const icon: {\n  readonly name: typeof name;\n  readonly componentName: typeof componentName;\n  readonly viewBox: typeof viewBox;\n  readonly body: typeof body;\n};\n` +
+        `declare const icon: {\n  readonly name: typeof name;\n  readonly componentName: typeof componentName;\n  readonly viewBox: typeof viewBox;\n  readonly style: typeof style;\n  readonly body: typeof body;\n};\n` +
+        `export default icon;\n`,
+      'utf8',
+    );
+  }
+
+  for (const icon of lineIconsData) {
+    const payload = {
+      name: icon.slug,
+      componentName: icon.componentName,
+      viewBox: '0 0 32 32',
+      style: 'line',
+      body: icon.lineBody,
+    };
+    fs.writeFileSync(
+      path.join(lineIconsDist, `${icon.slug}.js`),
+      `export const name = ${JSON.stringify(payload.name)};\n` +
+        `export const componentName = ${JSON.stringify(payload.componentName)};\n` +
+        `export const viewBox = ${JSON.stringify(payload.viewBox)};\n` +
+        `export const style = 'line';\n` +
+        `export const body = ${JSON.stringify(payload.body)};\n` +
+        `const icon = { name, componentName, viewBox, style, body };\n` +
+        `export default icon;\n`,
+      'utf8',
+    );
+    fs.writeFileSync(
+      path.join(lineIconsDist, `${icon.slug}.d.ts`),
+      `export declare const name: ${JSON.stringify(payload.name)};\n` +
+        `export declare const componentName: ${JSON.stringify(payload.componentName)};\n` +
+        `export declare const viewBox: "0 0 32 32";\n` +
+        `export declare const style: "line";\n` +
+        `export declare const body: string;\n` +
+        `declare const icon: {\n  readonly name: typeof name;\n  readonly componentName: typeof componentName;\n  readonly viewBox: typeof viewBox;\n  readonly style: typeof style;\n  readonly body: typeof body;\n};\n` +
         `export default icon;\n`,
       'utf8',
     );
@@ -161,14 +227,25 @@ export interface CreateIconOptions {
 }
 
 export function renderIconToString(icon, options = {}) {
-  const { size = 24, color = 'currentColor', className, title, attrs = {} } = options;
+  const { size = 24, color = 'currentColor', strokeWidth = 2.5, className, title, attrs = {} } = options;
+  const isLine = icon.style === 'line';
   const attrPairs = [
     ['xmlns', 'http://www.w3.org/2000/svg'],
     ['width', String(size)],
     ['height', String(size)],
     ['viewBox', icon.viewBox || '0 0 32 32'],
-    ['fill', color],
   ];
+  if (isLine) {
+    attrPairs.push(
+      ['fill', 'none'],
+      ['stroke', color],
+      ['stroke-width', String(strokeWidth)],
+      ['stroke-linecap', 'round'],
+      ['stroke-linejoin', 'round'],
+    );
+  } else {
+    attrPairs.push(['fill', color]);
+  }
   if (className) attrPairs.push(['class', className]);
   const hasLabel = Boolean(title || attrs['aria-label'] || attrs['aria-labelledby']);
   if (title) {
@@ -189,13 +266,22 @@ export function createIcon(icon, options = {}) {
   if (!doc) {
     throw new Error('createIcon requires a DOM document; use renderIconToString for SSR.');
   }
-  const { size = 24, color = 'currentColor', className, title, attrs = {} } = options;
+  const { size = 24, color = 'currentColor', strokeWidth = 2.5, className, title, attrs = {} } = options;
+  const isLine = icon.style === 'line';
   const svg = doc.createElementNS('http://www.w3.org/2000/svg', 'svg');
   svg.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
   svg.setAttribute('width', String(size));
   svg.setAttribute('height', String(size));
   svg.setAttribute('viewBox', icon.viewBox || '0 0 32 32');
-  svg.setAttribute('fill', color);
+  if (isLine) {
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', color);
+    svg.setAttribute('stroke-width', String(strokeWidth));
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+  } else {
+    svg.setAttribute('fill', color);
+  }
   if (className) svg.setAttribute('class', className);
   const hasLabel = Boolean(title || attrs['aria-label'] || attrs['aria-labelledby']);
   if (title) {
@@ -233,36 +319,89 @@ export function createIcon(icon, options = {}) {
     'utf8',
   );
 
+  const lineImports = lineIconsData
+    .map((i) => `import ${i.componentName} from './icons/${i.slug}.js';`)
+    .join('\n');
+  const lineExportNames = lineIconsData.map((i) => i.componentName).join(',\n  ');
+  const lineRegistryEntries = lineIconsData
+    .map((i) => `  ${JSON.stringify(i.slug)}: ${i.componentName},`)
+    .join('\n');
+
+  fs.writeFileSync(
+    path.join(lineDist, 'index.js'),
+    `export { createIcon, renderIconToString } from '../index.js';\n${lineImports}\n\nexport const icons = {\n${lineRegistryEntries}\n};\n\nexport {\n  ${lineExportNames}\n};\n`,
+    'utf8',
+  );
+
+  const lineDtsExports = lineIconsData
+    .map((i) => `export declare const ${i.componentName}: IconData;`)
+    .join('\n');
+
+  fs.writeFileSync(
+    path.join(lineDist, 'index.d.ts'),
+    `import type { IconData, CreateIconOptions } from '../index.js';\nexport type { IconData, CreateIconOptions };\nexport declare const icons: Record<string, IconData>;\nexport declare function createIcon(icon: IconData, options?: CreateIconOptions): SVGSVGElement;\nexport declare function renderIconToString(icon: IconData, options?: CreateIconOptions): string;\n${lineDtsExports}\n`,
+    'utf8',
+  );
+
   const elementSource = `import { icons, renderIconToString } from './index.js';
+import { icons as lineIcons } from './line/index.js';
 
 export class FpiIconElement extends HTMLElement {
   static get observedAttributes() {
-    return ['name', 'size', 'color', 'title'];
+    return ['name', 'style', 'variant', 'size', 'color', 'stroke-width', 'title'];
   }
 
   connectedCallback() {
+    const styleAttr = this.getAttribute('style');
+    if (styleAttr === 'line' || styleAttr === 'fill') {
+      this._iconStyle = styleAttr;
+    }
     this.render();
   }
 
-  attributeChangedCallback() {
+  attributeChangedCallback(name, _oldVal, newVal) {
+    if (name === 'style') {
+      if (newVal === 'line' || newVal === 'fill') {
+        this._iconStyle = newVal;
+        this.render();
+      }
+      return;
+    }
     this.render();
   }
 
   render() {
-    const name = this.getAttribute('name') || '';
-    const icon = icons[name];
-    if (!icon) {
-      this.innerHTML = '';
-      return;
+    if (this._rendering) return;
+    this._rendering = true;
+    try {
+      const name = this.getAttribute('name') || '';
+      const styleAttr = this.getAttribute('style');
+      const variantAttr = this.getAttribute('variant');
+      const resolvedStyle =
+        variantAttr === 'line' || variantAttr === 'fill'
+          ? variantAttr
+          : styleAttr === 'line' || styleAttr === 'fill'
+            ? styleAttr
+            : this._iconStyle || 'fill';
+      const icon = (resolvedStyle === 'line' ? lineIcons[name] : null) || icons[name];
+      if (!icon) {
+        this.innerHTML = '';
+        return;
+      }
+      const size = this.getAttribute('size') || 24;
+      const color = this.getAttribute('color') || 'currentColor';
+      const strokeWidth = this.getAttribute('stroke-width') || undefined;
+      const title = this.getAttribute('title') || undefined;
+      if (styleAttr !== 'line' && styleAttr !== 'fill') {
+        this.style.display = 'inline-flex';
+        this.style.alignItems = 'center';
+        this.style.justifyContent = 'center';
+        this.style.lineHeight = '0';
+      }
+      this.innerHTML = renderIconToString(icon, { size, color, strokeWidth, title });
+    } finally {
+      this._rendering = false;
     }
-    const size = this.getAttribute('size') || 24;
-    const color = this.getAttribute('color') || 'currentColor';
-    const title = this.getAttribute('title') || undefined;
-    this.style.display = 'inline-flex';
-    this.style.alignItems = 'center';
-    this.style.justifyContent = 'center';
-    this.style.lineHeight = '0';
-    this.innerHTML = renderIconToString(icon, { size, color, title });
   }
 }
 
@@ -293,25 +432,28 @@ defineFpiIcon();
 
   fs.writeFileSync(
     path.join(dir, 'README.md'),
-    `# fpi-icons\n\nCore JavaScript API and \`<fpi-icon>\` Web Component for **FPI Icons** (${iconsData.length} monochrome fill icons).\n\n\`\`\`js\nimport { createIcon, Aquaculture } from 'fpi-icons';\ndocument.body.append(createIcon(Aquaculture, { size: 24 }));\n\`\`\`\n`,
+    `# fpi-icons\n\nCore JavaScript API and \`<fpi-icon>\` Web Component for **FPI Icons** (${iconsData.length} fill icons, ${lineIconsData.length} line icons).\n\n\`\`\`js\nimport { createIcon, Aquaculture } from 'fpi-icons';\nimport { Aquaculture as AquacultureLine } from 'fpi-icons/line';\ndocument.body.append(createIcon(Aquaculture, { size: 24 }));\ndocument.body.append(createIcon(AquacultureLine, { size: 24, strokeWidth: 2 }));\n\`\`\`\n`,
     'utf8',
   );
 }
 
-async function buildReact(iconsData) {
+async function buildReact(iconsData, lineIconsData) {
   const dir = path.join(PKG_DIR, 'react');
   const dist = path.join(dir, 'dist');
+  const lineDist = path.join(dist, 'line');
   const tmpSrc = path.join(dir, '.tmp-src');
   ensureEmptyDir(dist);
+  fs.mkdirSync(lineDist, { recursive: true });
   ensureEmptyDir(tmpSrc);
 
   const helperCode = `import * as React from 'react';
 
-export function createReactIcon(displayName, elements) {
+export function createReactIcon(displayName, elements, style = 'fill') {
   const Icon = React.forwardRef(function FpiIcon(props, ref) {
     const {
       size = 24,
       color = 'currentColor',
+      strokeWidth = 2.5,
       title,
       children,
       ...rest
@@ -324,7 +466,17 @@ export function createReactIcon(displayName, elements) {
       width: size,
       height: size,
       viewBox: '0 0 32 32',
-      fill: color,
+      ...(style === 'line'
+        ? {
+            fill: 'none',
+            stroke: color,
+            strokeWidth,
+            strokeLinecap: 'round',
+            strokeLinejoin: 'round',
+          }
+        : {
+            fill: color,
+          }),
       ...(title ? { role: 'img' } : !hasLabel ? { 'aria-hidden': true } : {}),
       ...rest,
     };
@@ -346,19 +498,29 @@ export function createReactIcon(displayName, elements) {
 `;
   fs.writeFileSync(path.join(tmpSrc, 'createReactIcon.js'), helperCode, 'utf8');
 
-  const lines = [`import { createReactIcon } from './createReactIcon.js';`];
+  const fillLines = [`import { createReactIcon } from './createReactIcon.js';`];
   for (const icon of iconsData) {
     const els = icon.elements.map(([tag, attrs]) => [tag, toReactAttrs(attrs)]);
-    lines.push(
-      `export const ${icon.componentName} = /* @__PURE__ */ createReactIcon(${JSON.stringify(icon.componentName)}, ${JSON.stringify(els)});`,
+    fillLines.push(
+      `export const ${icon.componentName} = /* @__PURE__ */ createReactIcon(${JSON.stringify(icon.componentName)}, ${JSON.stringify(els)}, 'fill');`,
     );
   }
-  const entryPath = path.join(tmpSrc, 'index.js');
-  fs.writeFileSync(entryPath, lines.join('\n') + '\n', 'utf8');
+  const fillEntryPath = path.join(tmpSrc, 'index.js');
+  fs.writeFileSync(fillEntryPath, fillLines.join('\n') + '\n', 'utf8');
+
+  const lineLines = [`import { createReactIcon } from './createReactIcon.js';`];
+  for (const icon of lineIconsData) {
+    const els = icon.lineElements.map(([tag, attrs]) => [tag, toReactAttrs(attrs)]);
+    lineLines.push(
+      `export const ${icon.componentName} = /* @__PURE__ */ createReactIcon(${JSON.stringify(icon.componentName)}, ${JSON.stringify(els)}, 'line');`,
+    );
+  }
+  const lineEntryPath = path.join(tmpSrc, 'line.js');
+  fs.writeFileSync(lineEntryPath, lineLines.join('\n') + '\n', 'utf8');
 
   await Promise.all([
     esbuild.build({
-      entryPoints: [entryPath],
+      entryPoints: [fillEntryPath],
       outfile: path.join(dist, 'index.js'),
       bundle: true,
       format: 'esm',
@@ -366,8 +528,24 @@ export function createReactIcon(displayName, elements) {
       target: 'es2020',
     }),
     esbuild.build({
-      entryPoints: [entryPath],
+      entryPoints: [fillEntryPath],
       outfile: path.join(dist, 'index.cjs'),
+      bundle: true,
+      format: 'cjs',
+      external: ['react'],
+      target: 'es2020',
+    }),
+    esbuild.build({
+      entryPoints: [lineEntryPath],
+      outfile: path.join(lineDist, 'index.js'),
+      bundle: true,
+      format: 'esm',
+      external: ['react'],
+      target: 'es2020',
+    }),
+    esbuild.build({
+      entryPoints: [lineEntryPath],
+      outfile: path.join(lineDist, 'index.cjs'),
       bundle: true,
       format: 'cjs',
       external: ['react'],
@@ -382,6 +560,7 @@ export function createReactIcon(displayName, elements) {
 export interface FpiIconProps extends Omit<React.SVGProps<SVGSVGElement>, 'color'> {
   size?: number | string;
   color?: string;
+  strokeWidth?: number | string;
   title?: string;
 }
 
@@ -389,33 +568,41 @@ export type FpiIconComponent = React.ForwardRefExoticComponent<
   FpiIconProps & React.RefAttributes<SVGSVGElement>
 >;
 `;
-  const dtsExports = iconsData
+  const fillDtsExports = iconsData
     .map((i) => `export declare const ${i.componentName}: FpiIconComponent;`)
     .join('\n');
-  fs.writeFileSync(path.join(dist, 'index.d.ts'), `${dtsHeader}\n${dtsExports}\n`, 'utf8');
+  fs.writeFileSync(path.join(dist, 'index.d.ts'), `${dtsHeader}\n${fillDtsExports}\n`, 'utf8');
+
+  const lineDtsExports = lineIconsData
+    .map((i) => `export declare const ${i.componentName}: FpiIconComponent;`)
+    .join('\n');
+  fs.writeFileSync(path.join(lineDist, 'index.d.ts'), `${dtsHeader}\n${lineDtsExports}\n`, 'utf8');
 
   fs.writeFileSync(
     path.join(dir, 'README.md'),
-    `# fpi-icons-react\n\nMonochrome solid-fill React components for **FPI Icons** (${iconsData.length} icons, React 18 & 19 compatible).\n\n\`\`\`tsx\nimport { Aquaculture, Home } from 'fpi-icons-react';\n\nexport function Example() {\n  return <Aquaculture size={24} className="text-blue-600" />;\n}\n\`\`\`\n`,
+    `# fpi-icons-react\n\nMonochrome React components for **FPI Icons** (${iconsData.length} fill icons, ${lineIconsData.length} line icons, React 18 & 19 compatible).\n\n\`\`\`tsx\nimport { Aquaculture, Home } from 'fpi-icons-react';\nimport { Aquaculture as AquacultureLine } from 'fpi-icons-react/line';\n\nexport function Example() {\n  return (\n    <>\n      <Aquaculture size={24} className="text-blue-600" />\n      <AquacultureLine size={24} strokeWidth={2} className="text-blue-600" />\n    </>\n  );\n}\n\`\`\`\n`,
     'utf8',
   );
 }
 
-async function buildVue(iconsData) {
+async function buildVue(iconsData, lineIconsData) {
   const dir = path.join(PKG_DIR, 'vue');
   const dist = path.join(dir, 'dist');
+  const lineDist = path.join(dist, 'line');
   const tmpSrc = path.join(dir, '.tmp-src');
   ensureEmptyDir(dist);
+  fs.mkdirSync(lineDist, { recursive: true });
   ensureEmptyDir(tmpSrc);
 
   const helperCode = `import { defineComponent, h } from 'vue';
 
-export function createVueIcon(name, elements) {
+export function createVueIcon(name, elements, style = 'fill') {
   return defineComponent({
     name,
     props: {
       size: { type: [Number, String], default: 24 },
       color: { type: String, default: 'currentColor' },
+      strokeWidth: { type: [Number, String], default: 2.5 },
       title: { type: String, default: undefined },
     },
     setup(props, { attrs }) {
@@ -432,7 +619,17 @@ export function createVueIcon(name, elements) {
             width: props.size,
             height: props.size,
             viewBox: '0 0 32 32',
-            fill: props.color,
+            ...(style === 'line'
+              ? {
+                  fill: 'none',
+                  stroke: props.color,
+                  'stroke-width': props.strokeWidth,
+                  'stroke-linecap': 'round',
+                  'stroke-linejoin': 'round',
+                }
+              : {
+                  fill: props.color,
+                }),
             ...(props.title ? { role: 'img' } : !hasLabel ? { 'aria-hidden': 'true' } : {}),
             ...attrs,
           },
@@ -445,23 +642,42 @@ export function createVueIcon(name, elements) {
 `;
   fs.writeFileSync(path.join(tmpSrc, 'createVueIcon.js'), helperCode, 'utf8');
 
-  const lines = [`import { createVueIcon } from './createVueIcon.js';`];
+  const fillLines = [`import { createVueIcon } from './createVueIcon.js';`];
   for (const icon of iconsData) {
-    lines.push(
-      `export const ${icon.componentName} = /* @__PURE__ */ createVueIcon(${JSON.stringify(icon.componentName)}, ${JSON.stringify(icon.elements)});`,
+    fillLines.push(
+      `export const ${icon.componentName} = /* @__PURE__ */ createVueIcon(${JSON.stringify(icon.componentName)}, ${JSON.stringify(icon.elements)}, 'fill');`,
     );
   }
-  const entryPath = path.join(tmpSrc, 'index.js');
-  fs.writeFileSync(entryPath, lines.join('\n') + '\n', 'utf8');
+  const fillEntryPath = path.join(tmpSrc, 'index.js');
+  fs.writeFileSync(fillEntryPath, fillLines.join('\n') + '\n', 'utf8');
 
-  await esbuild.build({
-    entryPoints: [entryPath],
-    outfile: path.join(dist, 'index.js'),
-    bundle: true,
-    format: 'esm',
-    external: ['vue'],
-    target: 'es2020',
-  });
+  const lineLines = [`import { createVueIcon } from './createVueIcon.js';`];
+  for (const icon of lineIconsData) {
+    lineLines.push(
+      `export const ${icon.componentName} = /* @__PURE__ */ createVueIcon(${JSON.stringify(icon.componentName)}, ${JSON.stringify(icon.lineElements)}, 'line');`,
+    );
+  }
+  const lineEntryPath = path.join(tmpSrc, 'line.js');
+  fs.writeFileSync(lineEntryPath, lineLines.join('\n') + '\n', 'utf8');
+
+  await Promise.all([
+    esbuild.build({
+      entryPoints: [fillEntryPath],
+      outfile: path.join(dist, 'index.js'),
+      bundle: true,
+      format: 'esm',
+      external: ['vue'],
+      target: 'es2020',
+    }),
+    esbuild.build({
+      entryPoints: [lineEntryPath],
+      outfile: path.join(lineDist, 'index.js'),
+      bundle: true,
+      format: 'esm',
+      external: ['vue'],
+      target: 'es2020',
+    }),
+  ]);
 
   fs.rmSync(tmpSrc, { recursive: true, force: true });
 
@@ -470,42 +686,56 @@ export function createVueIcon(name, elements) {
 export interface FpiIconProps {
   size?: number | string;
   color?: string;
+  strokeWidth?: number | string;
   title?: string;
 }
 
 export type FpiVueIconComponent = DefineComponent<FpiIconProps & SVGAttributes>;
 `;
-  const dtsExports = iconsData
+  const fillDtsExports = iconsData
     .map((i) => `export declare const ${i.componentName}: FpiVueIconComponent;`)
     .join('\n');
-  fs.writeFileSync(path.join(dist, 'index.d.ts'), `${dtsHeader}\n${dtsExports}\n`, 'utf8');
+  fs.writeFileSync(path.join(dist, 'index.d.ts'), `${dtsHeader}\n${fillDtsExports}\n`, 'utf8');
+
+  const lineDtsExports = lineIconsData
+    .map((i) => `export declare const ${i.componentName}: FpiVueIconComponent;`)
+    .join('\n');
+  fs.writeFileSync(path.join(lineDist, 'index.d.ts'), `${dtsHeader}\n${lineDtsExports}\n`, 'utf8');
 
   fs.writeFileSync(
     path.join(dir, 'README.md'),
-    `# fpi-icons-vue\n\nMonochrome solid-fill Vue 3 components for **FPI Icons** (${iconsData.length} icons).\n\n\`\`\`vue\n<script setup>\nimport { Aquaculture } from 'fpi-icons-vue';\n</script>\n<template>\n  <Aquaculture :size="24" />\n</template>\n\`\`\`\n`,
+    `# fpi-icons-vue\n\nMonochrome Vue 3 components for **FPI Icons** (${iconsData.length} fill icons, ${lineIconsData.length} line icons).\n\n\`\`\`vue\n<script setup>\nimport { Aquaculture } from 'fpi-icons-vue';\nimport { Aquaculture as AquacultureLine } from 'fpi-icons-vue/line';\n</script>\n<template>\n  <Aquaculture :size="24" />\n  <AquacultureLine :size="24" :stroke-width="2" />\n</template>\n\`\`\`\n`,
     'utf8',
   );
 }
 
-function buildSiteCatalog(iconsData, categories, sets) {
+function buildSiteCatalog(iconsData, lineIconsData, categories, sets) {
   fs.mkdirSync(SITE_DATA_DIR, { recursive: true });
   const catalog = {
     version: VERSION,
     style: 'fill',
     total: iconsData.length,
+    lineTotal: lineIconsData.length,
     categories,
     sets,
-    icons: iconsData.map((i) => ({
-      slug: i.slug,
-      componentName: i.componentName,
-      zh: i.zh,
-      en: i.en,
-      category: i.category,
-      sets: i.sets,
-      keywords: i.keywords,
-      viewBox: '0 0 32 32',
-      body: i.body,
-    })),
+    icons: iconsData.map((i) => {
+      const entry = {
+        slug: i.slug,
+        componentName: i.componentName,
+        zh: i.zh,
+        en: i.en,
+        category: i.category,
+        sets: i.sets,
+        keywords: i.keywords,
+        styles: i.lineBody ? ['fill', 'line'] : ['fill'],
+        viewBox: '0 0 32 32',
+        body: i.body,
+      };
+      if (i.lineBody) {
+        entry.lineBody = i.lineBody;
+      }
+      return entry;
+    }),
   };
   fs.writeFileSync(path.join(SITE_DATA_DIR, 'index.json'), JSON.stringify(catalog), 'utf8');
 }
@@ -520,17 +750,29 @@ async function main() {
     const rawSvg = fs.readFileSync(svgPath, 'utf8');
     const body = parseSvgBody(rawSvg);
     const elements = parseElements(body);
-    return { ...icon, body, elements };
+
+    const hasLine = Array.isArray(icon.styles) && icon.styles.includes('line');
+    let lineBody = null;
+    let lineElements = null;
+    if (hasLine) {
+      const lineSvgPath = path.join(LINE_DIR, `${icon.slug}.svg`);
+      const rawLineSvg = fs.readFileSync(lineSvgPath, 'utf8');
+      lineBody = parseSvgBody(rawLineSvg);
+      lineElements = parseElements(lineBody);
+    }
+    return { ...icon, body, elements, lineBody, lineElements };
   });
 
-  buildStatic(iconsData);
-  await buildCore(iconsData);
-  await buildReact(iconsData);
-  await buildVue(iconsData);
-  buildSiteCatalog(iconsData, categories, sets);
+  const lineIconsData = iconsData.filter((i) => Boolean(i.lineBody));
+
+  buildStatic(iconsData, lineIconsData);
+  await buildCore(iconsData, lineIconsData);
+  await buildReact(iconsData, lineIconsData);
+  await buildVue(iconsData, lineIconsData);
+  buildSiteCatalog(iconsData, lineIconsData, categories, sets);
 
   console.log(
-    `Built ${iconsData.length} icons into packages/{static,core,react,vue} and site/public/data/index.json.`,
+    `Built ${iconsData.length} fill + ${lineIconsData.length} line icons into packages/{static,core,react,vue} and site/public/data/index.json.`,
   );
 }
 

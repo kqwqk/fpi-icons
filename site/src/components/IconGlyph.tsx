@@ -1,12 +1,40 @@
-import type { IconItem } from '../types';
+import type { IconItem, IconStyle } from '../types';
 
 interface IconGlyphProps {
   icon: IconItem;
   size?: number;
   color?: string;
+  style?: IconStyle;
+  strokeWidth?: number;
 }
 
-export function IconGlyph({ icon, size = 24, color = 'currentColor' }: IconGlyphProps) {
+export function IconGlyph({
+  icon,
+  size = 24,
+  color = 'currentColor',
+  style = 'fill',
+  strokeWidth = 2.5,
+}: IconGlyphProps) {
+  const useLine = style === 'line' && Boolean(icon.lineBody);
+
+  if (useLine) {
+    return (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width={size}
+        height={size}
+        viewBox={icon.viewBox}
+        fill="none"
+        stroke={color}
+        strokeWidth={strokeWidth}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+        dangerouslySetInnerHTML={{ __html: icon.lineBody || '' }}
+      />
+    );
+  }
+
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"

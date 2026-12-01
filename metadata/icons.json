@@ -645,7 +645,8 @@
       "index"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1235,7 +1236,8 @@
       "find"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1258,7 +1260,8 @@
       "config"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -1918,7 +1921,8 @@
       "location"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -2970,7 +2974,8 @@
       "safety"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -3652,7 +3657,8 @@
       "badge"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -4776,7 +4782,8 @@
       "stream"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5442,7 +5449,8 @@
       "检测"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5661,7 +5669,8 @@
       "aqi"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -5889,7 +5898,8 @@
       "emission"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6495,7 +6505,8 @@
       "fishery"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6567,7 +6578,8 @@
       "woods"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6901,7 +6913,8 @@
       "旅游"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6926,7 +6939,8 @@
       "监测站"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6949,7 +6963,8 @@
       "overcast"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -6975,7 +6990,8 @@
       "coast"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7001,7 +7017,8 @@
       "marine"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7023,7 +7040,8 @@
       "mist"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7045,7 +7063,8 @@
       "smog"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7067,7 +7086,8 @@
       "moisture"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7093,7 +7113,8 @@
       "wave"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7117,7 +7138,8 @@
       "rainfall"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7143,7 +7165,8 @@
       "站点"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7165,7 +7188,8 @@
       "dust-storm"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7188,7 +7212,8 @@
       "winter"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7211,7 +7236,8 @@
       "clear"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7233,7 +7259,8 @@
       "thermometer"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7259,7 +7286,8 @@
       "meteorology"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7281,7 +7309,8 @@
       "breeze"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7307,7 +7336,8 @@
       "wind-vane"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7484,7 +7514,8 @@
       "uav"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -7559,7 +7590,8 @@
       "company"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -8054,7 +8086,8 @@
       "lidar"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -8080,7 +8113,8 @@
       "robotics"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -8301,7 +8335,8 @@
       "trash-bin"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -9555,7 +9590,8 @@
       "dashboard"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {
@@ -10195,7 +10231,8 @@
       "graph"
     ],
     "styles": [
-      "fill"
+      "fill",
+      "line"
     ]
   },
   {

@@ -1,12 +1,14 @@
 import { useMemo, useState } from 'react';
 import { Button, Glass, SegmentedControl, Slider } from 'glisse';
 import { getCopy } from '../i18n';
-import type { CatalogData, IconItem, Lang, PageTab } from '../types';
+import type { CatalogData, IconItem, IconStyle, Lang, PageTab } from '../types';
 import { IconGlyph } from './IconGlyph';
 
 interface HomePageProps {
   catalog: CatalogData;
   lang: Lang;
+  iconStyle: IconStyle;
+  onIconStyleChange: (style: IconStyle) => void;
   onNavigate: (tab: PageTab, filter?: { setId?: string; catId?: string }) => void;
   onSelectIcon: (icon: IconItem) => void;
 }
@@ -50,7 +52,14 @@ const FEATURED_SLUGS = [
   'trend-chart',
 ];
 
-export function HomePage({ catalog, lang, onNavigate, onSelectIcon }: HomePageProps) {
+export function HomePage({
+  catalog,
+  lang,
+  iconStyle,
+  onIconStyleChange,
+  onNavigate,
+  onSelectIcon,
+}: HomePageProps) {
   const t = getCopy(lang);
   const [installTab, setInstallTab] = useState<(typeof INSTALL_TABS)[number]['id']>('react');
   const [copiedCmd, setCopiedCmd] = useState(false);
@@ -99,6 +108,15 @@ export function HomePage({ catalog, lang, onNavigate, onSelectIcon }: HomePagePr
             onValueChange={(v) => setInstallTab(v as (typeof INSTALL_TABS)[number]['id'])}
             items={INSTALL_TABS.map((item) => ({ value: item.id, label: item.label }))}
           />
+          <SegmentedControl
+            size="sm"
+            value={iconStyle}
+            onValueChange={(v) => onIconStyleChange(v as IconStyle)}
+            items={[
+              { value: 'fill', label: t.browser.styleFill },
+              { value: 'line', label: t.browser.styleLine },
+            ]}
+          />
         </div>
 
         <div className="fpi-preview-cmd">
@@ -145,7 +163,7 @@ export function HomePage({ catalog, lang, onNavigate, onSelectIcon }: HomePagePr
                 title={lang === 'zh' ? `${icon.zh} (${icon.slug})` : `${icon.en} (${icon.slug})`}
                 onClick={() => onSelectIcon(icon)}
               >
-                <IconGlyph icon={icon} size={heroSize} color={previewColor} />
+                <IconGlyph icon={icon} size={heroSize} color={previewColor} style={iconStyle} />
               </button>
             ))}
           </div>

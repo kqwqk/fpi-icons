@@ -1,13 +1,15 @@
 import { useMemo, useRef, useState } from 'react';
 import { Button, ContextMenu, SearchField } from 'glisse';
 import { getCopy } from '../i18n';
-import type { CatalogData, IconItem, Lang } from '../types';
+import type { CatalogData, IconItem, IconStyle, Lang } from '../types';
 import { buildSvgString, downloadSvgFile } from '../utils/svg';
 import { IconGlyph } from './IconGlyph';
 
 interface IconsBrowserProps {
   catalog: CatalogData;
   lang: Lang;
+  iconStyle: IconStyle;
+  onIconStyleChange: (style: IconStyle) => void;
   query: string;
   onQueryChange: (q: string) => void;
   selectedCategory: string | null;
@@ -22,6 +24,8 @@ interface IconsBrowserProps {
 export function IconsBrowser({
   catalog,
   lang,
+  iconStyle,
+  onIconStyleChange,
   query,
   onQueryChange,
   selectedCategory,
@@ -39,6 +43,7 @@ export function IconsBrowser({
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return catalog.icons.filter((ic) => {
+      if (iconStyle === 'line' && !ic.lineBody) return false;
       if (selectedCategory && ic.category !== selectedCategory) return false;
       if (selectedSet && !ic.sets.includes(selectedSet)) return false;
       if (!q) return true;
@@ -50,7 +55,7 @@ export function IconsBrowser({
         ic.keywords.some((kw) => kw.toLowerCase().includes(q))
       );
     });
-  }, [catalog.icons, query, selectedCategory, selectedSet]);
+  }, [catalog.icons, iconStyle, query, selectedCategory, selectedSet]);
 
   const activeTitle = useMemo(() => {
     if (selectedCategory) {
@@ -72,7 +77,10 @@ export function IconsBrowser({
 
   function handleQuickCopy(e: React.MouseEvent, icon: IconItem) {
     e.stopPropagation();
-    copyText(icon.slug, buildSvgString(icon, { size: previewSize, color: previewColor }));
+    copyText(
+      icon.slug,
+      buildSvgString(icon, { size: previewSize, color: previewColor, style: iconStyle }),
+    );
   }
 
   function resetAllFilters() {
@@ -99,9 +107,16 @@ export function IconsBrowser({
       {filtered.length === 0 ? (
         <div className="fpi-empty-state">
           <h3>{t.browser.emptyTitle}</h3>
-          <Button variant="glass" onClick={resetAllFilters}>
-            {t.browser.resetFilters}
-          </Button>
+          <div style={{ display: 'inline-flex', gap: 8 }}>
+            {iconStyle === 'line' && (
+              <Button variant="filled" onClick={() => onIconStyleChange('fill')}>
+                {t.browser.switchToFill}
+              </Button>
+            )}
+            <Button variant="glass" onClick={resetAllFilters}>
+              {t.browser.resetFilters}
+            </Button>
+          </div>
         </div>
       ) : (
         <div className="fpi-icons-grid">
@@ -117,7 +132,10 @@ export function IconsBrowser({
                   {
                     label: t.browser.copySvg,
                     onSelect: () =>
-                      copyText(icon.slug, buildSvgString(icon, { size: previewSize, color: previewColor })),
+                      copyText(
+                        icon.slug,
+                        buildSvgString(icon, { size: previewSize, color: previewColor, style: iconStyle }),
+                      ),
                   },
                   {
                     label: t.browser.copyReact,
@@ -129,7 +147,7 @@ export function IconsBrowser({
                   },
                   {
                     label: t.browser.downloadSvg,
-                    onSelect: () => downloadSvgFile(icon, previewSize, previewColor),
+                    onSelect: () => downloadSvgFile(icon, previewSize, previewColor, iconStyle),
                   },
                 ]}
               >
@@ -157,7 +175,7 @@ export function IconsBrowser({
                   </div>
 
                   <div className="fpi-tile-glyph" style={{ color: previewColor }}>
-                    <IconGlyph icon={icon} size={previewSize} color={previewColor} />
+                    <IconGlyph icon={icon} size={previewSize} color={previewColor} style={iconStyle} />
                   </div>
 
                   <div className="fpi-tile-labels">

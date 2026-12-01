@@ -9,7 +9,7 @@ import { SetsPage } from './components/SetsPage';
 import { SkillPage } from './components/SkillPage';
 import { TopUtilityBar } from './components/TopUtilityBar';
 import { getCopy } from './i18n';
-import type { CatalogData, IconItem, Lang, PageTab, Theme } from './types';
+import type { CatalogData, IconItem, IconStyle, Lang, PageTab, Theme } from './types';
 
 function readInitialTheme(): Theme {
   const saved = localStorage.getItem('fpi-theme');
@@ -46,6 +46,9 @@ export function App() {
   );
   const [previewColor, setPreviewColor] = useState('currentColor');
   const [previewSize, setPreviewSize] = useState(28);
+  const [iconStyle, setIconStyle] = useState<IconStyle>(() =>
+    new URLSearchParams(window.location.search).get('style') === 'line' ? 'line' : 'fill',
+  );
   const [activeIconSlug, setActiveIconSlug] = useState<string | null>(
     () => new URLSearchParams(window.location.search).get('icon'),
   );
@@ -72,6 +75,7 @@ export function App() {
   useEffect(() => {
     const params = new URLSearchParams();
     if (tab !== 'home') params.set('tab', tab);
+    if (iconStyle === 'line') params.set('style', 'line');
     if (tab === 'icons') {
       if (query) params.set('q', query);
       if (selectedCategory) params.set('cat', selectedCategory);
@@ -81,7 +85,7 @@ export function App() {
     const qs = params.toString();
     const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     window.history.replaceState(null, '', nextUrl);
-  }, [tab, query, selectedCategory, selectedSet, activeIconSlug]);
+  }, [tab, iconStyle, query, selectedCategory, selectedSet, activeIconSlug]);
 
   const activeIcon = useMemo(() => {
     if (!catalog || !activeIconSlug) return null;
@@ -160,6 +164,8 @@ export function App() {
           theme={theme}
           tab={tab}
           selectedLabel={activeFilterLabel}
+          iconStyle={iconStyle}
+          onIconStyleChange={setIconStyle}
           previewColor={previewColor}
           onPreviewColorChange={setPreviewColor}
           previewSize={previewSize}
@@ -174,6 +180,8 @@ export function App() {
             <HomePage
               catalog={catalog}
               lang={lang}
+              iconStyle={iconStyle}
+              onIconStyleChange={setIconStyle}
               onNavigate={handleNavigate}
               onSelectIcon={(ic: IconItem) => setActiveIconSlug(ic.slug)}
             />
@@ -183,6 +191,8 @@ export function App() {
             <IconsBrowser
               catalog={catalog}
               lang={lang}
+              iconStyle={iconStyle}
+              onIconStyleChange={setIconStyle}
               query={query}
               onQueryChange={setQuery}
               selectedCategory={selectedCategory}
@@ -219,6 +229,7 @@ export function App() {
           icon={activeIcon}
           category={activeCategory}
           lang={lang}
+          iconStyle={iconStyle}
           size={previewSize}
           color={previewColor}
           onCategoryClick={(catId) => handleNavigate('icons', { catId })}

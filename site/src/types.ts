@@ -1,6 +1,7 @@
 export type Lang = 'zh' | 'en';
 export type Theme = 'light' | 'dark';
 export type PageTab = 'home' | 'icons' | 'sets' | 'docs' | 'skill';
+export type IconStyle = 'fill' | 'line';
 
 export interface Category {
   id: string;
@@ -26,14 +27,17 @@ export interface IconItem {
   category: string;
   sets: string[];
   keywords: string[];
+  styles?: IconStyle[];
   viewBox: string;
   body: string;
+  lineBody?: string;
 }
 
 export interface CatalogData {
   version: string;
   style: string;
   total: number;
+  lineTotal?: number;
   categories: Category[];
   sets: IconSet[];
   icons: IconItem[];

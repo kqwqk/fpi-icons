@@ -1,6 +1,6 @@
-import { Button, Glass, SidebarTrigger, Slider, useSidebar } from 'glisse';
+import { Button, Glass, SegmentedControl, SidebarTrigger, Slider, useSidebar } from 'glisse';
 import { getCopy } from '../i18n';
-import type { Lang, PageTab, Theme } from '../types';
+import type { IconStyle, Lang, PageTab, Theme } from '../types';
 
 const COLOR_PRESETS = [
   { id: 'ink', value: 'currentColor', swatch: 'var(--fg)' },
@@ -16,6 +16,8 @@ interface TopUtilityBarProps {
   theme: Theme;
   tab: PageTab;
   selectedLabel?: string;
+  iconStyle: IconStyle;
+  onIconStyleChange: (style: IconStyle) => void;
   previewColor: string;
   onPreviewColorChange: (color: string) => void;
   previewSize: number;
@@ -30,6 +32,8 @@ export function TopUtilityBar({
   theme,
   tab,
   selectedLabel,
+  iconStyle,
+  onIconStyleChange,
   previewColor,
   onPreviewColorChange,
   previewSize,
@@ -63,6 +67,16 @@ export function TopUtilityBar({
         </div>
         {tab === 'icons' ? (
           <div className="fpi-topbar-controls">
+            <SegmentedControl
+              size="sm"
+              value={iconStyle}
+              onValueChange={(v) => onIconStyleChange(v as IconStyle)}
+              items={[
+                { value: 'fill', label: t.browser.styleFill },
+                { value: 'line', label: t.browser.styleLine },
+              ]}
+            />
+
             <div className="fpi-swatches">
               {COLOR_PRESETS.map((c) => (
                 <button

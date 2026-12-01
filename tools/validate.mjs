@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const FILL_DIR = path.join(ROOT, 'icons', 'fill');
+const LINE_DIR = path.join(ROOT, 'icons', 'line');
 const META_DIR = path.join(ROOT, 'metadata');
 
 function fail(errors) {
@@ -26,6 +27,7 @@ function main() {
   const setIds = new Set(sets.map((s) => s.id));
   const seenSlugs = new Set();
   const seenComponents = new Set();
+  const expectedLineSlugs = new Set();
 
   for (const icon of icons) {
     if (!/^[a-z][a-z0-9-]*$/.test(icon.slug)) {
@@ -64,6 +66,8 @@ function main() {
     }
     if (!Array.isArray(icon.styles) || !icon.styles.includes('fill')) {
       errors.push(`Invalid styles on "${icon.slug}"`);
+    } else if (icon.styles.includes('line')) {
+      expectedLineSlugs.add(icon.slug);
     }
   }
 
@@ -83,7 +87,7 @@ function main() {
 
     for (const slug of seenSlugs) {
       if (!svgSlugs.has(slug)) {
-        errors.push(`Missing SVG file for metadata icon "${slug}"`);
+        errors.push(`Missing fill SVG file for metadata icon "${slug}"`);
       }
     }
     for (const slug of svgSlugs) {
@@ -95,28 +99,93 @@ function main() {
     for (const file of svgFiles) {
       const content = fs.readFileSync(path.join(FILL_DIR, file), 'utf8');
       if (!content.includes('xmlns="http://www.w3.org/2000/svg"')) {
-        errors.push(`${file}: missing canonical xmlns`);
+        errors.push(`fill/${file}: missing canonical xmlns`);
       }
       if (!content.includes('viewBox="0 0 32 32"')) {
-        errors.push(`${file}: viewBox must be "0 0 32 32"`);
+        errors.push(`fill/${file}: viewBox must be "0 0 32 32"`);
       }
       if (!content.includes('fill="currentColor"')) {
-        errors.push(`${file}: root <svg> must have fill="currentColor"`);
+        errors.push(`fill/${file}: root <svg> must have fill="currentColor"`);
       }
       if (/\bstroke=/i.test(content)) {
-        errors.push(`${file}: forbidden stroke attribute`);
+        errors.push(`fill/${file}: forbidden stroke attribute`);
       }
       if (/\bid=/i.test(content)) {
-        errors.push(`${file}: forbidden id attribute`);
+        errors.push(`fill/${file}: forbidden id attribute`);
       }
       if (/<(mask|clipPath|style|script|image)\b/i.test(content)) {
-        errors.push(`${file}: forbidden element (<mask>/<clipPath>/<style>/<script>/<image>)`);
+        errors.push(`fill/${file}: forbidden element (<mask>/<clipPath>/<style>/<script>/<image>)`);
       }
       if (/#[0-9a-f]{3,8}|rgb\(/i.test(content)) {
-        errors.push(`${file}: hardcoded color detected`);
+        errors.push(`fill/${file}: hardcoded color detected`);
       }
       if (!/<(path|circle|rect|polygon|polyline|ellipse)\b/i.test(content)) {
-        errors.push(`${file}: missing vector geometry`);
+        errors.push(`fill/${file}: missing vector geometry`);
+      }
+    }
+  }
+
+  if (expectedLineSlugs.size > 0 || fs.existsSync(LINE_DIR)) {
+    if (!fs.existsSync(LINE_DIR)) {
+      errors.push(`Missing directory: ${LINE_DIR}`);
+    } else {
+      const lineFiles = fs.readdirSync(LINE_DIR).filter((f) => f.endsWith('.svg')).sort();
+      const lineSlugs = new Set(lineFiles.map((f) => f.slice(0, -4)));
+
+      for (const slug of expectedLineSlugs) {
+        if (!lineSlugs.has(slug)) {
+          errors.push(`Missing line SVG file for metadata icon "${slug}"`);
+        }
+      }
+      for (const slug of lineSlugs) {
+        if (!expectedLineSlugs.has(slug)) {
+          errors.push(`Orphan SVG file "icons/line/${slug}.svg" not declared with "line" in metadata/icons.json`);
+        }
+      }
+
+      for (const file of lineFiles) {
+        const content = fs.readFileSync(path.join(LINE_DIR, file), 'utf8');
+        if (!content.includes('xmlns="http://www.w3.org/2000/svg"')) {
+          errors.push(`line/${file}: missing canonical xmlns`);
+        }
+        if (!content.includes('viewBox="0 0 32 32"')) {
+          errors.push(`line/${file}: viewBox must be "0 0 32 32"`);
+        }
+        if (!content.includes('fill="none"')) {
+          errors.push(`line/${file}: root <svg> must have fill="none"`);
+        }
+        if (!content.includes('stroke="currentColor"')) {
+          errors.push(`line/${file}: root <svg> must have stroke="currentColor"`);
+        }
+        if (!content.includes('stroke-width="2.5"')) {
+          errors.push(`line/${file}: root <svg> must have stroke-width="2.5"`);
+        }
+        if (!content.includes('stroke-linecap="round"')) {
+          errors.push(`line/${file}: root <svg> must have stroke-linecap="round"`);
+        }
+        if (!content.includes('stroke-linejoin="round"')) {
+          errors.push(`line/${file}: root <svg> must have stroke-linejoin="round"`);
+        }
+        if (/\bid=/i.test(content)) {
+          errors.push(`line/${file}: forbidden id attribute`);
+        }
+        if (/<(mask|clipPath|style|script|image)\b/i.test(content)) {
+          errors.push(`line/${file}: forbidden element (<mask>/<clipPath>/<style>/<script>/<image>)`);
+        }
+        if (/#[0-9a-f]{3,8}|rgb\(/i.test(content)) {
+          errors.push(`line/${file}: hardcoded color detected`);
+        }
+        if (!/<(path|circle|rect|line|polyline|polygon|ellipse)\b/i.test(content)) {
+          errors.push(`line/${file}: missing vector geometry`);
+        }
+        const strippedBody = content
+          .replace(/^[\s\S]*?<svg[^>]*>/i, '')
+          .replace(/<\/svg>\s*$/i, '')
+          .replace(/<[a-zA-Z0-9]+\b[^>]*\/>/g, '')
+          .trim();
+        if (strippedBody.length > 0) {
+          errors.push(`line/${file}: unexpected bare text or unclosed nodes: ${strippedBody.slice(0, 60)}`);
+        }
       }
     }
   }
@@ -125,7 +194,9 @@ function main() {
     fail(errors);
   }
 
-  console.log(`Validation passed: ${icons.length} fill icons, ${categories.length} categories, ${sets.length} sets (0 errors).`);
+  console.log(
+    `Validation passed: ${icons.length} fill icons, ${expectedLineSlugs.size} line icons, ${categories.length} categories, ${sets.length} sets (0 errors).`,
+  );
 }
 
 main();

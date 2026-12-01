@@ -15,6 +15,10 @@
     "./fill": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
+    },
+    "./line": {
+      "types": "./dist/line/index.d.ts",
+      "import": "./dist/line/index.js"
     }
   },
   "sideEffects": false,

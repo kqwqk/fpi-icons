@@ -1,11 +1,17 @@
 # fpi-icons-react
 
-Monochrome solid-fill React components for **FPI Icons** (420 icons, React 18 & 19 compatible).
+Monochrome React components for **FPI Icons** (420 fill icons, 37 line icons, React 18 & 19 compatible).
 
 ```tsx
 import { Aquaculture, Home } from 'fpi-icons-react';
+import { Aquaculture as AquacultureLine } from 'fpi-icons-react/line';
 
 export function Example() {
-  return <Aquaculture size={24} className="text-blue-600" />;
+  return (
+    <>
+      <Aquaculture size={24} className="text-blue-600" />
+      <AquacultureLine size={24} strokeWidth={2} className="text-blue-600" />
+    </>
+  );
 }
 ```
