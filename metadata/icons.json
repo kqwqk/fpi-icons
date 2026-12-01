@@ -1,0 +1,10247 @@
+[
+  {
+    "slug": "apps-grid",
+    "componentName": "AppsGrid",
+    "sourceFile": "切换菜单九宫格.svg",
+    "zh": "应用九宫格",
+    "en": "Apps Grid",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "应用九宫格",
+      "apps grid",
+      "apps-grid",
+      "apps",
+      "grid",
+      "切换",
+      "菜单",
+      "九宫格"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "bell",
+    "componentName": "Bell",
+    "sourceFile": "通知.svg",
+    "zh": "通知提醒",
+    "en": "Notification Bell",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "通知提醒",
+      "notification bell",
+      "bell",
+      "通知",
+      "消息",
+      "铃铛",
+      "alert",
+      "notification"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "bookmark-tag",
+    "componentName": "BookmarkTag",
+    "sourceFile": "标记标注.svg",
+    "zh": "标记标注",
+    "en": "Tag Marker",
+    "category": "ui",
+    "sets": [
+      "admin-template",
+      "gis-map"
+    ],
+    "keywords": [
+      "标记标注",
+      "tag marker",
+      "bookmark-tag",
+      "bookmark",
+      "tag",
+      "标记",
+      "标注",
+      "标签",
+      "label"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "briefcase",
+    "componentName": "Briefcase",
+    "sourceFile": "工具箱应急预案办公OA.svg",
+    "zh": "办公工具箱",
+    "en": "Briefcase Toolbox",
+    "category": "ui",
+    "sets": [
+      "admin-template",
+      "smart-city"
+    ],
+    "keywords": [
+      "办公工具箱",
+      "briefcase toolbox",
+      "briefcase",
+      "工具箱",
+      "办公OA",
+      "应急预案",
+      "toolbox",
+      "office"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "broadcast",
+    "componentName": "Broadcast",
+    "sourceFile": "广播.svg",
+    "zh": "广播喇叭",
+    "en": "Broadcast",
+    "category": "ui",
+    "sets": [
+      "admin-template",
+      "smart-city"
+    ],
+    "keywords": [
+      "广播喇叭",
+      "broadcast",
+      "广播",
+      "通知",
+      "喇叭",
+      "megaphone",
+      "announce"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "calendar",
+    "componentName": "Calendar",
+    "sourceFile": "日历.svg",
+    "zh": "日历",
+    "en": "Calendar",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "日历",
+      "calendar",
+      "日期",
+      "日程",
+      "date",
+      "schedule"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "camera",
+    "componentName": "Camera",
+    "sourceFile": "相机.svg",
+    "zh": "相机",
+    "en": "Camera",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "相机",
+      "camera",
+      "拍照",
+      "photo"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "case-archive",
+    "componentName": "CaseArchive",
+    "sourceFile": "事故案例档案.svg",
+    "zh": "事故案例档案",
+    "en": "Case Archive",
+    "category": "ui",
+    "sets": [
+      "smart-city",
+      "admin-template"
+    ],
+    "keywords": [
+      "事故案例档案",
+      "case archive",
+      "case-archive",
+      "case",
+      "archive",
+      "档案",
+      "案例",
+      "事故",
+      "file"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "check",
+    "componentName": "Check",
+    "sourceFile": "选中1.svg",
+    "zh": "选中对勾",
+    "en": "Check",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "选中对勾",
+      "check",
+      "选中",
+      "对勾",
+      "确认",
+      "confirm",
+      "tick"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "check-circle",
+    "componentName": "CheckCircle",
+    "sourceFile": "选中2.svg",
+    "zh": "选中（圆形）",
+    "en": "Check Circle",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "选中（圆形）",
+      "check circle",
+      "check-circle",
+      "check",
+      "circle",
+      "选中",
+      "完成",
+      "圆形",
+      "对勾",
+      "done",
+      "tick"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "clear-read",
+    "componentName": "ClearRead",
+    "sourceFile": "清除已读清理全部已读.svg",
+    "zh": "清理已读",
+    "en": "Clear Read",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "清理已读",
+      "clear read",
+      "clear-read",
+      "clear",
+      "read",
+      "清除",
+      "清理",
+      "扫把",
+      "clean",
+      "broom"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "clock",
+    "componentName": "Clock",
+    "sourceFile": "时间1.svg",
+    "zh": "时间（时钟）",
+    "en": "Clock",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "时间（时钟）",
+      "clock",
+      "时间",
+      "时钟",
+      "time",
+      "hour"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "clock-alt",
+    "componentName": "ClockAlt",
+    "sourceFile": "时间2.svg",
+    "zh": "时间（指针）",
+    "en": "Clock Solid",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "时间（指针）",
+      "clock solid",
+      "clock-alt",
+      "clock",
+      "alt",
+      "时间",
+      "时钟",
+      "schedule"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "close",
+    "componentName": "Close",
+    "sourceFile": "关闭1.svg",
+    "zh": "关闭",
+    "en": "Close",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "关闭",
+      "close",
+      "取消",
+      "叉号",
+      "x",
+      "cross"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "close-circle",
+    "componentName": "CloseCircle",
+    "sourceFile": "关闭2.svg",
+    "zh": "关闭（圆形）",
+    "en": "Close Circle",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "关闭（圆形）",
+      "close circle",
+      "close-circle",
+      "close",
+      "circle",
+      "关闭",
+      "取消",
+      "圆形",
+      "dismiss"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "contacts",
+    "componentName": "Contacts",
+    "sourceFile": "通讯录.svg",
+    "zh": "通讯录",
+    "en": "Contacts",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "通讯录",
+      "contacts",
+      "联系人",
+      "address-book",
+      "directory"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "download",
+    "componentName": "Download",
+    "sourceFile": "下载.svg",
+    "zh": "下载",
+    "en": "Download",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "下载",
+      "download",
+      "导出",
+      "save"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "edit",
+    "componentName": "Edit",
+    "sourceFile": "编辑.svg",
+    "zh": "编辑",
+    "en": "Edit",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "编辑",
+      "edit",
+      "修改",
+      "铅笔",
+      "pencil",
+      "write"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "eye",
+    "componentName": "Eye",
+    "sourceFile": "显示可见.svg",
+    "zh": "显示可见",
+    "en": "Eye Visible",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "显示可见",
+      "eye visible",
+      "eye",
+      "显示",
+      "可见",
+      "预览",
+      "visible",
+      "preview"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "eye-off",
+    "componentName": "EyeOff",
+    "sourceFile": "不显示不可见隐藏.svg",
+    "zh": "隐藏不可见",
+    "en": "Eye Off",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "隐藏不可见",
+      "eye off",
+      "eye-off",
+      "eye",
+      "off",
+      "隐藏",
+      "不可见",
+      "不显示",
+      "hidden"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "fast-forward",
+    "componentName": "FastForward",
+    "sourceFile": "快进.svg",
+    "zh": "快进",
+    "en": "Fast Forward",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "快进",
+      "fast forward",
+      "fast-forward",
+      "fast",
+      "forward",
+      "加速",
+      "media"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "file",
+    "componentName": "File",
+    "sourceFile": "文件2.svg",
+    "zh": "空白文件",
+    "en": "Blank File",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "空白文件",
+      "blank file",
+      "file",
+      "文件",
+      "纸张",
+      "sheet"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "file-text",
+    "componentName": "FileText",
+    "sourceFile": "文件.svg",
+    "zh": "文档文件",
+    "en": "Document File",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "文档文件",
+      "document file",
+      "file-text",
+      "file",
+      "text",
+      "文件",
+      "文档",
+      "document",
+      "page"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "filter",
+    "componentName": "Filter",
+    "sourceFile": "筛选.svg",
+    "zh": "筛选",
+    "en": "Filter",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "筛选",
+      "filter",
+      "漏斗",
+      "过滤",
+      "funnel"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "fingerprint",
+    "componentName": "Fingerprint",
+    "sourceFile": "指纹.svg",
+    "zh": "指纹识别",
+    "en": "Fingerprint",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "指纹识别",
+      "fingerprint",
+      "指纹",
+      "生物识别",
+      "安全",
+      "biometric",
+      "auth"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "folder",
+    "componentName": "Folder",
+    "sourceFile": "文件夹.svg",
+    "zh": "文件夹",
+    "en": "Folder",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "文件夹",
+      "folder",
+      "目录",
+      "directory"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "help",
+    "componentName": "Help",
+    "sourceFile": "帮助.svg",
+    "zh": "帮助",
+    "en": "Help",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "帮助",
+      "help",
+      "问号",
+      "支持",
+      "question",
+      "support"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "home",
+    "componentName": "Home",
+    "sourceFile": "主页.svg",
+    "zh": "主页",
+    "en": "Home",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "主页",
+      "home",
+      "首页",
+      "house",
+      "index"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "image",
+    "componentName": "Image",
+    "sourceFile": "图片照片.svg",
+    "zh": "图片照片",
+    "en": "Image Photo",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "图片照片",
+      "image photo",
+      "image",
+      "图片",
+      "照片",
+      "相册",
+      "picture",
+      "gallery"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "info",
+    "componentName": "Info",
+    "sourceFile": "信息.svg",
+    "zh": "信息",
+    "en": "Info",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "信息",
+      "info",
+      "详情",
+      "提示",
+      "information",
+      "about"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "issue",
+    "componentName": "Issue",
+    "sourceFile": "问题.svg",
+    "zh": "问题反馈",
+    "en": "Issue Question",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "问题反馈",
+      "issue question",
+      "issue",
+      "问题",
+      "疑问",
+      "bug",
+      "feedback"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "license-certificate",
+    "componentName": "LicenseCertificate",
+    "sourceFile": "排污许可证.svg",
+    "zh": "许可证档案",
+    "en": "Permit Certificate",
+    "category": "ui",
+    "sets": [
+      "env-monitoring",
+      "admin-template"
+    ],
+    "keywords": [
+      "许可证档案",
+      "permit certificate",
+      "license-certificate",
+      "license",
+      "certificate",
+      "排污许可证",
+      "证书",
+      "证照",
+      "permit"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "list",
+    "componentName": "List",
+    "sourceFile": "列表.svg",
+    "zh": "列表",
+    "en": "List",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "列表",
+      "list",
+      "菜单",
+      "清单",
+      "menu",
+      "items"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "minus",
+    "componentName": "Minus",
+    "sourceFile": "删除1.svg",
+    "zh": "移除减号",
+    "en": "Minus",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "移除减号",
+      "minus",
+      "删除",
+      "减号",
+      "移除",
+      "remove"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "minus-circle",
+    "componentName": "MinusCircle",
+    "sourceFile": "删除2.svg",
+    "zh": "移除（圆形）",
+    "en": "Minus Circle",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "移除（圆形）",
+      "minus circle",
+      "minus-circle",
+      "minus",
+      "circle",
+      "删除",
+      "减号",
+      "圆形",
+      "移除"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "more-horizontal",
+    "componentName": "MoreHorizontal",
+    "sourceFile": "更多进行中等待.svg",
+    "zh": "更多（进行中）",
+    "en": "More Horizontal",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "更多（进行中）",
+      "more horizontal",
+      "more-horizontal",
+      "more",
+      "horizontal",
+      "更多",
+      "进行中",
+      "等待",
+      "ellipsis",
+      "pending"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "other",
+    "componentName": "Other",
+    "sourceFile": "其他.svg",
+    "zh": "其他",
+    "en": "Other",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "其他",
+      "other",
+      "杂项",
+      "misc"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "pause",
+    "componentName": "Pause",
+    "sourceFile": "暂停1.svg",
+    "zh": "暂停",
+    "en": "Pause",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "暂停",
+      "pause",
+      "双竖线",
+      "挂起",
+      "media"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "pause-circle",
+    "componentName": "PauseCircle",
+    "sourceFile": "暂停2.svg",
+    "zh": "暂停（圆形）",
+    "en": "Pause Circle",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "暂停（圆形）",
+      "pause circle",
+      "pause-circle",
+      "pause",
+      "circle",
+      "暂停",
+      "圆形",
+      "media"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "phone-call",
+    "componentName": "PhoneCall",
+    "sourceFile": "呼叫电话手机通讯拨打.svg",
+    "zh": "电话呼叫",
+    "en": "Phone Call",
+    "category": "ui",
+    "sets": [
+      "admin-template",
+      "smart-city"
+    ],
+    "keywords": [
+      "电话呼叫",
+      "phone call",
+      "phone-call",
+      "phone",
+      "call",
+      "呼叫",
+      "电话",
+      "手机",
+      "拨打",
+      "telephone"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "phone-hangup",
+    "componentName": "PhoneHangup",
+    "sourceFile": "挂断.svg",
+    "zh": "挂断电话",
+    "en": "Hang Up",
+    "category": "ui",
+    "sets": [
+      "admin-template",
+      "smart-city"
+    ],
+    "keywords": [
+      "挂断电话",
+      "hang up",
+      "phone-hangup",
+      "phone",
+      "hangup",
+      "挂断",
+      "结束通话",
+      "end-call",
+      "phone-off"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "play",
+    "componentName": "Play",
+    "sourceFile": "播放1.svg",
+    "zh": "播放",
+    "en": "Play",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "播放",
+      "play",
+      "三角",
+      "开始",
+      "media",
+      "start"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "play-circle",
+    "componentName": "PlayCircle",
+    "sourceFile": "播放2.svg",
+    "zh": "播放（圆形）",
+    "en": "Play Circle",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "播放（圆形）",
+      "play circle",
+      "play-circle",
+      "play",
+      "circle",
+      "播放",
+      "圆形",
+      "media"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "plus",
+    "componentName": "Plus",
+    "sourceFile": "新增放大1.svg",
+    "zh": "新增放大",
+    "en": "Plus",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "新增放大",
+      "plus",
+      "新增",
+      "放大",
+      "加号",
+      "add",
+      "zoom-in"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "plus-circle",
+    "componentName": "PlusCircle",
+    "sourceFile": "新增2.svg",
+    "zh": "新增（圆形）",
+    "en": "Plus Circle",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "新增（圆形）",
+      "plus circle",
+      "plus-circle",
+      "plus",
+      "circle",
+      "新增",
+      "添加",
+      "加号",
+      "圆形",
+      "add"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "radio-checked",
+    "componentName": "RadioChecked",
+    "sourceFile": "单选选中.svg",
+    "zh": "单选选中",
+    "en": "Radio Checked",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "单选选中",
+      "radio checked",
+      "radio-checked",
+      "radio",
+      "checked",
+      "单选",
+      "选中",
+      "selected"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "radio-unchecked",
+    "componentName": "RadioUnchecked",
+    "sourceFile": "单选未选中.svg",
+    "zh": "单选未选中",
+    "en": "Radio Unchecked",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "单选未选中",
+      "radio unchecked",
+      "radio-unchecked",
+      "radio",
+      "unchecked",
+      "单选",
+      "未选中",
+      "空心圆"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "refresh",
+    "componentName": "Refresh",
+    "sourceFile": "刷新.svg",
+    "zh": "刷新",
+    "en": "Refresh",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "刷新",
+      "refresh",
+      "重载",
+      "同步",
+      "reload",
+      "sync"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "report-document",
+    "componentName": "ReportDocument",
+    "sourceFile": "报告应急预案.svg",
+    "zh": "报告预案",
+    "en": "Report Document",
+    "category": "ui",
+    "sets": [
+      "admin-template",
+      "smart-city"
+    ],
+    "keywords": [
+      "报告预案",
+      "report document",
+      "report-document",
+      "report",
+      "document",
+      "报告",
+      "应急预案",
+      "文档",
+      "plan"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "required-asterisk",
+    "componentName": "RequiredAsterisk",
+    "sourceFile": "必填项.svg",
+    "zh": "必填星号",
+    "en": "Required Asterisk",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "必填星号",
+      "required asterisk",
+      "required-asterisk",
+      "required",
+      "asterisk",
+      "必填",
+      "星号",
+      "表单"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "rewind",
+    "componentName": "Rewind",
+    "sourceFile": "快退.svg",
+    "zh": "快退",
+    "en": "Rewind",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "快退",
+      "rewind",
+      "回放",
+      "media",
+      "backward"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "screenshot",
+    "componentName": "Screenshot",
+    "sourceFile": "拍照截图.svg",
+    "zh": "拍照截图",
+    "en": "Screenshot",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "拍照截图",
+      "screenshot",
+      "拍照",
+      "截图",
+      "取景",
+      "capture",
+      "crop"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "search",
+    "componentName": "Search",
+    "sourceFile": "搜索查询查找.svg",
+    "zh": "搜索查询",
+    "en": "Search",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "搜索查询",
+      "search",
+      "搜索",
+      "查询",
+      "查找",
+      "放大镜",
+      "find"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "settings",
+    "componentName": "Settings",
+    "sourceFile": "设置.svg",
+    "zh": "系统设置",
+    "en": "Settings",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "系统设置",
+      "settings",
+      "设置",
+      "齿轮",
+      "配置",
+      "gear",
+      "config"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "share",
+    "componentName": "Share",
+    "sourceFile": "分享.svg",
+    "zh": "分享",
+    "en": "Share",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "分享",
+      "share",
+      "转发",
+      "export"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sidebar-toggle",
+    "componentName": "SidebarToggle",
+    "sourceFile": "折叠展开.svg",
+    "zh": "折叠展开",
+    "en": "Toggle Sidebar",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "折叠展开",
+      "toggle sidebar",
+      "sidebar-toggle",
+      "sidebar",
+      "toggle",
+      "折叠",
+      "展开",
+      "侧边栏",
+      "collapse",
+      "expand"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sort",
+    "componentName": "Sort",
+    "sourceFile": "表头排序.svg",
+    "zh": "表头排序",
+    "en": "Sort",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "表头排序",
+      "sort",
+      "排序",
+      "表头",
+      "升降序",
+      "order"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "star",
+    "componentName": "Star",
+    "sourceFile": "收藏1.svg",
+    "zh": "收藏（实心星）",
+    "en": "Star",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "收藏（实心星）",
+      "star",
+      "收藏",
+      "星标",
+      "favorite"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "star-outline",
+    "componentName": "StarOutline",
+    "sourceFile": "收藏2.svg",
+    "zh": "收藏（空心星）",
+    "en": "Star Outline",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "收藏（空心星）",
+      "star outline",
+      "star-outline",
+      "star",
+      "outline",
+      "收藏",
+      "星标",
+      "favorite"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "stop",
+    "componentName": "Stop",
+    "sourceFile": "停止1.svg",
+    "zh": "停止",
+    "en": "Stop",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "停止",
+      "stop",
+      "终止",
+      "方块",
+      "media"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "stop-circle",
+    "componentName": "StopCircle",
+    "sourceFile": "停止2.svg",
+    "zh": "停止（圆形）",
+    "en": "Stop Circle",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "停止（圆形）",
+      "stop circle",
+      "stop-circle",
+      "stop",
+      "circle",
+      "停止",
+      "圆形",
+      "media"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "table",
+    "componentName": "Table",
+    "sourceFile": "表格.svg",
+    "zh": "表格",
+    "en": "Table",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "表格",
+      "table",
+      "网格",
+      "data-table",
+      "grid"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "task-clipboard",
+    "componentName": "TaskClipboard",
+    "sourceFile": "任务.svg",
+    "zh": "任务清单",
+    "en": "Task Checklist",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "任务清单",
+      "task checklist",
+      "task-clipboard",
+      "task",
+      "clipboard",
+      "任务",
+      "待办",
+      "清单",
+      "todo"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "theme",
+    "componentName": "Theme",
+    "sourceFile": "主题.svg",
+    "zh": "主题换肤",
+    "en": "Theme",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "主题换肤",
+      "theme",
+      "主题",
+      "配色",
+      "palette",
+      "skin"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "trash",
+    "componentName": "Trash",
+    "sourceFile": "删除.svg",
+    "zh": "删除",
+    "en": "Trash",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "删除",
+      "trash",
+      "回收站",
+      "delete",
+      "remove"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "upload",
+    "componentName": "Upload",
+    "sourceFile": "上传.svg",
+    "zh": "上传",
+    "en": "Upload",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "上传",
+      "upload",
+      "导入",
+      "export",
+      "cloud-upload"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "user",
+    "componentName": "User",
+    "sourceFile": "头像用户账号登录.svg",
+    "zh": "用户账号",
+    "en": "User Account",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "用户账号",
+      "user account",
+      "user",
+      "头像",
+      "用户",
+      "账号",
+      "登录",
+      "profile",
+      "avatar"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "video-camera",
+    "componentName": "VideoCamera",
+    "sourceFile": "摄像.svg",
+    "zh": "摄像",
+    "en": "Video Camera",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "摄像",
+      "video camera",
+      "video-camera",
+      "video",
+      "camera",
+      "录制",
+      "录像",
+      "record"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "video-clip",
+    "componentName": "VideoClip",
+    "sourceFile": "视频.svg",
+    "zh": "视频",
+    "en": "Video Clip",
+    "category": "ui",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "视频",
+      "video clip",
+      "video-clip",
+      "video",
+      "clip",
+      "播放",
+      "film",
+      "media"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "video-meeting",
+    "componentName": "VideoMeeting",
+    "sourceFile": "视频会议视频通话融合通讯.svg",
+    "zh": "视频会议",
+    "en": "Video Meeting",
+    "category": "ui",
+    "sets": [
+      "admin-template",
+      "smart-city"
+    ],
+    "keywords": [
+      "视频会议",
+      "video meeting",
+      "video-meeting",
+      "video",
+      "meeting",
+      "通话",
+      "融合通讯",
+      "conference"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "arrow-down",
+    "componentName": "ArrowDown",
+    "sourceFile": "箭头（下降）.svg",
+    "zh": "下降箭头",
+    "en": "Arrow Down",
+    "category": "navigation",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "下降箭头",
+      "arrow down",
+      "arrow-down",
+      "arrow",
+      "down",
+      "下降",
+      "向下",
+      "跌"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "arrow-left",
+    "componentName": "ArrowLeft",
+    "sourceFile": "箭头（返回）上一步.svg",
+    "zh": "返回上一步",
+    "en": "Arrow Left",
+    "category": "navigation",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "返回上一步",
+      "arrow left",
+      "arrow-left",
+      "arrow",
+      "left",
+      "返回",
+      "上一步",
+      "左箭头",
+      "back"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "arrow-right",
+    "componentName": "ArrowRight",
+    "sourceFile": "箭头（前进）下一步.svg",
+    "zh": "前进下一步",
+    "en": "Arrow Right",
+    "category": "navigation",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "前进下一步",
+      "arrow right",
+      "arrow-right",
+      "arrow",
+      "right",
+      "前进",
+      "下一步",
+      "右箭头",
+      "next"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "arrow-up",
+    "componentName": "ArrowUp",
+    "sourceFile": "箭头（上升）.svg",
+    "zh": "上升箭头",
+    "en": "Arrow Up",
+    "category": "navigation",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "上升箭头",
+      "arrow up",
+      "arrow-up",
+      "arrow",
+      "up",
+      "上升",
+      "向上",
+      "涨"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "chevron-down",
+    "componentName": "ChevronDown",
+    "sourceFile": "下拉选择箭头.svg",
+    "zh": "下拉箭头",
+    "en": "Chevron Down",
+    "category": "navigation",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "下拉箭头",
+      "chevron down",
+      "chevron-down",
+      "chevron",
+      "down",
+      "下拉",
+      "选择",
+      "下箭头",
+      "dropdown"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "crosshair",
+    "componentName": "Crosshair",
+    "sourceFile": "定位.svg",
+    "zh": "中心定位",
+    "en": "Target Locate",
+    "category": "navigation",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "中心定位",
+      "target locate",
+      "crosshair",
+      "定位",
+      "靶心",
+      "校准",
+      "locate",
+      "target"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "enter-arrow",
+    "componentName": "EnterArrow",
+    "sourceFile": "箭头（点击进入）.svg",
+    "zh": "点击进入",
+    "en": "Enter Arrow",
+    "category": "navigation",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "点击进入",
+      "enter arrow",
+      "enter-arrow",
+      "enter",
+      "arrow",
+      "进入",
+      "跳转",
+      "链接",
+      "open"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "escape-route",
+    "componentName": "EscapeRoute",
+    "sourceFile": "逃生路线.svg",
+    "zh": "逃生路线",
+    "en": "Escape Route",
+    "category": "navigation",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "逃生路线",
+      "escape route",
+      "escape-route",
+      "escape",
+      "route",
+      "逃生",
+      "疏散",
+      "路线",
+      "exit",
+      "evacuation"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "exit-fullscreen",
+    "componentName": "ExitFullscreen",
+    "sourceFile": "退出全屏.svg",
+    "zh": "退出全屏",
+    "en": "Exit Fullscreen",
+    "category": "navigation",
+    "sets": [
+      "admin-template",
+      "gis-map"
+    ],
+    "keywords": [
+      "退出全屏",
+      "exit fullscreen",
+      "exit-fullscreen",
+      "exit",
+      "fullscreen",
+      "缩小",
+      "minimize",
+      "collapse"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "fullscreen",
+    "componentName": "Fullscreen",
+    "sourceFile": "全屏.svg",
+    "zh": "全屏",
+    "en": "Fullscreen",
+    "category": "navigation",
+    "sets": [
+      "admin-template",
+      "gis-map"
+    ],
+    "keywords": [
+      "全屏",
+      "fullscreen",
+      "最大化",
+      "maximize",
+      "expand"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "location-marker",
+    "componentName": "LocationMarker",
+    "sourceFile": "点位地址.svg",
+    "zh": "点位地址",
+    "en": "Location Marker",
+    "category": "navigation",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "点位地址",
+      "location marker",
+      "location-marker",
+      "location",
+      "marker",
+      "点位",
+      "地址",
+      "place"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "map-pin",
+    "componentName": "MapPin",
+    "sourceFile": "地图定位.svg",
+    "zh": "地图定位",
+    "en": "Map Pin",
+    "category": "navigation",
+    "sets": [
+      "gis-map",
+      "admin-template"
+    ],
+    "keywords": [
+      "地图定位",
+      "map pin",
+      "map-pin",
+      "map",
+      "pin",
+      "定位",
+      "坐标",
+      "location"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "move",
+    "componentName": "Move",
+    "sourceFile": "移动.svg",
+    "zh": "移动拖拽",
+    "en": "Move Drag",
+    "category": "navigation",
+    "sets": [
+      "gis-map",
+      "admin-template"
+    ],
+    "keywords": [
+      "移动拖拽",
+      "move drag",
+      "move",
+      "移动",
+      "平移",
+      "pan",
+      "drag"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "reset-view",
+    "componentName": "ResetView",
+    "sourceFile": "复位重置视角.svg",
+    "zh": "复位视角",
+    "en": "Reset View",
+    "category": "navigation",
+    "sets": [
+      "gis-map",
+      "admin-template"
+    ],
+    "keywords": [
+      "复位视角",
+      "reset view",
+      "reset-view",
+      "reset",
+      "view",
+      "复位",
+      "重置",
+      "视角",
+      "center"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "route",
+    "componentName": "Route",
+    "sourceFile": "路线.svg",
+    "zh": "路径路线",
+    "en": "Route",
+    "category": "navigation",
+    "sets": [
+      "gis-map",
+      "smart-city"
+    ],
+    "keywords": [
+      "路径路线",
+      "route",
+      "路线",
+      "轨迹",
+      "导航",
+      "path"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "skip-back",
+    "componentName": "SkipBack",
+    "sourceFile": "上一个.svg",
+    "zh": "上一项",
+    "en": "Skip Back",
+    "category": "navigation",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "上一项",
+      "skip back",
+      "skip-back",
+      "skip",
+      "back",
+      "上一个",
+      "上一页",
+      "上一曲",
+      "prev",
+      "chevron-left",
+      "media"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "skip-forward",
+    "componentName": "SkipForward",
+    "sourceFile": "下一个.svg",
+    "zh": "下一项",
+    "en": "Skip Forward",
+    "category": "navigation",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "下一项",
+      "skip forward",
+      "skip-forward",
+      "skip",
+      "forward",
+      "下一个",
+      "下一页",
+      "下一曲",
+      "next",
+      "chevron-right",
+      "media"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "stretch",
+    "componentName": "Stretch",
+    "sourceFile": "拉伸.svg",
+    "zh": "拉伸调整",
+    "en": "Stretch",
+    "category": "navigation",
+    "sets": [
+      "gis-map",
+      "admin-template"
+    ],
+    "keywords": [
+      "拉伸调整",
+      "stretch",
+      "拉伸",
+      "拖拽",
+      "缩放",
+      "resize"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "trajectory",
+    "componentName": "Trajectory",
+    "sourceFile": "轨迹.svg",
+    "zh": "运动轨迹",
+    "en": "Trajectory",
+    "category": "navigation",
+    "sets": [
+      "gis-map",
+      "smart-city"
+    ],
+    "keywords": [
+      "运动轨迹",
+      "trajectory",
+      "轨迹",
+      "回放",
+      "track",
+      "trace"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "zoom-area",
+    "componentName": "ZoomArea",
+    "sourceFile": "放大区域.svg",
+    "zh": "放大区域",
+    "en": "Zoom Area",
+    "category": "navigation",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "放大区域",
+      "zoom area",
+      "zoom-area",
+      "zoom",
+      "area",
+      "放大",
+      "区域",
+      "focus"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "zoom-in-box",
+    "componentName": "ZoomInBox",
+    "sourceFile": "框选放大.svg",
+    "zh": "框选放大",
+    "en": "Zoom In Box",
+    "category": "navigation",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "框选放大",
+      "zoom in box",
+      "zoom-in-box",
+      "zoom",
+      "in",
+      "box",
+      "框选",
+      "放大",
+      "zoom-in"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "zoom-out-box",
+    "componentName": "ZoomOutBox",
+    "sourceFile": "框选缩小.svg",
+    "zh": "框选缩小",
+    "en": "Zoom Out Box",
+    "category": "navigation",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "框选缩小",
+      "zoom out box",
+      "zoom-out-box",
+      "zoom",
+      "out",
+      "box",
+      "框选",
+      "缩小",
+      "zoom-out"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "alert-circle",
+    "componentName": "AlertCircle",
+    "sourceFile": "警告2事件事故.svg",
+    "zh": "警告事故（圆形）",
+    "en": "Alert Circle",
+    "category": "alerts",
+    "sets": [
+      "admin-template",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "警告事故（圆形）",
+      "alert circle",
+      "alert-circle",
+      "alert",
+      "circle",
+      "警告",
+      "事件",
+      "事故",
+      "exclamation",
+      "warning"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "alert-triangle",
+    "componentName": "AlertTriangle",
+    "sourceFile": "警告1事件事故.svg",
+    "zh": "警告事故（三角）",
+    "en": "Alert Triangle",
+    "category": "alerts",
+    "sets": [
+      "admin-template",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "警告事故（三角）",
+      "alert triangle",
+      "alert-triangle",
+      "alert",
+      "triangle",
+      "警告",
+      "事件",
+      "事故",
+      "warning",
+      "hazard"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "blind-plate-work",
+    "componentName": "BlindPlateWork",
+    "sourceFile": "盲板抽堵作业.svg",
+    "zh": "盲板抽堵作业",
+    "en": "Blind Plate Work",
+    "category": "alerts",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "盲板抽堵作业",
+      "blind plate work",
+      "blind-plate-work",
+      "blind",
+      "plate",
+      "work",
+      "盲板",
+      "抽堵",
+      "管道作业",
+      "valve"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "closed-management",
+    "componentName": "ClosedManagement",
+    "sourceFile": "封闭化.svg",
+    "zh": "封闭化管理",
+    "en": "Closed-Zone Gate",
+    "category": "alerts",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "封闭化管理",
+      "closed-zone gate",
+      "closed-management",
+      "closed",
+      "management",
+      "封闭化",
+      "门禁",
+      "园区",
+      "gate"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "complaint-event",
+    "componentName": "ComplaintEvent",
+    "sourceFile": "投诉事件.svg",
+    "zh": "投诉事件",
+    "en": "Complaint Event",
+    "category": "alerts",
+    "sets": [
+      "smart-city",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "投诉事件",
+      "complaint event",
+      "complaint-event",
+      "complaint",
+      "event",
+      "投诉",
+      "信访",
+      "举报"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "confined-space-work",
+    "componentName": "ConfinedSpaceWork",
+    "sourceFile": "受限空间作业.svg",
+    "zh": "受限空间作业",
+    "en": "Confined Space Work",
+    "category": "alerts",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "受限空间作业",
+      "confined space work",
+      "confined-space-work",
+      "confined",
+      "space",
+      "work",
+      "受限空间",
+      "作业",
+      "密闭"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "emergency-command",
+    "componentName": "EmergencyCommand",
+    "sourceFile": "应急指挥.svg",
+    "zh": "应急指挥",
+    "en": "Emergency Command",
+    "category": "alerts",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "应急指挥",
+      "emergency command",
+      "emergency-command",
+      "emergency",
+      "command",
+      "应急",
+      "指挥",
+      "调度"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "emergency-event",
+    "componentName": "EmergencyEvent",
+    "sourceFile": "应急事件.svg",
+    "zh": "应急事件",
+    "en": "Emergency Event",
+    "category": "alerts",
+    "sets": [
+      "env-monitoring",
+      "smart-city"
+    ],
+    "keywords": [
+      "应急事件",
+      "emergency event",
+      "emergency-event",
+      "emergency",
+      "event",
+      "应急",
+      "事件",
+      "报警事件",
+      "incident"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "emergency-supplies",
+    "componentName": "EmergencySupplies",
+    "sourceFile": "应急物资.svg",
+    "zh": "应急物资",
+    "en": "Emergency Supplies",
+    "category": "alerts",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "应急物资",
+      "emergency supplies",
+      "emergency-supplies",
+      "emergency",
+      "supplies",
+      "应急",
+      "物资",
+      "救援包"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "emergency-support",
+    "componentName": "EmergencySupport",
+    "sourceFile": "应急保障.svg",
+    "zh": "应急保障",
+    "en": "Emergency Support",
+    "category": "alerts",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "应急保障",
+      "emergency support",
+      "emergency-support",
+      "emergency",
+      "support",
+      "应急",
+      "保障",
+      "护航"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "excavation-work",
+    "componentName": "ExcavationWork",
+    "sourceFile": "动土作业.svg",
+    "zh": "动土作业",
+    "en": "Excavation Work",
+    "category": "alerts",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "动土作业",
+      "excavation work",
+      "excavation-work",
+      "excavation",
+      "work",
+      "动土",
+      "施工",
+      "作业",
+      "digging"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "field-command",
+    "componentName": "FieldCommand",
+    "sourceFile": "现场指挥.svg",
+    "zh": "现场指挥",
+    "en": "Field Command",
+    "category": "alerts",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "现场指挥",
+      "field command",
+      "field-command",
+      "field",
+      "command",
+      "现场",
+      "指挥",
+      "旗帜",
+      "onsite"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "fire-hydrant",
+    "componentName": "FireHydrant",
+    "sourceFile": "消防栓.svg",
+    "zh": "消防栓",
+    "en": "Fire Hydrant",
+    "category": "alerts",
+    "sets": [
+      "smart-city",
+      "industrial-park"
+    ],
+    "keywords": [
+      "消防栓",
+      "fire hydrant",
+      "fire-hydrant",
+      "fire",
+      "hydrant",
+      "消防",
+      "灭火",
+      "消火栓"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "flame-hazard",
+    "componentName": "FlameHazard",
+    "sourceFile": "火易燃易爆.svg",
+    "zh": "易燃易爆",
+    "en": "Flammable Hazard",
+    "category": "alerts",
+    "sets": [
+      "industrial-park",
+      "smart-city"
+    ],
+    "keywords": [
+      "易燃易爆",
+      "flammable hazard",
+      "flame-hazard",
+      "flame",
+      "hazard",
+      "火",
+      "易燃",
+      "易爆",
+      "火灾",
+      "fire"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "geofence",
+    "componentName": "Geofence",
+    "sourceFile": "电子围栏.svg",
+    "zh": "电子围栏",
+    "en": "Geofence",
+    "category": "alerts",
+    "sets": [
+      "gis-map",
+      "industrial-park"
+    ],
+    "keywords": [
+      "电子围栏",
+      "geofence",
+      "边界",
+      "越界",
+      "fence"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "governance-control",
+    "componentName": "GovernanceControl",
+    "sourceFile": "管控.svg",
+    "zh": "管控治理",
+    "en": "Control & Governance",
+    "category": "alerts",
+    "sets": [
+      "env-monitoring",
+      "industrial-park"
+    ],
+    "keywords": [
+      "管控治理",
+      "control & governance",
+      "governance-control",
+      "governance",
+      "control",
+      "管控",
+      "控制",
+      "治理"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "hazardous-waste",
+    "componentName": "HazardousWaste",
+    "sourceFile": "工业危废危废有毒有害.svg",
+    "zh": "工业危废",
+    "en": "Hazardous Waste",
+    "category": "alerts",
+    "sets": [
+      "env-monitoring",
+      "industrial-park"
+    ],
+    "keywords": [
+      "工业危废",
+      "hazardous waste",
+      "hazardous-waste",
+      "hazardous",
+      "waste",
+      "危废",
+      "有毒有害",
+      "骷髅",
+      "danger"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "hazardous-yard",
+    "componentName": "HazardousYard",
+    "sourceFile": "危废堆场.svg",
+    "zh": "危废堆场",
+    "en": "Hazardous Waste Yard",
+    "category": "alerts",
+    "sets": [
+      "industrial-park",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "危废堆场",
+      "hazardous waste yard",
+      "hazardous-yard",
+      "hazardous",
+      "yard",
+      "危废",
+      "堆场",
+      "贮存",
+      "storage"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "inspection-event",
+    "componentName": "InspectionEvent",
+    "sourceFile": "巡检巡查事件.svg",
+    "zh": "巡检巡查事件",
+    "en": "Inspection Event",
+    "category": "alerts",
+    "sets": [
+      "env-monitoring",
+      "industrial-park"
+    ],
+    "keywords": [
+      "巡检巡查事件",
+      "inspection event",
+      "inspection-event",
+      "inspection",
+      "event",
+      "巡检",
+      "巡查",
+      "事件",
+      "patrol",
+      "audit"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "lifting-work",
+    "componentName": "LiftingWork",
+    "sourceFile": "吊装作业.svg",
+    "zh": "吊装作业",
+    "en": "Lifting Operation",
+    "category": "alerts",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "吊装作业",
+      "lifting operation",
+      "lifting-work",
+      "lifting",
+      "work",
+      "吊装",
+      "起重",
+      "作业",
+      "crane"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "major-hazard",
+    "componentName": "MajorHazard",
+    "sourceFile": "重大危险源.svg",
+    "zh": "重大危险源",
+    "en": "Major Hazard Source",
+    "category": "alerts",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "重大危险源",
+      "major hazard source",
+      "major-hazard",
+      "major",
+      "hazard",
+      "危险源",
+      "安全",
+      "重点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "public-supervision",
+    "componentName": "PublicSupervision",
+    "sourceFile": "公众监督.svg",
+    "zh": "公众监督",
+    "en": "Public Supervision",
+    "category": "alerts",
+    "sets": [
+      "smart-city",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "公众监督",
+      "public supervision",
+      "public-supervision",
+      "public",
+      "supervision",
+      "公众",
+      "监督",
+      "举报"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "radiation",
+    "componentName": "Radiation",
+    "sourceFile": "辐射.svg",
+    "zh": "核与辐射",
+    "en": "Radiation",
+    "category": "alerts",
+    "sets": [
+      "env-monitoring",
+      "industrial-park"
+    ],
+    "keywords": [
+      "核与辐射",
+      "radiation",
+      "辐射",
+      "核",
+      "电离",
+      "nuclear",
+      "hazard"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "report-event",
+    "componentName": "ReportEvent",
+    "sourceFile": "上报事件.svg",
+    "zh": "上报事件",
+    "en": "Report Event",
+    "category": "alerts",
+    "sets": [
+      "env-monitoring",
+      "smart-city"
+    ],
+    "keywords": [
+      "上报事件",
+      "report event",
+      "report-event",
+      "report",
+      "event",
+      "上报",
+      "提交",
+      "事件",
+      "submit"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "rescue-team",
+    "componentName": "RescueTeam",
+    "sourceFile": "救援队伍.svg",
+    "zh": "救援队伍",
+    "en": "Rescue Team",
+    "category": "alerts",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "救援队伍",
+      "rescue team",
+      "rescue-team",
+      "rescue",
+      "team",
+      "救援",
+      "队伍",
+      "抢险"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "rescue-vehicle",
+    "componentName": "RescueVehicle",
+    "sourceFile": "救援车辆应急车辆.svg",
+    "zh": "应急救援车辆",
+    "en": "Rescue Vehicle",
+    "category": "alerts",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "应急救援车辆",
+      "rescue vehicle",
+      "rescue-vehicle",
+      "rescue",
+      "vehicle",
+      "救援车",
+      "应急车",
+      "消防",
+      "ambulance"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "risk-unit",
+    "componentName": "RiskUnit",
+    "sourceFile": "风险单元.svg",
+    "zh": "风险单元",
+    "en": "Risk Unit",
+    "category": "alerts",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "风险单元",
+      "risk unit",
+      "risk-unit",
+      "risk",
+      "unit",
+      "风险",
+      "单元",
+      "安全"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "risk-unit-video",
+    "componentName": "RiskUnitVideo",
+    "sourceFile": "风险单元视频.svg",
+    "zh": "风险单元视频",
+    "en": "Risk Unit Video",
+    "category": "alerts",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "风险单元视频",
+      "risk unit video",
+      "risk-unit-video",
+      "risk",
+      "unit",
+      "video",
+      "风险单元",
+      "视频",
+      "监控",
+      "camera"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "road-closure-work",
+    "componentName": "RoadClosureWork",
+    "sourceFile": "断路作业.svg",
+    "zh": "断路作业",
+    "en": "Road Closure Work",
+    "category": "alerts",
+    "sets": [
+      "industrial-park",
+      "smart-city"
+    ],
+    "keywords": [
+      "断路作业",
+      "road closure work",
+      "road-closure-work",
+      "road",
+      "closure",
+      "work",
+      "断路",
+      "封路",
+      "作业",
+      "roadblock"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "routine-inspection",
+    "componentName": "RoutineInspection",
+    "sourceFile": "日常巡查.svg",
+    "zh": "日常巡查",
+    "en": "Routine Inspection",
+    "category": "alerts",
+    "sets": [
+      "env-monitoring"
+    ],
+    "keywords": [
+      "日常巡查",
+      "routine inspection",
+      "routine-inspection",
+      "routine",
+      "inspection",
+      "巡查",
+      "检查",
+      "日常",
+      "check"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "shelter",
+    "componentName": "Shelter",
+    "sourceFile": "避难场所.svg",
+    "zh": "避难场所",
+    "en": "Emergency Shelter",
+    "category": "alerts",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "避难场所",
+      "emergency shelter",
+      "shelter",
+      "避难",
+      "安置",
+      "应急"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "shield-check",
+    "componentName": "ShieldCheck",
+    "sourceFile": "安全.svg",
+    "zh": "安全防护",
+    "en": "Shield Safety",
+    "category": "alerts",
+    "sets": [
+      "admin-template",
+      "industrial-park"
+    ],
+    "keywords": [
+      "安全防护",
+      "shield safety",
+      "shield-check",
+      "shield",
+      "check",
+      "安全",
+      "盾牌",
+      "防护",
+      "security",
+      "safety"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "siren-alert",
+    "componentName": "SirenAlert",
+    "sourceFile": "预警事件报警.svg",
+    "zh": "预警报警",
+    "en": "Siren Alert",
+    "category": "alerts",
+    "sets": [
+      "admin-template",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "预警报警",
+      "siren alert",
+      "siren-alert",
+      "siren",
+      "alert",
+      "预警",
+      "报警",
+      "警报器",
+      "alarm"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "toxic-hazard",
+    "componentName": "ToxicHazard",
+    "sourceFile": "有毒有害应急事件.svg",
+    "zh": "有毒有害事件",
+    "en": "Toxic Hazard",
+    "category": "alerts",
+    "sets": [
+      "env-monitoring",
+      "industrial-park"
+    ],
+    "keywords": [
+      "有毒有害事件",
+      "toxic hazard",
+      "toxic-hazard",
+      "toxic",
+      "hazard",
+      "有毒",
+      "有害",
+      "危化",
+      "应急",
+      "poison"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "verification-event",
+    "componentName": "VerificationEvent",
+    "sourceFile": "核查事件.svg",
+    "zh": "核查事件",
+    "en": "Verification Event",
+    "category": "alerts",
+    "sets": [
+      "env-monitoring"
+    ],
+    "keywords": [
+      "核查事件",
+      "verification event",
+      "verification-event",
+      "verification",
+      "event",
+      "核查",
+      "复核",
+      "事件",
+      "verify"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "working-at-height",
+    "componentName": "WorkingAtHeight",
+    "sourceFile": "高处作业.svg",
+    "zh": "高处作业",
+    "en": "Working at Height",
+    "category": "alerts",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "高处作业",
+      "working at height",
+      "working-at-height",
+      "working",
+      "at",
+      "height",
+      "高处",
+      "登高",
+      "安全带"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "admin-division",
+    "componentName": "AdminDivision",
+    "sourceFile": "行政区划.svg",
+    "zh": "行政区划",
+    "en": "Administrative Division",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "smart-city"
+    ],
+    "keywords": [
+      "行政区划",
+      "administrative division",
+      "admin-division",
+      "admin",
+      "division",
+      "边界",
+      "区域",
+      "region"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "handover-section",
+    "componentName": "HandoverSection",
+    "sourceFile": "交接断面.svg",
+    "zh": "交接断面",
+    "en": "Handover Section",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "water-conservancy"
+    ],
+    "keywords": [
+      "交接断面",
+      "handover section",
+      "handover-section",
+      "handover",
+      "section",
+      "交接",
+      "断面",
+      "考核"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "handover-section-manual",
+    "componentName": "HandoverSectionManual",
+    "sourceFile": "交接断面（手工）.svg",
+    "zh": "交接断面（手工）",
+    "en": "Manual Handover Section",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "water-conservancy"
+    ],
+    "keywords": [
+      "交接断面（手工）",
+      "manual handover section",
+      "handover-section-manual",
+      "handover",
+      "section",
+      "manual",
+      "交接",
+      "断面",
+      "手工"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "hz-enforcement",
+    "componentName": "HzEnforcement",
+    "sourceFile": "杭州-执法.svg",
+    "zh": "杭州·执法",
+    "en": "Enforcement Badge",
+    "category": "admin-badges",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "杭州·执法",
+      "enforcement badge",
+      "hz-enforcement",
+      "hz",
+      "enforcement",
+      "杭州",
+      "执法",
+      "监督",
+      "law"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "hz-permit",
+    "componentName": "HzPermit",
+    "sourceFile": "杭州-许可.svg",
+    "zh": "杭州·许可",
+    "en": "Permit Badge",
+    "category": "admin-badges",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "杭州·许可",
+      "permit badge",
+      "hz-permit",
+      "hz",
+      "permit",
+      "杭州",
+      "许可",
+      "审批",
+      "license"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "hz-smart-service",
+    "componentName": "HzSmartService",
+    "sourceFile": "杭州-智管服.svg",
+    "zh": "杭州·智管服",
+    "en": "Smart Governance Badge",
+    "category": "admin-badges",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "杭州·智管服",
+      "smart governance badge",
+      "hz-smart-service",
+      "hz",
+      "smart",
+      "service",
+      "杭州",
+      "智管服",
+      "服务",
+      "governance"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "monitoring-point",
+    "componentName": "MonitoringPoint",
+    "sourceFile": "监测点.svg",
+    "zh": "监测点",
+    "en": "Monitoring Point",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "监测点",
+      "monitoring point",
+      "monitoring-point",
+      "monitoring",
+      "point",
+      "点位",
+      "station"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "monitoring-scope",
+    "componentName": "MonitoringScope",
+    "sourceFile": "监测.svg",
+    "zh": "监测总览",
+    "en": "Monitoring Scope",
+    "category": "admin-badges",
+    "sets": [
+      "env-monitoring"
+    ],
+    "keywords": [
+      "监测总览",
+      "monitoring scope",
+      "monitoring-scope",
+      "monitoring",
+      "scope",
+      "监测",
+      "检测",
+      "inspect"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sensitive-point",
+    "componentName": "SensitivePoint",
+    "sourceFile": "敏感点.svg",
+    "zh": "敏感点",
+    "en": "Sensitive Point",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "敏感点",
+      "sensitive point",
+      "sensitive-point",
+      "sensitive",
+      "point",
+      "保护点",
+      "receptor"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sensitive-receptor",
+    "componentName": "SensitiveReceptor",
+    "sourceFile": "环境敏感受体重点保护对象.svg",
+    "zh": "环境敏感受体",
+    "en": "Sensitive Receptor",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "环境敏感受体",
+      "sensitive receptor",
+      "sensitive-receptor",
+      "sensitive",
+      "receptor",
+      "敏感",
+      "重点保护",
+      "受体",
+      "target"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-background",
+    "componentName": "StationBackground",
+    "sourceFile": "背景站.svg",
+    "zh": "背景站",
+    "en": "Background Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "air-quality"
+    ],
+    "keywords": [
+      "背景站",
+      "background station",
+      "station-background",
+      "station",
+      "background",
+      "背景",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-border",
+    "componentName": "StationBorder",
+    "sourceFile": "边界站.svg",
+    "zh": "边界站",
+    "en": "Border Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "边界站",
+      "border station",
+      "station-border",
+      "station",
+      "border",
+      "边界",
+      "交界",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-cabin",
+    "componentName": "StationCabin",
+    "sourceFile": "方舱站.svg",
+    "zh": "方舱站",
+    "en": "Cabin Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "方舱站",
+      "cabin station",
+      "station-cabin",
+      "station",
+      "cabin",
+      "方舱",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-county",
+    "componentName": "StationCounty",
+    "sourceFile": "县控站.svg",
+    "zh": "县控站",
+    "en": "County Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "县控站",
+      "county station",
+      "station-county",
+      "station",
+      "county",
+      "县",
+      "县控",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-county-manual",
+    "componentName": "StationCountyManual",
+    "sourceFile": "县控站（手工）.svg",
+    "zh": "县控站（手工）",
+    "en": "County Manual Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "县控站（手工）",
+      "county manual station",
+      "station-county-manual",
+      "station",
+      "county",
+      "manual",
+      "县",
+      "县控",
+      "手工"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-district",
+    "componentName": "StationDistrict",
+    "sourceFile": "区控站.svg",
+    "zh": "区控站",
+    "en": "District Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "区控站",
+      "district station",
+      "station-district",
+      "station",
+      "district",
+      "区",
+      "区控",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-fence-line",
+    "componentName": "StationFenceLine",
+    "sourceFile": "厂界站.svg",
+    "zh": "厂界站",
+    "en": "Fence-line Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "厂界站",
+      "fence-line station",
+      "station-fence-line",
+      "station",
+      "fence",
+      "line",
+      "厂界",
+      "站点",
+      "boundary"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-fixed",
+    "componentName": "StationFixed",
+    "sourceFile": "固定站.svg",
+    "zh": "固定站",
+    "en": "Fixed Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "固定站",
+      "fixed station",
+      "station-fixed",
+      "station",
+      "fixed",
+      "固定",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-grid-eval",
+    "componentName": "StationGridEval",
+    "sourceFile": "网格评价站.svg",
+    "zh": "网格评价站",
+    "en": "Grid Evaluation Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "air-quality"
+    ],
+    "keywords": [
+      "网格评价站",
+      "grid evaluation station",
+      "station-grid-eval",
+      "station",
+      "grid",
+      "eval",
+      "网格",
+      "评价",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-micro",
+    "componentName": "StationMicro",
+    "sourceFile": "微型站.svg",
+    "zh": "微型站",
+    "en": "Micro Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "air-quality"
+    ],
+    "keywords": [
+      "微型站",
+      "micro station",
+      "station-micro",
+      "station",
+      "micro",
+      "微型",
+      "微站",
+      "空气"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-municipal",
+    "componentName": "StationMunicipal",
+    "sourceFile": "市控站.svg",
+    "zh": "市控站",
+    "en": "Municipal Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "市控站",
+      "municipal station",
+      "station-municipal",
+      "station",
+      "municipal",
+      "市",
+      "市控",
+      "站点",
+      "city"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-municipal-manual",
+    "componentName": "StationMunicipalManual",
+    "sourceFile": "市控站（手工）.svg",
+    "zh": "市控站（手工）",
+    "en": "Municipal Manual Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "市控站（手工）",
+      "municipal manual station",
+      "station-municipal-manual",
+      "station",
+      "municipal",
+      "manual",
+      "市",
+      "市控",
+      "手工"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-national",
+    "componentName": "StationNational",
+    "sourceFile": "国控站.svg",
+    "zh": "国控站",
+    "en": "National Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "国控站",
+      "national station",
+      "station-national",
+      "station",
+      "national",
+      "国",
+      "国控",
+      "站点",
+      "badge"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-national-manual",
+    "componentName": "StationNationalManual",
+    "sourceFile": "国控站（手工）.svg",
+    "zh": "国控站（手工）",
+    "en": "National Manual Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "国控站（手工）",
+      "national manual station",
+      "station-national-manual",
+      "station",
+      "national",
+      "manual",
+      "国",
+      "国控",
+      "手工"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-prefectural",
+    "componentName": "StationPrefectural",
+    "sourceFile": "州控站.svg",
+    "zh": "州控站",
+    "en": "Prefectural Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "州控站",
+      "prefectural station",
+      "station-prefectural",
+      "station",
+      "prefectural",
+      "州",
+      "州控",
+      "站点",
+      "prefecture"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-provincial",
+    "componentName": "StationProvincial",
+    "sourceFile": "省控站.svg",
+    "zh": "省控站",
+    "en": "Provincial Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "省控站",
+      "provincial station",
+      "station-provincial",
+      "station",
+      "provincial",
+      "省",
+      "省控",
+      "站点",
+      "badge"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-provincial-manual",
+    "componentName": "StationProvincialManual",
+    "sourceFile": "省控站（手工）.svg",
+    "zh": "省控站（手工）",
+    "en": "Provincial Manual Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "省控站（手工）",
+      "provincial manual station",
+      "station-provincial-manual",
+      "station",
+      "provincial",
+      "manual",
+      "省",
+      "省控",
+      "手工"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-roadside",
+    "componentName": "StationRoadside",
+    "sourceFile": "路边站.svg",
+    "zh": "路边站",
+    "en": "Roadside Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "air-quality"
+    ],
+    "keywords": [
+      "路边站",
+      "roadside station",
+      "station-roadside",
+      "station",
+      "roadside",
+      "路边",
+      "交通",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-special",
+    "componentName": "StationSpecial",
+    "sourceFile": "特殊站.svg",
+    "zh": "特殊站",
+    "en": "Special Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "特殊站",
+      "special station",
+      "station-special",
+      "station",
+      "special",
+      "特殊",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-standard",
+    "componentName": "StationStandard",
+    "sourceFile": "常规站.svg",
+    "zh": "常规站",
+    "en": "Standard Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "常规站",
+      "standard station",
+      "station-standard",
+      "station",
+      "standard",
+      "常规",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-street",
+    "componentName": "StationStreet",
+    "sourceFile": "街道站.svg",
+    "zh": "街道站",
+    "en": "Street Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "街道站",
+      "street station",
+      "station-street",
+      "station",
+      "street",
+      "街",
+      "街道",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-super",
+    "componentName": "StationSuper",
+    "sourceFile": "超级站.svg",
+    "zh": "超级站",
+    "en": "Super Monitoring Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "air-quality"
+    ],
+    "keywords": [
+      "超级站",
+      "super monitoring station",
+      "station-super",
+      "station",
+      "super",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-township",
+    "componentName": "StationTownship",
+    "sourceFile": "乡镇站.svg",
+    "zh": "乡镇站",
+    "en": "Township Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "乡镇站",
+      "township station",
+      "station-township",
+      "station",
+      "township",
+      "乡",
+      "乡镇",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "station-waypoint",
+    "componentName": "StationWaypoint",
+    "sourceFile": "途经站.svg",
+    "zh": "途经站",
+    "en": "Waypoint Station",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "途经站",
+      "waypoint station",
+      "station-waypoint",
+      "station",
+      "waypoint",
+      "途经",
+      "中转",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "test-point",
+    "componentName": "TestPoint",
+    "sourceFile": "测点.svg",
+    "zh": "测点",
+    "en": "Measurement Point",
+    "category": "admin-badges",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "测点",
+      "measurement point",
+      "test-point",
+      "test",
+      "point",
+      "采样点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "algae-monitoring",
+    "componentName": "AlgaeMonitoring",
+    "sourceFile": "藻类藻密度监测点.svg",
+    "zh": "藻密度监测点",
+    "en": "Algae Monitoring Point",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "藻密度监测点",
+      "algae monitoring point",
+      "algae-monitoring",
+      "algae",
+      "monitoring",
+      "藻类",
+      "藻密度",
+      "蓝藻"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "aquatic-reserve",
+    "componentName": "AquaticReserve",
+    "sourceFile": "水生态保护区.svg",
+    "zh": "水生态保护区",
+    "en": "Aquatic Ecological Reserve",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "水生态保护区",
+      "aquatic ecological reserve",
+      "aquatic-reserve",
+      "aquatic",
+      "reserve",
+      "水生态",
+      "保护区",
+      "湿地"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "black-odorous-water",
+    "componentName": "BlackOdorousWater",
+    "sourceFile": "黑臭1.svg",
+    "zh": "黑臭水体",
+    "en": "Black-Odorous Water",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "黑臭水体",
+      "black-odorous water",
+      "black-odorous-water",
+      "black",
+      "odorous",
+      "water",
+      "黑臭",
+      "水污染",
+      "异味",
+      "polluted-water"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "black-odorous-water-alt",
+    "componentName": "BlackOdorousWaterAlt",
+    "sourceFile": "黑臭2.svg",
+    "zh": "黑臭水体（治理）",
+    "en": "Polluted Water Alert",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "黑臭水体（治理）",
+      "polluted water alert",
+      "black-odorous-water-alt",
+      "black",
+      "odorous",
+      "water",
+      "alt",
+      "黑臭",
+      "水污染",
+      "告警",
+      "polluted"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "box-culvert",
+    "componentName": "BoxCulvert",
+    "sourceFile": "箱涵.svg",
+    "zh": "箱涵",
+    "en": "Box Culvert",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "箱涵",
+      "box culvert",
+      "box-culvert",
+      "box",
+      "culvert",
+      "涵洞",
+      "排水"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "combined-sewer-outlet",
+    "componentName": "CombinedSewerOutlet",
+    "sourceFile": "雨污混排口.svg",
+    "zh": "雨污混排口",
+    "en": "Combined Sewer Outlet",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "雨污混排口",
+      "combined sewer outlet",
+      "combined-sewer-outlet",
+      "combined",
+      "sewer",
+      "outlet",
+      "雨污混排",
+      "排口",
+      "混接"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "constructed-wetland",
+    "componentName": "ConstructedWetland",
+    "sourceFile": "人工湿地.svg",
+    "zh": "人工湿地",
+    "en": "Constructed Wetland",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "人工湿地",
+      "constructed wetland",
+      "constructed-wetland",
+      "constructed",
+      "wetland",
+      "生态净化"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "discharge-outlet",
+    "componentName": "DischargeOutlet",
+    "sourceFile": "排污口废水排口.svg",
+    "zh": "排污口",
+    "en": "Discharge Outlet",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "排污口",
+      "discharge outlet",
+      "discharge-outlet",
+      "discharge",
+      "outlet",
+      "废水排口",
+      "排放"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "drinking-water",
+    "componentName": "DrinkingWater",
+    "sourceFile": "饮用水1.svg",
+    "zh": "饮用水",
+    "en": "Drinking Water",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "饮用水",
+      "drinking water",
+      "drinking-water",
+      "drinking",
+      "water",
+      "水杯",
+      "净水",
+      "potable"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "drinking-water-drop",
+    "componentName": "DrinkingWaterDrop",
+    "sourceFile": "饮用水2.svg",
+    "zh": "饮用水（水滴）",
+    "en": "Drinking Water Drop",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "饮用水（水滴）",
+      "drinking water drop",
+      "drinking-water-drop",
+      "drinking",
+      "water",
+      "drop",
+      "饮用水",
+      "水滴",
+      "clean-water"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "ecological-flow-station",
+    "componentName": "EcologicalFlowStation",
+    "sourceFile": "生态流量站.svg",
+    "zh": "生态流量站",
+    "en": "Ecological Flow Station",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "生态流量站",
+      "ecological flow station",
+      "ecological-flow-station",
+      "ecological",
+      "flow",
+      "station",
+      "生态流量",
+      "流量",
+      "下泄"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "embankment",
+    "componentName": "Embankment",
+    "sourceFile": "堤岸.svg",
+    "zh": "堤岸",
+    "en": "Embankment",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "堤岸",
+      "embankment",
+      "防洪堤",
+      "levee"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "floating-debris",
+    "componentName": "FloatingDebris",
+    "sourceFile": "生活污水河道漂浮物河道垃圾.svg",
+    "zh": "河道漂浮物",
+    "en": "Floating Debris",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "河道漂浮物",
+      "floating debris",
+      "floating-debris",
+      "floating",
+      "debris",
+      "生活污水",
+      "漂浮物",
+      "河道垃圾"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "flood-drain-outlet",
+    "componentName": "FloodDrainOutlet",
+    "sourceFile": "排洪沟排口.svg",
+    "zh": "排洪沟排口",
+    "en": "Flood Drain Outlet",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "排洪沟排口",
+      "flood drain outlet",
+      "flood-drain-outlet",
+      "flood",
+      "drain",
+      "outlet",
+      "排洪沟",
+      "排口",
+      "防汛"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "groundwater",
+    "componentName": "Groundwater",
+    "sourceFile": "地下水1.svg",
+    "zh": "地下水",
+    "en": "Groundwater",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "地下水",
+      "groundwater",
+      "深井",
+      "水层",
+      "aquifer"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "groundwater-well",
+    "componentName": "GroundwaterWell",
+    "sourceFile": "地下水2.svg",
+    "zh": "地下水井",
+    "en": "Groundwater Well",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "地下水井",
+      "groundwater well",
+      "groundwater-well",
+      "groundwater",
+      "well",
+      "地下水",
+      "监测井"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "hill-pond-reservoir",
+    "componentName": "HillPondReservoir",
+    "sourceFile": "山塘水库.svg",
+    "zh": "山塘水库",
+    "en": "Hill Pond Reservoir",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "山塘水库",
+      "hill pond reservoir",
+      "hill-pond-reservoir",
+      "hill",
+      "pond",
+      "reservoir",
+      "山塘",
+      "水库",
+      "蓄水"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "hydrology-station",
+    "componentName": "HydrologyStation",
+    "sourceFile": "水文站.svg",
+    "zh": "水文站",
+    "en": "Hydrology Station",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "gis-map"
+    ],
+    "keywords": [
+      "水文站",
+      "hydrology station",
+      "hydrology-station",
+      "hydrology",
+      "station",
+      "水文",
+      "站点",
+      "水位"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "interception-ditch",
+    "componentName": "InterceptionDitch",
+    "sourceFile": "拦截沟.svg",
+    "zh": "拦截沟",
+    "en": "Interception Ditch",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "拦截沟",
+      "interception ditch",
+      "interception-ditch",
+      "interception",
+      "ditch",
+      "截水沟",
+      "沟渠"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "interceptor-culvert-outlet",
+    "componentName": "InterceptorCulvertOutlet",
+    "sourceFile": "截污箱涵排口.svg",
+    "zh": "截污箱涵排口",
+    "en": "Interceptor Culvert Outlet",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "截污箱涵排口",
+      "interceptor culvert outlet",
+      "interceptor-culvert-outlet",
+      "interceptor",
+      "culvert",
+      "outlet",
+      "截污",
+      "箱涵",
+      "排口"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "irrigation-drainage-station",
+    "componentName": "IrrigationDrainageStation",
+    "sourceFile": "排灌站.svg",
+    "zh": "排灌站",
+    "en": "Irrigation & Drainage Station",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "排灌站",
+      "irrigation & drainage station",
+      "irrigation-drainage-station",
+      "irrigation",
+      "drainage",
+      "station",
+      "水利",
+      "灌溉"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "lake",
+    "componentName": "Lake",
+    "sourceFile": "湖泊.svg",
+    "zh": "湖泊",
+    "en": "Lake",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "湖泊",
+      "lake",
+      "湖面",
+      "水体",
+      "pond"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "manhole-cover",
+    "componentName": "ManholeCover",
+    "sourceFile": "窨井盖.svg",
+    "zh": "窨井盖",
+    "en": "Manhole Cover",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "窨井盖",
+      "manhole cover",
+      "manhole-cover",
+      "manhole",
+      "cover",
+      "井盖",
+      "检查井",
+      "市政"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "micro-waterbody",
+    "componentName": "MicroWaterbody",
+    "sourceFile": "小微水体.svg",
+    "zh": "小微水体",
+    "en": "Micro Waterbody",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "小微水体",
+      "micro waterbody",
+      "micro-waterbody",
+      "micro",
+      "waterbody",
+      "池塘",
+      "溪流",
+      "creek"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "navigation-structure",
+    "componentName": "NavigationStructure",
+    "sourceFile": "通航建筑物.svg",
+    "zh": "通航建筑物",
+    "en": "Navigation Structure",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "通航建筑物",
+      "navigation structure",
+      "navigation-structure",
+      "navigation",
+      "structure",
+      "通航",
+      "水运",
+      "船闸",
+      "waterway"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "overflow-dam",
+    "componentName": "OverflowDam",
+    "sourceFile": "滚水坝.svg",
+    "zh": "滚水坝",
+    "en": "Overflow Dam",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "滚水坝",
+      "overflow dam",
+      "overflow-dam",
+      "overflow",
+      "dam",
+      "拦河坝",
+      "weir"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "overflow-weir",
+    "componentName": "OverflowWeir",
+    "sourceFile": "溢流口.svg",
+    "zh": "溢流口",
+    "en": "Overflow Outlet",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "溢流口",
+      "overflow outlet",
+      "overflow-weir",
+      "overflow",
+      "weir",
+      "溢流",
+      "泄洪"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "pump-gate-closed",
+    "componentName": "PumpGateClosed",
+    "sourceFile": "泵闸关.svg",
+    "zh": "泵闸关闭",
+    "en": "Pump Gate Closed",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "泵闸关闭",
+      "pump gate closed",
+      "pump-gate-closed",
+      "pump",
+      "gate",
+      "closed",
+      "泵闸",
+      "关闭",
+      "关闸"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "pump-gate-open",
+    "componentName": "PumpGateOpen",
+    "sourceFile": "泵闸开.svg",
+    "zh": "泵闸开启",
+    "en": "Pump Gate Open",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "泵闸开启",
+      "pump gate open",
+      "pump-gate-open",
+      "pump",
+      "gate",
+      "open",
+      "泵闸",
+      "开启",
+      "开闸"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "pump-station",
+    "componentName": "PumpStation",
+    "sourceFile": "泵站.svg",
+    "zh": "泵站",
+    "en": "Pump Station",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "泵站",
+      "pump station",
+      "pump-station",
+      "pump",
+      "station",
+      "水泵",
+      "排涝"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "reservoir",
+    "componentName": "Reservoir",
+    "sourceFile": "水库.svg",
+    "zh": "水库",
+    "en": "Reservoir",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "水库",
+      "reservoir",
+      "蓄水",
+      "大坝",
+      "dam"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "retention-basin",
+    "componentName": "RetentionBasin",
+    "sourceFile": "应急池水池化粪池沼气池.svg",
+    "zh": "应急池/蓄水池",
+    "en": "Retention Basin",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "industrial-park"
+    ],
+    "keywords": [
+      "应急池/蓄水池",
+      "retention basin",
+      "retention-basin",
+      "retention",
+      "basin",
+      "应急池",
+      "水池",
+      "化粪池",
+      "沼气池",
+      "pool"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "revetment",
+    "componentName": "Revetment",
+    "sourceFile": "堤岸护坡.svg",
+    "zh": "堤岸护坡",
+    "en": "Revetment Slope",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "堤岸护坡",
+      "revetment slope",
+      "revetment",
+      "堤岸",
+      "护坡",
+      "斜坡",
+      "slope"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "river",
+    "componentName": "River",
+    "sourceFile": "河流.svg",
+    "zh": "河流",
+    "en": "River",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "河流",
+      "river",
+      "河道",
+      "水系",
+      "stream"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "river-camera",
+    "componentName": "RiverCamera",
+    "sourceFile": "河道视频点.svg",
+    "zh": "河道视频点",
+    "en": "River Video Point",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "gis-map"
+    ],
+    "keywords": [
+      "河道视频点",
+      "river video point",
+      "river-camera",
+      "river",
+      "camera",
+      "河道",
+      "视频",
+      "监控"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "river-cross-section",
+    "componentName": "RiverCrossSection",
+    "sourceFile": "河道断面.svg",
+    "zh": "河道断面",
+    "en": "River Cross-Section",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "河道断面",
+      "river cross-section",
+      "river-cross-section",
+      "river",
+      "cross",
+      "section",
+      "河道",
+      "断面",
+      "监测"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "river-crossing-structure",
+    "componentName": "RiverCrossingStructure",
+    "sourceFile": "其他跨河建筑物.svg",
+    "zh": "跨河建筑物",
+    "en": "River-Crossing Structure",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "跨河建筑物",
+      "river-crossing structure",
+      "river-crossing-structure",
+      "river",
+      "crossing",
+      "structure",
+      "跨河",
+      "建筑物",
+      "桥梁"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "river-outfall",
+    "componentName": "RiverOutfall",
+    "sourceFile": "入河排污口.svg",
+    "zh": "入河排污口",
+    "en": "River Outfall",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "入河排污口",
+      "river outfall",
+      "river-outfall",
+      "river",
+      "outfall",
+      "入河",
+      "排污口",
+      "河流"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "river-water-level",
+    "componentName": "RiverWaterLevel",
+    "sourceFile": "河道水位.svg",
+    "zh": "河道水位",
+    "en": "River Water Level",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "河道水位",
+      "river water level",
+      "river-water-level",
+      "river",
+      "water",
+      "level",
+      "水位",
+      "水尺",
+      "河道"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "rubber-dam",
+    "componentName": "RubberDam",
+    "sourceFile": "橡胶坝.svg",
+    "zh": "橡胶坝",
+    "en": "Rubber Dam",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "橡胶坝",
+      "rubber dam",
+      "rubber-dam",
+      "rubber",
+      "dam",
+      "拦水坝"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "rural-sewage-facility",
+    "componentName": "RuralSewageFacility",
+    "sourceFile": "农村污水处理设施.svg",
+    "zh": "农村污水处理设施",
+    "en": "Rural Sewage Facility",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "农村污水处理设施",
+      "rural sewage facility",
+      "rural-sewage-facility",
+      "rural",
+      "sewage",
+      "facility",
+      "农村污水",
+      "处理设施",
+      "污水"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sea-outfall",
+    "componentName": "SeaOutfall",
+    "sourceFile": "入海排污口.svg",
+    "zh": "入海排污口",
+    "en": "Sea Outfall",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "入海排污口",
+      "sea outfall",
+      "sea-outfall",
+      "sea",
+      "outfall",
+      "入海",
+      "排污口",
+      "海洋"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sediment",
+    "componentName": "Sediment",
+    "sourceFile": "底泥.svg",
+    "zh": "河湖底泥",
+    "en": "Sediment",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "河湖底泥",
+      "sediment",
+      "底泥",
+      "淤泥",
+      "沉积",
+      "sludge"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sewage-outlet",
+    "componentName": "SewageOutlet",
+    "sourceFile": "污水排口.svg",
+    "zh": "污水排口",
+    "en": "Sewage Outlet",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "污水排口",
+      "sewage outlet",
+      "sewage-outlet",
+      "sewage",
+      "outlet",
+      "污水",
+      "排口",
+      "管道"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sewer-network",
+    "componentName": "SewerNetwork",
+    "sourceFile": "污水管网.svg",
+    "zh": "污水管网",
+    "en": "Sewer Pipeline Network",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "污水管网",
+      "sewer pipeline network",
+      "sewer-network",
+      "sewer",
+      "network",
+      "管网",
+      "地下管廊",
+      "pipeline"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "ship-lock",
+    "componentName": "ShipLock",
+    "sourceFile": "船闸.svg",
+    "zh": "船闸",
+    "en": "Ship Lock",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "船闸",
+      "ship lock",
+      "ship-lock",
+      "ship",
+      "lock",
+      "通航",
+      "航运"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sluice-gate",
+    "componentName": "SluiceGate",
+    "sourceFile": "水闸.svg",
+    "zh": "水闸",
+    "en": "Sluice Gate",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "水闸",
+      "sluice gate",
+      "sluice-gate",
+      "sluice",
+      "gate",
+      "闸门",
+      "水利"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "stormwater-network",
+    "componentName": "StormwaterNetwork",
+    "sourceFile": "雨水管网管廊.svg",
+    "zh": "雨水管网",
+    "en": "Stormwater Network",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "雨水管网",
+      "stormwater network",
+      "stormwater-network",
+      "stormwater",
+      "network",
+      "管廊",
+      "排水",
+      "drainage"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "stormwater-outlet",
+    "componentName": "StormwaterOutlet",
+    "sourceFile": "雨水排口.svg",
+    "zh": "雨水排口",
+    "en": "Stormwater Outlet",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "雨水排口",
+      "stormwater outlet",
+      "stormwater-outlet",
+      "stormwater",
+      "outlet",
+      "雨水",
+      "排口",
+      "云雨"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "stormwater-outlet-alt",
+    "componentName": "StormwaterOutletAlt",
+    "sourceFile": "雨水排口-1.svg",
+    "zh": "雨水排口（管井）",
+    "en": "Stormwater Drain Outlet",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "雨水排口（管井）",
+      "stormwater drain outlet",
+      "stormwater-outlet-alt",
+      "stormwater",
+      "outlet",
+      "alt",
+      "雨水",
+      "排口",
+      "管井",
+      "drain"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "surface-water",
+    "componentName": "SurfaceWater",
+    "sourceFile": "地表水1.svg",
+    "zh": "地表水",
+    "en": "Surface Water",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "地表水",
+      "surface water",
+      "surface-water",
+      "surface",
+      "water",
+      "水体",
+      "水波"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "surface-water-alt",
+    "componentName": "SurfaceWaterAlt",
+    "sourceFile": "地表水2.svg",
+    "zh": "地表水（波纹）",
+    "en": "Surface Water Wave",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "地表水（波纹）",
+      "surface water wave",
+      "surface-water-alt",
+      "surface",
+      "water",
+      "alt",
+      "地表水",
+      "波纹"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "surface-water-station",
+    "componentName": "SurfaceWaterStation",
+    "sourceFile": "地表水3.svg",
+    "zh": "地表水站",
+    "en": "Surface Water Station",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "地表水站",
+      "surface water station",
+      "surface-water-station",
+      "surface",
+      "water",
+      "station",
+      "地表水",
+      "监测站"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "tidal-sluice",
+    "componentName": "TidalSluice",
+    "sourceFile": "入海溪闸.svg",
+    "zh": "入海溪闸",
+    "en": "Tidal Sluice Gate",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "入海溪闸",
+      "tidal sluice gate",
+      "tidal-sluice",
+      "tidal",
+      "sluice",
+      "入海",
+      "溪闸",
+      "挡潮闸"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "wastewater-outlet",
+    "componentName": "WastewaterOutlet",
+    "sourceFile": "废水排口.svg",
+    "zh": "废水排口",
+    "en": "Wastewater Outlet",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "废水排口",
+      "wastewater outlet",
+      "wastewater-outlet",
+      "wastewater",
+      "outlet",
+      "废水",
+      "排口",
+      "排污"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "wastewater-plant",
+    "componentName": "WastewaterPlant",
+    "sourceFile": "污水厂.svg",
+    "zh": "污水处理厂",
+    "en": "Wastewater Plant",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "污水处理厂",
+      "wastewater plant",
+      "wastewater-plant",
+      "wastewater",
+      "plant",
+      "污水厂",
+      "污水处理",
+      "净化",
+      "sewage"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "wastewater-treatment",
+    "componentName": "WastewaterTreatment",
+    "sourceFile": "废水治理设施.svg",
+    "zh": "废水治理设施",
+    "en": "Wastewater Treatment",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "industrial-park"
+    ],
+    "keywords": [
+      "废水治理设施",
+      "wastewater treatment",
+      "wastewater-treatment",
+      "wastewater",
+      "treatment",
+      "废水",
+      "治理",
+      "环保设施"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "water-emergency-monitoring",
+    "componentName": "WaterEmergencyMonitoring",
+    "sourceFile": "水应急监测.svg",
+    "zh": "水应急监测",
+    "en": "Water Emergency Monitoring",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "水应急监测",
+      "water emergency monitoring",
+      "water-emergency-monitoring",
+      "water",
+      "emergency",
+      "monitoring",
+      "水应急",
+      "监测",
+      "水质"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "water-function-zone",
+    "componentName": "WaterFunctionZone",
+    "sourceFile": "水功能区.svg",
+    "zh": "水功能区",
+    "en": "Water Function Zone",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "水功能区",
+      "water function zone",
+      "water-function-zone",
+      "water",
+      "function",
+      "zone",
+      "分区"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "water-intake",
+    "componentName": "WaterIntake",
+    "sourceFile": "取水口.svg",
+    "zh": "取水口",
+    "en": "Water Intake",
+    "category": "water",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "取水口",
+      "water intake",
+      "water-intake",
+      "water",
+      "intake",
+      "取水",
+      "泵"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "water-quality",
+    "componentName": "WaterQuality",
+    "sourceFile": "水质1.svg",
+    "zh": "水质",
+    "en": "Water Quality",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "水质",
+      "water quality",
+      "water-quality",
+      "water",
+      "quality",
+      "水滴",
+      "检测"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "water-quality-lab",
+    "componentName": "WaterQualityLab",
+    "sourceFile": "水质2.svg",
+    "zh": "水质监测",
+    "en": "Water Quality Lab",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "水质监测",
+      "water quality lab",
+      "water-quality-lab",
+      "water",
+      "quality",
+      "lab",
+      "水质",
+      "实验",
+      "检测"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "water-source-zone",
+    "componentName": "WaterSourceZone",
+    "sourceFile": "饮用水源地.svg",
+    "zh": "饮用水源地",
+    "en": "Drinking Water Source",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "饮用水源地",
+      "drinking water source",
+      "water-source-zone",
+      "water",
+      "source",
+      "zone",
+      "水源地",
+      "饮用水",
+      "保护区"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "water-supply",
+    "componentName": "WaterSupply",
+    "sourceFile": "供水.svg",
+    "zh": "供水",
+    "en": "Water Supply",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "供水",
+      "water supply",
+      "water-supply",
+      "water",
+      "supply",
+      "自来水",
+      "水管"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "waterlogging-point",
+    "componentName": "WaterloggingPoint",
+    "sourceFile": "易涝点积水点.svg",
+    "zh": "易涝积水点",
+    "en": "Waterlogging Point",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "易涝积水点",
+      "waterlogging point",
+      "waterlogging-point",
+      "waterlogging",
+      "point",
+      "易涝点",
+      "积水点",
+      "内涝",
+      "flooding"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "watershed",
+    "componentName": "Watershed",
+    "sourceFile": "流域.svg",
+    "zh": "流域",
+    "en": "Watershed Basin",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "gis-map"
+    ],
+    "keywords": [
+      "流域",
+      "watershed basin",
+      "watershed",
+      "水系",
+      "basin"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "waterworks",
+    "componentName": "Waterworks",
+    "sourceFile": "自来水厂.svg",
+    "zh": "自来水厂",
+    "en": "Water Treatment Plant",
+    "category": "water",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "自来水厂",
+      "water treatment plant",
+      "waterworks",
+      "水厂",
+      "供水",
+      "plant"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "air",
+    "componentName": "Air",
+    "sourceFile": "空气.svg",
+    "zh": "空气",
+    "en": "Air",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "空气",
+      "air",
+      "气流",
+      "大气"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "air-emergency-monitoring",
+    "componentName": "AirEmergencyMonitoring",
+    "sourceFile": "大气应急监测.svg",
+    "zh": "大气应急监测",
+    "en": "Air Emergency Monitoring",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "大气应急监测",
+      "air emergency monitoring",
+      "air-emergency-monitoring",
+      "air",
+      "emergency",
+      "monitoring",
+      "大气",
+      "应急",
+      "监测"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "air-station",
+    "componentName": "AirStation",
+    "sourceFile": "空气站.svg",
+    "zh": "空气监测站",
+    "en": "Air Quality Station",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "空气监测站",
+      "air quality station",
+      "air-station",
+      "air",
+      "station",
+      "空气站",
+      "大气站",
+      "aqi"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "ambient-noise",
+    "componentName": "AmbientNoise",
+    "sourceFile": "区域环境噪声.svg",
+    "zh": "区域环境噪声",
+    "en": "Ambient Noise",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "区域环境噪声",
+      "ambient noise",
+      "ambient-noise",
+      "ambient",
+      "noise",
+      "噪声",
+      "区域环境",
+      "分贝",
+      "acoustic"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "black-smoke",
+    "componentName": "BlackSmoke",
+    "sourceFile": "黑烟点.svg",
+    "zh": "黑烟抓拍点",
+    "en": "Black Smoke Point",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "smart-city"
+    ],
+    "keywords": [
+      "黑烟抓拍点",
+      "black smoke point",
+      "black-smoke",
+      "black",
+      "smoke",
+      "黑烟",
+      "冒黑烟",
+      "烟雾"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "boiler-source",
+    "componentName": "BoilerSource",
+    "sourceFile": "固定源锅炉.svg",
+    "zh": "固定源锅炉",
+    "en": "Stationary Boiler",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "固定源锅炉",
+      "stationary boiler",
+      "boiler-source",
+      "boiler",
+      "source",
+      "锅炉",
+      "固定源",
+      "燃烧"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "carbon",
+    "componentName": "Carbon",
+    "sourceFile": "碳.svg",
+    "zh": "双碳排放",
+    "en": "Carbon Emissions",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "双碳排放",
+      "carbon emissions",
+      "carbon",
+      "碳",
+      "碳中和",
+      "CO2"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "construction-dust-station",
+    "componentName": "ConstructionDustStation",
+    "sourceFile": "工地扬尘站.svg",
+    "zh": "工地扬尘站",
+    "en": "Construction Dust Station",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "gis-map"
+    ],
+    "keywords": [
+      "工地扬尘站",
+      "construction dust station",
+      "construction-dust-station",
+      "construction",
+      "dust",
+      "station",
+      "工地",
+      "扬尘",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "cooking-fume",
+    "componentName": "CookingFume",
+    "sourceFile": "餐饮油烟.svg",
+    "zh": "餐饮油烟",
+    "en": "Cooking Fume",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "smart-city"
+    ],
+    "keywords": [
+      "餐饮油烟",
+      "cooking fume",
+      "cooking-fume",
+      "cooking",
+      "fume",
+      "餐饮",
+      "油烟",
+      "排烟"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "domestic-source",
+    "componentName": "DomesticSource",
+    "sourceFile": "生活源.svg",
+    "zh": "生活污染源",
+    "en": "Domestic Emission Source",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "smart-city"
+    ],
+    "keywords": [
+      "生活污染源",
+      "domestic emission source",
+      "domestic-source",
+      "domestic",
+      "source",
+      "生活源",
+      "居民",
+      "排放"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "electronic-nose",
+    "componentName": "ElectronicNose",
+    "sourceFile": "恶臭电子鼻.svg",
+    "zh": "恶臭电子鼻",
+    "en": "Electronic Nose Sensor",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "恶臭电子鼻",
+      "electronic nose sensor",
+      "electronic-nose",
+      "electronic",
+      "nose",
+      "恶臭",
+      "电子鼻",
+      "气体传感器",
+      "sensor"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "exhaust-outlet",
+    "componentName": "ExhaustOutlet",
+    "sourceFile": "废气排口.svg",
+    "zh": "废气排口",
+    "en": "Exhaust Outlet",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "废气排口",
+      "exhaust outlet",
+      "exhaust-outlet",
+      "exhaust",
+      "outlet",
+      "废气",
+      "排口",
+      "烟囱",
+      "stack",
+      "emission"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "exhaust-treatment",
+    "componentName": "ExhaustTreatment",
+    "sourceFile": "废气治理设施.svg",
+    "zh": "废气治理设施",
+    "en": "Exhaust Gas Treatment",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "废气治理设施",
+      "exhaust gas treatment",
+      "exhaust-treatment",
+      "exhaust",
+      "treatment",
+      "废气",
+      "治理",
+      "环保设施",
+      "scrubber"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "fresh-air",
+    "componentName": "FreshAir",
+    "sourceFile": "清新空气.svg",
+    "zh": "清新空气",
+    "en": "Fresh Air",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "清新空气",
+      "fresh air",
+      "fresh-air",
+      "fresh",
+      "air",
+      "清新",
+      "空气",
+      "绿叶"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "fugitive-air-source",
+    "componentName": "FugitiveAirSource",
+    "sourceFile": "废气面源.svg",
+    "zh": "废气面源",
+    "en": "Fugitive Air Source",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "废气面源",
+      "fugitive air source",
+      "fugitive-air-source",
+      "fugitive",
+      "air",
+      "source",
+      "废气",
+      "面源",
+      "无组织",
+      "emission"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "mist-spray",
+    "componentName": "MistSpray",
+    "sourceFile": "喷淋.svg",
+    "zh": "降尘喷淋",
+    "en": "Dust Suppression Spray",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "降尘喷淋",
+      "dust suppression spray",
+      "mist-spray",
+      "mist",
+      "spray",
+      "喷淋",
+      "雾炮",
+      "降尘"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "mobile-monitoring-van",
+    "componentName": "MobileMonitoringVan",
+    "sourceFile": "走航车.svg",
+    "zh": "大气走航车",
+    "en": "Mobile Monitoring Van",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "smart-city"
+    ],
+    "keywords": [
+      "大气走航车",
+      "mobile monitoring van",
+      "mobile-monitoring-van",
+      "mobile",
+      "monitoring",
+      "van",
+      "走航车",
+      "监测车",
+      "移动"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "natural-gas",
+    "componentName": "NaturalGas",
+    "sourceFile": "天然气.svg",
+    "zh": "天然气",
+    "en": "Natural Gas",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "天然气",
+      "natural gas",
+      "natural-gas",
+      "natural",
+      "gas",
+      "燃气",
+      "能源"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "noise",
+    "componentName": "Noise",
+    "sourceFile": "噪声.svg",
+    "zh": "噪声",
+    "en": "Noise",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "噪声",
+      "noise",
+      "分贝",
+      "声环境",
+      "sound",
+      "db"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "non-road-mobile-source",
+    "componentName": "NonRoadMobileSource",
+    "sourceFile": "非道路移动源.svg",
+    "zh": "非道路移动源",
+    "en": "Non-Road Mobile Source",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "非道路移动源",
+      "non-road mobile source",
+      "non-road-mobile-source",
+      "non",
+      "road",
+      "mobile",
+      "source",
+      "非道路",
+      "机械",
+      "移动源",
+      "excavator"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "odor-station",
+    "componentName": "OdorStation",
+    "sourceFile": "恶臭站.svg",
+    "zh": "恶臭监测站",
+    "en": "Odor Monitoring Station",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "恶臭监测站",
+      "odor monitoring station",
+      "odor-station",
+      "odor",
+      "station",
+      "恶臭",
+      "异味",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "on-road-mobile-source",
+    "componentName": "OnRoadMobileSource",
+    "sourceFile": "道路移动源.svg",
+    "zh": "道路移动源",
+    "en": "On-Road Mobile Source",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "smart-city"
+    ],
+    "keywords": [
+      "道路移动源",
+      "on-road mobile source",
+      "on-road-mobile-source",
+      "on",
+      "road",
+      "mobile",
+      "source",
+      "移动源",
+      "道路",
+      "车辆",
+      "vehicle"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "organized-emission",
+    "componentName": "OrganizedEmission",
+    "sourceFile": "有组织源.svg",
+    "zh": "有组织排放源",
+    "en": "Point Emission Source",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "有组织排放源",
+      "point emission source",
+      "organized-emission",
+      "organized",
+      "emission",
+      "有组织",
+      "烟囱",
+      "排放源",
+      "chimney"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "particulate-matter",
+    "componentName": "ParticulateMatter",
+    "sourceFile": "颗粒物.svg",
+    "zh": "颗粒物 PM",
+    "en": "Particulate Matter",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "颗粒物 PM",
+      "particulate matter",
+      "particulate-matter",
+      "particulate",
+      "matter",
+      "颗粒物",
+      "PM2.5",
+      "PM10",
+      "粉尘",
+      "dust"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "photochemical-station",
+    "componentName": "PhotochemicalStation",
+    "sourceFile": "光化学站.svg",
+    "zh": "光化学站",
+    "en": "Photochemical Station",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "光化学站",
+      "photochemical station",
+      "photochemical-station",
+      "photochemical",
+      "station",
+      "光化学",
+      "臭氧",
+      "站点",
+      "ozone"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "road-dust",
+    "componentName": "RoadDust",
+    "sourceFile": "道路扬尘.svg",
+    "zh": "道路扬尘",
+    "en": "Road Dust",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "smart-city"
+    ],
+    "keywords": [
+      "道路扬尘",
+      "road dust",
+      "road-dust",
+      "road",
+      "dust",
+      "扬尘",
+      "道路",
+      "粉尘"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "scattered-polluters",
+    "componentName": "ScatteredPolluters",
+    "sourceFile": "散乱污.svg",
+    "zh": "散乱污企业",
+    "en": "Scattered Polluters",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "散乱污企业",
+      "scattered polluters",
+      "scattered-polluters",
+      "scattered",
+      "polluters",
+      "散乱污",
+      "排查",
+      "企业",
+      "polluter"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "spray-painting",
+    "componentName": "SprayPainting",
+    "sourceFile": "喷枪喷涂.svg",
+    "zh": "喷枪喷涂",
+    "en": "Spray Painting",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "喷枪喷涂",
+      "spray painting",
+      "spray-painting",
+      "spray",
+      "painting",
+      "喷涂",
+      "喷枪",
+      "VOCs",
+      "coating"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "steam",
+    "componentName": "Steam",
+    "sourceFile": "蒸汽.svg",
+    "zh": "蒸汽",
+    "en": "Steam",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "蒸汽",
+      "steam",
+      "热气",
+      "气体",
+      "vapor"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "tailpipe-exhaust",
+    "componentName": "TailpipeExhaust",
+    "sourceFile": "尾气.svg",
+    "zh": "机动车尾气",
+    "en": "Tailpipe Exhaust",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "smart-city"
+    ],
+    "keywords": [
+      "机动车尾气",
+      "tailpipe exhaust",
+      "tailpipe-exhaust",
+      "tailpipe",
+      "exhaust",
+      "尾气",
+      "汽车",
+      "排放"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "traffic-noise",
+    "componentName": "TrafficNoise",
+    "sourceFile": "交通噪声.svg",
+    "zh": "交通噪声",
+    "en": "Traffic Noise",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "smart-city"
+    ],
+    "keywords": [
+      "交通噪声",
+      "traffic noise",
+      "traffic-noise",
+      "traffic",
+      "noise",
+      "道路",
+      "声环境"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "vocs",
+    "componentName": "Vocs",
+    "sourceFile": "Vocs.svg",
+    "zh": "VOCs 挥发性有机物",
+    "en": "VOCs",
+    "category": "air",
+    "sets": [
+      "air-quality",
+      "industrial-park"
+    ],
+    "keywords": [
+      "VOCs 挥发性有机物",
+      "vocs",
+      "挥发性",
+      "有机物",
+      "气体",
+      "organic"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "abandoned-mine",
+    "componentName": "AbandonedMine",
+    "sourceFile": "废弃矿山.svg",
+    "zh": "废弃矿山",
+    "en": "Abandoned Mine",
+    "category": "ecology",
+    "sets": [
+      "env-monitoring",
+      "industrial-park"
+    ],
+    "keywords": [
+      "废弃矿山",
+      "abandoned mine",
+      "abandoned-mine",
+      "abandoned",
+      "mine",
+      "矿山",
+      "采矿",
+      "修复"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "agricultural-source",
+    "componentName": "AgriculturalSource",
+    "sourceFile": "农业源.svg",
+    "zh": "农业污染源",
+    "en": "Agricultural Source",
+    "category": "ecology",
+    "sets": [
+      "env-monitoring"
+    ],
+    "keywords": [
+      "农业污染源",
+      "agricultural source",
+      "agricultural-source",
+      "agricultural",
+      "source",
+      "农业源",
+      "种植",
+      "田地",
+      "farm"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "agriforestry-enterprise",
+    "componentName": "AgriforestryEnterprise",
+    "sourceFile": "农林畜牧企业.svg",
+    "zh": "农林畜牧企业",
+    "en": "Agriforestry Enterprise",
+    "category": "ecology",
+    "sets": [
+      "env-monitoring",
+      "industrial-park"
+    ],
+    "keywords": [
+      "农林畜牧企业",
+      "agriforestry enterprise",
+      "agriforestry-enterprise",
+      "agriforestry",
+      "enterprise",
+      "农林",
+      "畜牧",
+      "企业",
+      "agriculture"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "aquaculture",
+    "componentName": "Aquaculture",
+    "sourceFile": "水产养殖.svg",
+    "zh": "水产养殖",
+    "en": "Aquaculture",
+    "category": "ecology",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "水产养殖",
+      "aquaculture",
+      "水产",
+      "养殖",
+      "鱼塘",
+      "fishery"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "eco-function-zone",
+    "componentName": "EcoFunctionZone",
+    "sourceFile": "重点生态功能区.svg",
+    "zh": "重点生态功能区",
+    "en": "Key Ecological Zone",
+    "category": "ecology",
+    "sets": [
+      "env-monitoring",
+      "gis-map"
+    ],
+    "keywords": [
+      "重点生态功能区",
+      "key ecological zone",
+      "eco-function-zone",
+      "eco",
+      "function",
+      "zone",
+      "生态功能区",
+      "保护",
+      "绿水青山"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "eel",
+    "componentName": "Eel",
+    "sourceFile": "鳗鱼.svg",
+    "zh": "鳗鱼渔业",
+    "en": "Eel Fishery",
+    "category": "ecology",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "鳗鱼渔业",
+      "eel fishery",
+      "eel",
+      "鳗鱼",
+      "鱼类",
+      "水产",
+      "fish"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "forest",
+    "componentName": "Forest",
+    "sourceFile": "森林.svg",
+    "zh": "森林",
+    "en": "Forest",
+    "category": "ecology",
+    "sets": [
+      "env-monitoring",
+      "smart-city"
+    ],
+    "keywords": [
+      "森林",
+      "forest",
+      "树木",
+      "林业",
+      "trees",
+      "woods"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "greenhouse",
+    "componentName": "Greenhouse",
+    "sourceFile": "温室大棚.svg",
+    "zh": "温室大棚",
+    "en": "Greenhouse",
+    "category": "ecology",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "温室大棚",
+      "greenhouse",
+      "大棚",
+      "温室",
+      "设施农业",
+      "farm"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "livestock-farming",
+    "componentName": "LivestockFarming",
+    "sourceFile": "畜禽养殖.svg",
+    "zh": "畜禽养殖",
+    "en": "Livestock Farming",
+    "category": "ecology",
+    "sets": [
+      "env-monitoring"
+    ],
+    "keywords": [
+      "畜禽养殖",
+      "livestock farming",
+      "livestock-farming",
+      "livestock",
+      "farming",
+      "畜禽",
+      "养殖",
+      "牛羊",
+      "ranch"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "mariculture",
+    "componentName": "Mariculture",
+    "sourceFile": "海水养殖.svg",
+    "zh": "海水养殖",
+    "en": "Mariculture",
+    "category": "ecology",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "海水养殖",
+      "mariculture",
+      "海产",
+      "海洋",
+      "marine"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "nature-heritage-reserve",
+    "componentName": "NatureHeritageReserve",
+    "sourceFile": "自然文化资源保护区.svg",
+    "zh": "自然文化保护区",
+    "en": "Nature & Heritage Reserve",
+    "category": "ecology",
+    "sets": [
+      "smart-city",
+      "gis-map"
+    ],
+    "keywords": [
+      "自然文化保护区",
+      "nature & heritage reserve",
+      "nature-heritage-reserve",
+      "nature",
+      "heritage",
+      "reserve",
+      "自然",
+      "文化",
+      "保护区"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "pig-farming",
+    "componentName": "PigFarming",
+    "sourceFile": "养猪.svg",
+    "zh": "生猪养殖",
+    "en": "Pig Farming",
+    "category": "ecology",
+    "sets": [
+      "env-monitoring"
+    ],
+    "keywords": [
+      "生猪养殖",
+      "pig farming",
+      "pig-farming",
+      "pig",
+      "farming",
+      "养猪",
+      "生猪",
+      "畜牧",
+      "livestock"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "potato",
+    "componentName": "Potato",
+    "sourceFile": "土豆.svg",
+    "zh": "土豆作物",
+    "en": "Potato",
+    "category": "ecology",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "土豆作物",
+      "potato",
+      "土豆",
+      "马铃薯",
+      "农产品",
+      "crop"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "scenic-area",
+    "componentName": "ScenicArea",
+    "sourceFile": "重点风景名胜区.svg",
+    "zh": "重点风景名胜区",
+    "en": "Scenic Area",
+    "category": "ecology",
+    "sets": [
+      "smart-city",
+      "gis-map"
+    ],
+    "keywords": [
+      "重点风景名胜区",
+      "scenic area",
+      "scenic-area",
+      "scenic",
+      "area",
+      "风景名胜",
+      "景区",
+      "山水",
+      "landscape"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "soil",
+    "componentName": "Soil",
+    "sourceFile": "土壤.svg",
+    "zh": "土壤",
+    "en": "Soil",
+    "category": "ecology",
+    "sets": [
+      "env-monitoring"
+    ],
+    "keywords": [
+      "土壤",
+      "soil",
+      "耕地",
+      "采样",
+      "earth",
+      "land"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sorghum",
+    "componentName": "Sorghum",
+    "sourceFile": "高粱.svg",
+    "zh": "高粱作物",
+    "en": "Sorghum",
+    "category": "ecology",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "高粱作物",
+      "sorghum",
+      "高粱",
+      "农作物",
+      "粮食",
+      "grain"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "tea-garden",
+    "componentName": "TeaGarden",
+    "sourceFile": "茶园茶叶.svg",
+    "zh": "茶园茶叶",
+    "en": "Tea Garden",
+    "category": "ecology",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "茶园茶叶",
+      "tea garden",
+      "tea-garden",
+      "tea",
+      "garden",
+      "茶园",
+      "茶叶",
+      "茶山"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "vegetables",
+    "componentName": "Vegetables",
+    "sourceFile": "蔬菜菜叶野菜.svg",
+    "zh": "蔬菜作物",
+    "en": "Vegetables & Crops",
+    "category": "ecology",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "蔬菜作物",
+      "vegetables & crops",
+      "vegetables",
+      "蔬菜",
+      "菜叶",
+      "野菜",
+      "crop"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "wild-plants",
+    "componentName": "WildPlants",
+    "sourceFile": "野生植物.svg",
+    "zh": "野生植物",
+    "en": "Wild Flora",
+    "category": "ecology",
+    "sets": [
+      "env-monitoring",
+      "smart-city"
+    ],
+    "keywords": [
+      "野生植物",
+      "wild flora",
+      "wild-plants",
+      "wild",
+      "plants",
+      "植物",
+      "蕨类",
+      "生态",
+      "flora",
+      "leaf"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "wildlife",
+    "componentName": "Wildlife",
+    "sourceFile": "野生动物.svg",
+    "zh": "野生动物",
+    "en": "Wildlife",
+    "category": "ecology",
+    "sets": [
+      "env-monitoring",
+      "smart-city"
+    ],
+    "keywords": [
+      "野生动物",
+      "wildlife",
+      "动物",
+      "保护",
+      "生态",
+      "fauna",
+      "paw"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "bathing-beach",
+    "componentName": "BathingBeach",
+    "sourceFile": "海水浴场.svg",
+    "zh": "海水浴场",
+    "en": "Bathing Beach",
+    "category": "weather-marine",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "海水浴场",
+      "bathing beach",
+      "bathing-beach",
+      "bathing",
+      "beach",
+      "海滩",
+      "旅游"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "buoy-station",
+    "componentName": "BuoyStation",
+    "sourceFile": "浮标站.svg",
+    "zh": "海洋浮标站",
+    "en": "Marine Buoy Station",
+    "category": "weather-marine",
+    "sets": [
+      "water-conservancy",
+      "gis-map"
+    ],
+    "keywords": [
+      "海洋浮标站",
+      "marine buoy station",
+      "buoy-station",
+      "buoy",
+      "station",
+      "浮标",
+      "海洋",
+      "监测站"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "cloudy",
+    "componentName": "Cloudy",
+    "sourceFile": "阴.svg",
+    "zh": "阴天",
+    "en": "Cloudy",
+    "category": "weather-marine",
+    "sets": [
+      "smart-city",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "阴天",
+      "cloudy",
+      "多云",
+      "天气",
+      "cloud",
+      "overcast"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "coastal-waters",
+    "componentName": "CoastalWaters",
+    "sourceFile": "近岸海域1.svg",
+    "zh": "近岸海域",
+    "en": "Coastal Waters",
+    "category": "weather-marine",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "近岸海域",
+      "coastal waters",
+      "coastal-waters",
+      "coastal",
+      "waters",
+      "近岸",
+      "海域",
+      "海岸线",
+      "coast"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "coastal-zone",
+    "componentName": "CoastalZone",
+    "sourceFile": "近岸海域2.svg",
+    "zh": "近岸海域（分区）",
+    "en": "Coastal Zone",
+    "category": "weather-marine",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "近岸海域（分区）",
+      "coastal zone",
+      "coastal-zone",
+      "coastal",
+      "zone",
+      "近岸",
+      "海域",
+      "生态",
+      "marine"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "fog",
+    "componentName": "Fog",
+    "sourceFile": "雾.svg",
+    "zh": "大雾",
+    "en": "Fog",
+    "category": "weather-marine",
+    "sets": [
+      "air-quality",
+      "smart-city"
+    ],
+    "keywords": [
+      "大雾",
+      "fog",
+      "雾",
+      "能见度",
+      "mist"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "haze",
+    "componentName": "Haze",
+    "sourceFile": "霾.svg",
+    "zh": "雾霾",
+    "en": "Haze",
+    "category": "weather-marine",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "雾霾",
+      "haze",
+      "霾",
+      "空气污染",
+      "smog"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "humidity",
+    "componentName": "Humidity",
+    "sourceFile": "湿度.svg",
+    "zh": "湿度",
+    "en": "Humidity",
+    "category": "weather-marine",
+    "sets": [
+      "env-monitoring",
+      "admin-template"
+    ],
+    "keywords": [
+      "湿度",
+      "humidity",
+      "水汽",
+      "百分比",
+      "moisture"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "ocean-waves",
+    "componentName": "OceanWaves",
+    "sourceFile": "海洋海浪.svg",
+    "zh": "海洋海浪",
+    "en": "Ocean Waves",
+    "category": "weather-marine",
+    "sets": [
+      "water-conservancy"
+    ],
+    "keywords": [
+      "海洋海浪",
+      "ocean waves",
+      "ocean-waves",
+      "ocean",
+      "waves",
+      "海洋",
+      "海浪",
+      "波涛",
+      "sea",
+      "wave"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "rain",
+    "componentName": "Rain",
+    "sourceFile": "雨.svg",
+    "zh": "降雨/雨情站",
+    "en": "Rain",
+    "category": "weather-marine",
+    "sets": [
+      "water-conservancy",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "降雨/雨情站",
+      "rain",
+      "雨",
+      "降雨",
+      "雨情站",
+      "天气",
+      "rainfall"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "rain-gauge-station",
+    "componentName": "RainGaugeStation",
+    "sourceFile": "雨量站.svg",
+    "zh": "雨量站",
+    "en": "Rain Gauge Station",
+    "category": "weather-marine",
+    "sets": [
+      "water-conservancy",
+      "gis-map"
+    ],
+    "keywords": [
+      "雨量站",
+      "rain gauge station",
+      "rain-gauge-station",
+      "rain",
+      "gauge",
+      "station",
+      "雨量",
+      "降雨量",
+      "站点"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sandstorm",
+    "componentName": "Sandstorm",
+    "sourceFile": "沙尘暴.svg",
+    "zh": "沙尘暴",
+    "en": "Sandstorm",
+    "category": "weather-marine",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "沙尘暴",
+      "sandstorm",
+      "扬沙",
+      "大风",
+      "dust-storm"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "snow",
+    "componentName": "Snow",
+    "sourceFile": "雪.svg",
+    "zh": "降雪",
+    "en": "Snow",
+    "category": "weather-marine",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "降雪",
+      "snow",
+      "雪",
+      "下雪",
+      "雪花",
+      "snowflake",
+      "winter"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "sunny",
+    "componentName": "Sunny",
+    "sourceFile": "晴.svg",
+    "zh": "晴天",
+    "en": "Sunny",
+    "category": "weather-marine",
+    "sets": [
+      "smart-city",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "晴天",
+      "sunny",
+      "太阳",
+      "天气",
+      "sun",
+      "clear"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "temperature",
+    "componentName": "Temperature",
+    "sourceFile": "温度.svg",
+    "zh": "温度",
+    "en": "Temperature",
+    "category": "weather-marine",
+    "sets": [
+      "env-monitoring",
+      "admin-template"
+    ],
+    "keywords": [
+      "温度",
+      "temperature",
+      "气温",
+      "温度计",
+      "thermometer"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "weather-station",
+    "componentName": "WeatherStation",
+    "sourceFile": "气象站.svg",
+    "zh": "气象站",
+    "en": "Weather Station",
+    "category": "weather-marine",
+    "sets": [
+      "env-monitoring",
+      "gis-map"
+    ],
+    "keywords": [
+      "气象站",
+      "weather station",
+      "weather-station",
+      "weather",
+      "station",
+      "气象",
+      "百叶箱",
+      "站点",
+      "meteorology"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "wind",
+    "componentName": "Wind",
+    "sourceFile": "风.svg",
+    "zh": "风",
+    "en": "Wind",
+    "category": "weather-marine",
+    "sets": [
+      "air-quality",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "风",
+      "wind",
+      "气流",
+      "气象",
+      "breeze"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "wind-direction",
+    "componentName": "WindDirection",
+    "sourceFile": "风级风力风向.svg",
+    "zh": "风级风向",
+    "en": "Wind Speed & Direction",
+    "category": "weather-marine",
+    "sets": [
+      "air-quality",
+      "gis-map"
+    ],
+    "keywords": [
+      "风级风向",
+      "wind speed & direction",
+      "wind-direction",
+      "wind",
+      "direction",
+      "风级",
+      "风力",
+      "风向",
+      "wind-vane"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "auto-repair-shop",
+    "componentName": "AutoRepairShop",
+    "sourceFile": "汽车维修汽修.svg",
+    "zh": "汽车维修",
+    "en": "Auto Repair Shop",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "smart-city"
+    ],
+    "keywords": [
+      "汽车维修",
+      "auto repair shop",
+      "auto-repair-shop",
+      "auto",
+      "repair",
+      "shop",
+      "汽修",
+      "保养",
+      "garage"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "auto-repair-wrench",
+    "componentName": "AutoRepairWrench",
+    "sourceFile": "汽修.svg",
+    "zh": "汽修工具",
+    "en": "Auto Repair Tool",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "smart-city"
+    ],
+    "keywords": [
+      "汽修工具",
+      "auto repair tool",
+      "auto-repair-wrench",
+      "auto",
+      "repair",
+      "wrench",
+      "汽修",
+      "维修",
+      "扳手"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "cctv-bullet",
+    "componentName": "CctvBullet",
+    "sourceFile": "视频监控1.svg",
+    "zh": "视频监控（枪机）",
+    "en": "Bullet Camera",
+    "category": "industry",
+    "sets": [
+      "smart-city",
+      "industrial-park"
+    ],
+    "keywords": [
+      "视频监控（枪机）",
+      "bullet camera",
+      "cctv-bullet",
+      "cctv",
+      "bullet",
+      "视频监控",
+      "摄像头",
+      "枪机"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "cctv-dome",
+    "componentName": "CctvDome",
+    "sourceFile": "视频监控2.svg",
+    "zh": "视频监控（球机）",
+    "en": "Dome Camera",
+    "category": "industry",
+    "sets": [
+      "smart-city",
+      "industrial-park"
+    ],
+    "keywords": [
+      "视频监控（球机）",
+      "dome camera",
+      "cctv-dome",
+      "cctv",
+      "dome",
+      "视频监控",
+      "摄像头",
+      "球机"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "cctv-pole",
+    "componentName": "CctvPole",
+    "sourceFile": "视频监控3.svg",
+    "zh": "高点监控立杆",
+    "en": "Pole Camera",
+    "category": "industry",
+    "sets": [
+      "smart-city",
+      "industrial-park"
+    ],
+    "keywords": [
+      "高点监控立杆",
+      "pole camera",
+      "cctv-pole",
+      "cctv",
+      "pole",
+      "视频监控",
+      "立杆",
+      "卡口",
+      "surveillance"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "chemical-unit",
+    "componentName": "ChemicalUnit",
+    "sourceFile": "化工装置.svg",
+    "zh": "化工装置",
+    "en": "Chemical Processing Unit",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "化工装置",
+      "chemical processing unit",
+      "chemical-unit",
+      "chemical",
+      "unit",
+      "化工",
+      "反应塔",
+      "装置",
+      "reactor"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "drone",
+    "componentName": "Drone",
+    "sourceFile": "无人机.svg",
+    "zh": "巡检无人机",
+    "en": "Inspection Drone",
+    "category": "industry",
+    "sets": [
+      "env-monitoring",
+      "smart-city"
+    ],
+    "keywords": [
+      "巡检无人机",
+      "inspection drone",
+      "drone",
+      "无人机",
+      "航拍",
+      "巡检",
+      "uav"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "electroplating-zone",
+    "componentName": "ElectroplatingZone",
+    "sourceFile": "电镀区.svg",
+    "zh": "电镀区",
+    "en": "Electroplating Zone",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "电镀区",
+      "electroplating zone",
+      "electroplating-zone",
+      "electroplating",
+      "zone",
+      "电镀",
+      "表面处理",
+      "重金属",
+      "plating"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "energy",
+    "componentName": "Energy",
+    "sourceFile": "能源.svg",
+    "zh": "能源电力",
+    "en": "Energy & Power",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "admin-template"
+    ],
+    "keywords": [
+      "能源电力",
+      "energy & power",
+      "energy",
+      "能源",
+      "电力",
+      "闪电",
+      "power",
+      "bolt"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "enterprise",
+    "componentName": "Enterprise",
+    "sourceFile": "企业.svg",
+    "zh": "工业企业",
+    "en": "Industrial Enterprise",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "工业企业",
+      "industrial enterprise",
+      "enterprise",
+      "企业",
+      "工厂",
+      "工业源",
+      "factory",
+      "company"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "enterprise-power",
+    "componentName": "EnterprisePower",
+    "sourceFile": "企业用电.svg",
+    "zh": "企业用电",
+    "en": "Enterprise Electricity",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "企业用电",
+      "enterprise electricity",
+      "enterprise-power",
+      "enterprise",
+      "power",
+      "用电",
+      "电能",
+      "工况",
+      "electricity"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "enterprise-video",
+    "componentName": "EnterpriseVideo",
+    "sourceFile": "企业视频.svg",
+    "zh": "企业视频",
+    "en": "Enterprise Video",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "企业视频",
+      "enterprise video",
+      "enterprise-video",
+      "enterprise",
+      "video",
+      "企业",
+      "视频",
+      "监控",
+      "camera"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "gas-detector",
+    "componentName": "GasDetector",
+    "sourceFile": "报警仪.svg",
+    "zh": "气体报警仪",
+    "en": "Gas Alarm Detector",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "气体报警仪",
+      "gas alarm detector",
+      "gas-detector",
+      "gas",
+      "detector",
+      "报警仪",
+      "气体检测",
+      "手持"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "gauge-instrument",
+    "componentName": "GaugeInstrument",
+    "sourceFile": "仪表.svg",
+    "zh": "监测仪表",
+    "en": "Gauge Instrument",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "监测仪表",
+      "gauge instrument",
+      "gauge-instrument",
+      "gauge",
+      "instrument",
+      "仪表",
+      "表盘",
+      "读数"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "high-altitude-lookout",
+    "componentName": "HighAltitudeLookout",
+    "sourceFile": "高空瞭望.svg",
+    "zh": "高空瞭望",
+    "en": "High-Altitude Lookout",
+    "category": "industry",
+    "sets": [
+      "smart-city",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "高空瞭望",
+      "high-altitude lookout",
+      "high-altitude-lookout",
+      "high",
+      "altitude",
+      "lookout",
+      "铁塔",
+      "远望"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "hyperspectral-device",
+    "componentName": "HyperspectralDevice",
+    "sourceFile": "高光谱设备.svg",
+    "zh": "高光谱设备",
+    "en": "Hyperspectral Device",
+    "category": "industry",
+    "sets": [
+      "env-monitoring",
+      "industrial-park"
+    ],
+    "keywords": [
+      "高光谱设备",
+      "hyperspectral device",
+      "hyperspectral-device",
+      "hyperspectral",
+      "device",
+      "高光谱",
+      "光谱仪",
+      "水质反演",
+      "spectrometer"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "industrial-park",
+    "componentName": "IndustrialPark",
+    "sourceFile": "工业园区.svg",
+    "zh": "工业园区",
+    "en": "Industrial Park",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "gis-map"
+    ],
+    "keywords": [
+      "工业园区",
+      "industrial park",
+      "industrial-park",
+      "industrial",
+      "park",
+      "开发区",
+      "产业园"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "level-gauge",
+    "componentName": "LevelGauge",
+    "sourceFile": "液位计.svg",
+    "zh": "液位计",
+    "en": "Liquid Level Gauge",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "water-conservancy"
+    ],
+    "keywords": [
+      "液位计",
+      "liquid level gauge",
+      "level-gauge",
+      "level",
+      "gauge",
+      "水位",
+      "测量"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "loading-dock",
+    "componentName": "LoadingDock",
+    "sourceFile": "装卸台.svg",
+    "zh": "装卸台",
+    "en": "Loading Dock",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "装卸台",
+      "loading dock",
+      "loading-dock",
+      "loading",
+      "dock",
+      "站台",
+      "月台"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "loading-zone",
+    "componentName": "LoadingZone",
+    "sourceFile": "装卸区.svg",
+    "zh": "装卸区",
+    "en": "Loading Zone",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "装卸区",
+      "loading zone",
+      "loading-zone",
+      "loading",
+      "zone",
+      "货运",
+      "物流"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "offline-enterprise",
+    "componentName": "OfflineEnterprise",
+    "sourceFile": "非在线监管企业.svg",
+    "zh": "非在线监管企业",
+    "en": "Non-Online Enterprise",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "非在线监管企业",
+      "non-online enterprise",
+      "offline-enterprise",
+      "offline",
+      "enterprise",
+      "非在线",
+      "企业",
+      "监管"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "online-monitored-enterprise",
+    "componentName": "OnlineMonitoredEnterprise",
+    "sourceFile": "在线监管企业.svg",
+    "zh": "在线监管企业",
+    "en": "Online-Monitored Enterprise",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "在线监管企业",
+      "online-monitored enterprise",
+      "online-monitored-enterprise",
+      "online",
+      "monitored",
+      "enterprise",
+      "在线监管",
+      "企业",
+      "重点源"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "police-video",
+    "componentName": "PoliceVideo",
+    "sourceFile": "公安监控视频.svg",
+    "zh": "公安监控视频",
+    "en": "Police Surveillance",
+    "category": "industry",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "公安监控视频",
+      "police surveillance",
+      "police-video",
+      "police",
+      "video",
+      "公安",
+      "天网",
+      "监控"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "portable-terminal",
+    "componentName": "PortableTerminal",
+    "sourceFile": "单兵设备.svg",
+    "zh": "单兵执法设备",
+    "en": "Portable Field Terminal",
+    "category": "industry",
+    "sets": [
+      "env-monitoring",
+      "smart-city"
+    ],
+    "keywords": [
+      "单兵执法设备",
+      "portable field terminal",
+      "portable-terminal",
+      "portable",
+      "terminal",
+      "单兵",
+      "手持终端",
+      "执法",
+      "handheld"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "power-meter",
+    "componentName": "PowerMeter",
+    "sourceFile": "企业总表电表.svg",
+    "zh": "企业电表",
+    "en": "Electricity Meter",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "企业电表",
+      "electricity meter",
+      "power-meter",
+      "power",
+      "meter",
+      "电表",
+      "总表",
+      "能耗"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "process-gear",
+    "componentName": "ProcessGear",
+    "sourceFile": "工艺.svg",
+    "zh": "生产工艺",
+    "en": "Industrial Process",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "生产工艺",
+      "industrial process",
+      "process-gear",
+      "process",
+      "gear",
+      "工艺",
+      "流程",
+      "制造",
+      "manufacturing"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "production-facility",
+    "componentName": "ProductionFacility",
+    "sourceFile": "生产设施.svg",
+    "zh": "生产设施",
+    "en": "Production Facility",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "生产设施",
+      "production facility",
+      "production-facility",
+      "production",
+      "facility",
+      "设备",
+      "装置",
+      "equipment"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "ptz-control",
+    "componentName": "PtzControl",
+    "sourceFile": "云台控制.svg",
+    "zh": "云台控制",
+    "en": "PTZ Control",
+    "category": "industry",
+    "sets": [
+      "smart-city",
+      "admin-template"
+    ],
+    "keywords": [
+      "云台控制",
+      "ptz control",
+      "ptz-control",
+      "ptz",
+      "control",
+      "云台",
+      "摄像头控制",
+      "方向"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "public-area-video",
+    "componentName": "PublicAreaVideo",
+    "sourceFile": "公共区域视频.svg",
+    "zh": "公共区域视频",
+    "en": "Public Area Video",
+    "category": "industry",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "公共区域视频",
+      "public area video",
+      "public-area-video",
+      "public",
+      "area",
+      "video",
+      "公共区域",
+      "视频",
+      "监控",
+      "cctv"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "radar",
+    "componentName": "Radar",
+    "sourceFile": "雷达.svg",
+    "zh": "监测雷达",
+    "en": "Monitoring Radar",
+    "category": "industry",
+    "sets": [
+      "env-monitoring",
+      "air-quality"
+    ],
+    "keywords": [
+      "监测雷达",
+      "monitoring radar",
+      "radar",
+      "雷达",
+      "激光雷达",
+      "扫描",
+      "lidar"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "robot-dog",
+    "componentName": "RobotDog",
+    "sourceFile": "机器狗.svg",
+    "zh": "巡检机器狗",
+    "en": "Inspection Robot Dog",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "smart-city"
+    ],
+    "keywords": [
+      "巡检机器狗",
+      "inspection robot dog",
+      "robot-dog",
+      "robot",
+      "dog",
+      "机器狗",
+      "智能巡检",
+      "四足机器人",
+      "robotics"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "settlement-gauge",
+    "componentName": "SettlementGauge",
+    "sourceFile": "沉降仪.svg",
+    "zh": "沉降仪",
+    "en": "Settlement Sensor",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "gis-map"
+    ],
+    "keywords": [
+      "沉降仪",
+      "settlement sensor",
+      "settlement-gauge",
+      "settlement",
+      "gauge",
+      "形变",
+      "安全监测",
+      "sensor"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "solid-waste-facility",
+    "componentName": "SolidWasteFacility",
+    "sourceFile": "固废治理设施.svg",
+    "zh": "固废治理设施",
+    "en": "Solid Waste Facility",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "固废治理设施",
+      "solid waste facility",
+      "solid-waste-facility",
+      "solid",
+      "waste",
+      "facility",
+      "固废",
+      "治理",
+      "处理"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "storage-tank",
+    "componentName": "StorageTank",
+    "sourceFile": "储罐.svg",
+    "zh": "储罐",
+    "en": "Storage Tank",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "储罐",
+      "storage tank",
+      "storage-tank",
+      "storage",
+      "tank",
+      "油罐",
+      "化工"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "tank-farm",
+    "componentName": "TankFarm",
+    "sourceFile": "罐区.svg",
+    "zh": "储罐区",
+    "en": "Tank Farm",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "储罐区",
+      "tank farm",
+      "tank-farm",
+      "tank",
+      "farm",
+      "罐区",
+      "油库",
+      "仓储",
+      "tanks"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "utility-engineering",
+    "componentName": "UtilityEngineering",
+    "sourceFile": "公辅工程.svg",
+    "zh": "公辅工程",
+    "en": "Utility Engineering",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "公辅工程",
+      "utility engineering",
+      "utility-engineering",
+      "utility",
+      "engineering",
+      "配套",
+      "管道",
+      "utilities"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "warehouse",
+    "componentName": "Warehouse",
+    "sourceFile": "仓库.svg",
+    "zh": "仓库",
+    "en": "Warehouse",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "admin-template"
+    ],
+    "keywords": [
+      "仓库",
+      "warehouse",
+      "仓储",
+      "物流",
+      "storage"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "waste-generator",
+    "componentName": "WasteGenerator",
+    "sourceFile": "产废单位工业企业.svg",
+    "zh": "产废单位",
+    "en": "Waste-Generating Enterprise",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "产废单位",
+      "waste-generating enterprise",
+      "waste-generator",
+      "waste",
+      "generator",
+      "工业企业",
+      "固废",
+      "factory"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "waste-reduction-complex",
+    "componentName": "WasteReductionComplex",
+    "sourceFile": "减量综合体.svg",
+    "zh": "固废减量综合体",
+    "en": "Waste Reduction Complex",
+    "category": "industry",
+    "sets": [
+      "industrial-park",
+      "smart-city"
+    ],
+    "keywords": [
+      "固废减量综合体",
+      "waste reduction complex",
+      "waste-reduction-complex",
+      "waste",
+      "reduction",
+      "complex",
+      "减量",
+      "综合体",
+      "循环",
+      "recycle"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "waste-sorting",
+    "componentName": "WasteSorting",
+    "sourceFile": "垃圾分类.svg",
+    "zh": "垃圾分类",
+    "en": "Waste Sorting",
+    "category": "industry",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "垃圾分类",
+      "waste sorting",
+      "waste-sorting",
+      "waste",
+      "sorting",
+      "垃圾桶",
+      "回收",
+      "trash-bin"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "waste-transfer-recycling",
+    "componentName": "WasteTransferRecycling",
+    "sourceFile": "垃圾处理中转回收.svg",
+    "zh": "垃圾转运回收",
+    "en": "Waste Transfer & Recycling",
+    "category": "industry",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "垃圾转运回收",
+      "waste transfer & recycling",
+      "waste-transfer-recycling",
+      "waste",
+      "transfer",
+      "recycling",
+      "垃圾处理",
+      "中转",
+      "回收"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "water-meter",
+    "componentName": "WaterMeter",
+    "sourceFile": "水表.svg",
+    "zh": "水表",
+    "en": "Water Meter",
+    "category": "industry",
+    "sets": [
+      "water-conservancy",
+      "industrial-park"
+    ],
+    "keywords": [
+      "水表",
+      "water meter",
+      "water-meter",
+      "water",
+      "meter",
+      "用水量",
+      "计量"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "workshop",
+    "componentName": "Workshop",
+    "sourceFile": "车间.svg",
+    "zh": "生产车间",
+    "en": "Production Workshop",
+    "category": "industry",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "生产车间",
+      "production workshop",
+      "workshop",
+      "车间",
+      "厂房",
+      "生产",
+      "plant"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "bus",
+    "componentName": "Bus",
+    "sourceFile": "公交车.svg",
+    "zh": "公交车",
+    "en": "Bus",
+    "category": "transport",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "公交车",
+      "bus",
+      "客车",
+      "公共交通",
+      "transit"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "car",
+    "componentName": "Car",
+    "sourceFile": "机动车.svg",
+    "zh": "机动车",
+    "en": "Motor Vehicle",
+    "category": "transport",
+    "sets": [
+      "smart-city",
+      "air-quality"
+    ],
+    "keywords": [
+      "机动车",
+      "motor vehicle",
+      "car",
+      "汽车",
+      "小轿车"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "checkpoint",
+    "componentName": "Checkpoint",
+    "sourceFile": "卡口.svg",
+    "zh": "交通卡口",
+    "en": "Traffic Checkpoint",
+    "category": "transport",
+    "sets": [
+      "smart-city",
+      "gis-map"
+    ],
+    "keywords": [
+      "交通卡口",
+      "traffic checkpoint",
+      "checkpoint",
+      "卡口",
+      "道闸",
+      "检查站",
+      "gate"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "construction-site",
+    "componentName": "ConstructionSite",
+    "sourceFile": "工地.svg",
+    "zh": "建筑工地",
+    "en": "Construction Site",
+    "category": "transport",
+    "sets": [
+      "smart-city",
+      "air-quality"
+    ],
+    "keywords": [
+      "建筑工地",
+      "construction site",
+      "construction-site",
+      "construction",
+      "site",
+      "工地",
+      "施工",
+      "塔吊"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "dump-truck",
+    "componentName": "DumpTruck",
+    "sourceFile": "渣土车.svg",
+    "zh": "渣土车",
+    "en": "Dump Truck",
+    "category": "transport",
+    "sets": [
+      "smart-city",
+      "air-quality"
+    ],
+    "keywords": [
+      "渣土车",
+      "dump truck",
+      "dump-truck",
+      "dump",
+      "truck",
+      "工程车",
+      "扬尘"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "gas-station",
+    "componentName": "GasStation",
+    "sourceFile": "加油站.svg",
+    "zh": "加油站",
+    "en": "Gas Station",
+    "category": "transport",
+    "sets": [
+      "smart-city",
+      "industrial-park"
+    ],
+    "keywords": [
+      "加油站",
+      "gas station",
+      "gas-station",
+      "gas",
+      "station",
+      "油站",
+      "石化",
+      "fuel"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "hazmat-truck",
+    "componentName": "HazmatTruck",
+    "sourceFile": "危化品车辆.svg",
+    "zh": "危化品车辆",
+    "en": "Hazmat Truck",
+    "category": "transport",
+    "sets": [
+      "industrial-park",
+      "smart-city"
+    ],
+    "keywords": [
+      "危化品车辆",
+      "hazmat truck",
+      "hazmat-truck",
+      "hazmat",
+      "truck",
+      "危化品",
+      "运输车",
+      "危险品",
+      "tanker"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "parking",
+    "componentName": "Parking",
+    "sourceFile": "停车场.svg",
+    "zh": "停车场",
+    "en": "Parking",
+    "category": "transport",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "停车场",
+      "parking",
+      "车位",
+      "P"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "port-terminal",
+    "componentName": "PortTerminal",
+    "sourceFile": "港口码头.svg",
+    "zh": "港口码头",
+    "en": "Port Terminal",
+    "category": "transport",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "港口码头",
+      "port terminal",
+      "port-terminal",
+      "port",
+      "terminal",
+      "港口",
+      "码头",
+      "集装箱",
+      "harbor"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "road",
+    "componentName": "Road",
+    "sourceFile": "道路.svg",
+    "zh": "道路",
+    "en": "Road",
+    "category": "transport",
+    "sets": [
+      "smart-city",
+      "gis-map"
+    ],
+    "keywords": [
+      "道路",
+      "road",
+      "公路",
+      "马路",
+      "highway"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "ship",
+    "componentName": "Ship",
+    "sourceFile": "船舶.svg",
+    "zh": "船舶",
+    "en": "Vessel Ship",
+    "category": "transport",
+    "sets": [
+      "water-conservancy",
+      "smart-city"
+    ],
+    "keywords": [
+      "船舶",
+      "vessel ship",
+      "ship",
+      "货轮",
+      "水运",
+      "vessel"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "street-light",
+    "componentName": "StreetLight",
+    "sourceFile": "路灯照明.svg",
+    "zh": "路灯照明",
+    "en": "Street Light",
+    "category": "transport",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "路灯照明",
+      "street light",
+      "street-light",
+      "street",
+      "light",
+      "路灯",
+      "照明",
+      "智慧灯杆",
+      "lamp"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "toll-station",
+    "componentName": "TollStation",
+    "sourceFile": "收费站.svg",
+    "zh": "收费站",
+    "en": "Toll Station",
+    "category": "transport",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "收费站",
+      "toll station",
+      "toll-station",
+      "toll",
+      "station",
+      "高速",
+      "卡口"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "traffic-light",
+    "componentName": "TrafficLight",
+    "sourceFile": "路况交通红绿灯.svg",
+    "zh": "交通信号灯",
+    "en": "Traffic Light",
+    "category": "transport",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "交通信号灯",
+      "traffic light",
+      "traffic-light",
+      "traffic",
+      "light",
+      "路况",
+      "交通",
+      "红绿灯",
+      "signal"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "viaduct",
+    "componentName": "Viaduct",
+    "sourceFile": "高架桥.svg",
+    "zh": "高架桥",
+    "en": "Viaduct Overpass",
+    "category": "transport",
+    "sets": [
+      "smart-city",
+      "gis-map"
+    ],
+    "keywords": [
+      "高架桥",
+      "viaduct overpass",
+      "viaduct",
+      "立交桥",
+      "桥梁",
+      "bridge"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "billboard",
+    "componentName": "Billboard",
+    "sourceFile": "告示牌公告栏广告.svg",
+    "zh": "公告栏广告牌",
+    "en": "Billboard Notice",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "公告栏广告牌",
+      "billboard notice",
+      "billboard",
+      "告示牌",
+      "公告栏",
+      "广告",
+      "poster"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "community",
+    "componentName": "Community",
+    "sourceFile": "社区.svg",
+    "zh": "社区居民区",
+    "en": "Community",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "社区居民区",
+      "community",
+      "社区",
+      "小区",
+      "住宅",
+      "neighborhood"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "cultural-center",
+    "componentName": "CulturalCenter",
+    "sourceFile": "文化活动室.svg",
+    "zh": "文化活动室",
+    "en": "Cultural Center",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "文化活动室",
+      "cultural center",
+      "cultural-center",
+      "cultural",
+      "center",
+      "文化活动",
+      "书画",
+      "社区",
+      "culture"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "dining",
+    "componentName": "Dining",
+    "sourceFile": "餐饮.svg",
+    "zh": "餐饮服务",
+    "en": "Dining & Restaurant",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "餐饮服务",
+      "dining & restaurant",
+      "dining",
+      "餐饮",
+      "餐厅",
+      "美食",
+      "restaurant"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "elderly-care",
+    "componentName": "ElderlyCare",
+    "sourceFile": "养老.svg",
+    "zh": "养老服务",
+    "en": "Elderly Care",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "养老服务",
+      "elderly care",
+      "elderly-care",
+      "elderly",
+      "care",
+      "养老",
+      "老人",
+      "康养",
+      "senior"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "enterprise-staff",
+    "componentName": "EnterpriseStaff",
+    "sourceFile": "企业人员.svg",
+    "zh": "企业人员",
+    "en": "Enterprise Staff",
+    "category": "civic",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "企业人员",
+      "enterprise staff",
+      "enterprise-staff",
+      "enterprise",
+      "staff",
+      "员工",
+      "工人",
+      "worker"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "expert-roster",
+    "componentName": "ExpertRoster",
+    "sourceFile": "专家库.svg",
+    "zh": "专家库",
+    "en": "Expert Roster",
+    "category": "civic",
+    "sets": [
+      "admin-template",
+      "smart-city"
+    ],
+    "keywords": [
+      "专家库",
+      "expert roster",
+      "expert-roster",
+      "expert",
+      "roster",
+      "专家",
+      "人才库",
+      "顾问",
+      "specialist"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "field-hospital",
+    "componentName": "FieldHospital",
+    "sourceFile": "方舱医院.svg",
+    "zh": "方舱医院",
+    "en": "Field Hospital",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "方舱医院",
+      "field hospital",
+      "field-hospital",
+      "field",
+      "hospital",
+      "方舱",
+      "应急医疗",
+      "医疗",
+      "clinic"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "finance-bank",
+    "componentName": "FinanceBank",
+    "sourceFile": "金融机构.svg",
+    "zh": "金融机构",
+    "en": "Financial Institution",
+    "category": "civic",
+    "sets": [
+      "smart-city",
+      "admin-template"
+    ],
+    "keywords": [
+      "金融机构",
+      "financial institution",
+      "finance-bank",
+      "finance",
+      "bank",
+      "金融",
+      "银行",
+      "机构"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "government-building",
+    "componentName": "GovernmentBuilding",
+    "sourceFile": "政党机关.svg",
+    "zh": "政党机关",
+    "en": "Government Agency",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "政党机关",
+      "government agency",
+      "government-building",
+      "government",
+      "building",
+      "机关",
+      "政府",
+      "党建",
+      "gov"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "grid-inspector",
+    "componentName": "GridInspector",
+    "sourceFile": "网格员.svg",
+    "zh": "网格员",
+    "en": "Grid Inspector",
+    "category": "civic",
+    "sets": [
+      "smart-city",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "网格员",
+      "grid inspector",
+      "grid-inspector",
+      "grid",
+      "inspector",
+      "巡查员",
+      "社区"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "hospital",
+    "componentName": "Hospital",
+    "sourceFile": "医院医疗机构.svg",
+    "zh": "医院医疗机构",
+    "en": "Hospital",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "医院医疗机构",
+      "hospital",
+      "医院",
+      "医疗",
+      "急救",
+      "medical"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "hotel",
+    "componentName": "Hotel",
+    "sourceFile": "酒店民宿.svg",
+    "zh": "酒店民宿",
+    "en": "Hotel & Lodging",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "酒店民宿",
+      "hotel & lodging",
+      "hotel",
+      "酒店",
+      "民宿",
+      "住宿",
+      "bed"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "key-venue",
+    "componentName": "KeyVenue",
+    "sourceFile": "重要场所.svg",
+    "zh": "重要场所",
+    "en": "Key Venue",
+    "category": "civic",
+    "sets": [
+      "smart-city",
+      "gis-map"
+    ],
+    "keywords": [
+      "重要场所",
+      "key venue",
+      "key-venue",
+      "key",
+      "venue",
+      "重点单位",
+      "地标",
+      "landmark"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "maintenance-staff",
+    "componentName": "MaintenanceStaff",
+    "sourceFile": "运维人员.svg",
+    "zh": "运维人员",
+    "en": "Maintenance Engineer",
+    "category": "civic",
+    "sets": [
+      "industrial-park",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "运维人员",
+      "maintenance engineer",
+      "maintenance-staff",
+      "maintenance",
+      "staff",
+      "运维",
+      "工程师",
+      "安全帽",
+      "engineer"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "medical-waste",
+    "componentName": "MedicalWaste",
+    "sourceFile": "医疗废物.svg",
+    "zh": "医疗废物",
+    "en": "Medical Waste",
+    "category": "civic",
+    "sets": [
+      "env-monitoring",
+      "smart-city"
+    ],
+    "keywords": [
+      "医疗废物",
+      "medical waste",
+      "medical-waste",
+      "medical",
+      "waste",
+      "医废",
+      "危废",
+      "biohazard"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "park-staff",
+    "componentName": "ParkStaff",
+    "sourceFile": "园区人员.svg",
+    "zh": "园区人员",
+    "en": "Park Personnel",
+    "category": "civic",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "园区人员",
+      "park personnel",
+      "park-staff",
+      "park",
+      "staff",
+      "团队",
+      "人员",
+      "team"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "police",
+    "componentName": "Police",
+    "sourceFile": "警察.svg",
+    "zh": "警务人员",
+    "en": "Police Officer",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "警务人员",
+      "police officer",
+      "police",
+      "警察",
+      "治安",
+      "执法",
+      "security"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "public-gathering",
+    "componentName": "PublicGathering",
+    "sourceFile": "公众聚集场所.svg",
+    "zh": "公众聚集场所",
+    "en": "Public Gathering Venue",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "公众聚集场所",
+      "public gathering venue",
+      "public-gathering",
+      "public",
+      "gathering",
+      "公众聚集",
+      "人群",
+      "广场",
+      "crowd"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "public-notice-board",
+    "componentName": "PublicNoticeBoard",
+    "sourceFile": "公示牌.svg",
+    "zh": "环保公示牌",
+    "en": "Public Notice Board",
+    "category": "civic",
+    "sets": [
+      "env-monitoring",
+      "smart-city"
+    ],
+    "keywords": [
+      "环保公示牌",
+      "public notice board",
+      "public-notice-board",
+      "public",
+      "notice",
+      "board",
+      "公示牌",
+      "信息牌",
+      "排污公示",
+      "sign"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "quarantine-site",
+    "componentName": "QuarantineSite",
+    "sourceFile": "医疗隔离点.svg",
+    "zh": "医疗隔离点",
+    "en": "Medical Quarantine Site",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "医疗隔离点",
+      "medical quarantine site",
+      "quarantine-site",
+      "quarantine",
+      "site",
+      "隔离点",
+      "医疗",
+      "防疫"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "retail-shop",
+    "componentName": "RetailShop",
+    "sourceFile": "商店零售超市六小行业.svg",
+    "zh": "零售商超",
+    "en": "Retail Shop",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "零售商超",
+      "retail shop",
+      "retail-shop",
+      "retail",
+      "shop",
+      "商店",
+      "零售",
+      "超市",
+      "六小行业",
+      "store"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "school",
+    "componentName": "School",
+    "sourceFile": "学校.svg",
+    "zh": "学校",
+    "en": "School",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "学校",
+      "school",
+      "校园",
+      "教育",
+      "campus"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "service-center",
+    "componentName": "ServiceCenter",
+    "sourceFile": "服务中心服务点.svg",
+    "zh": "便民服务中心",
+    "en": "Service Center",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "便民服务中心",
+      "service center",
+      "service-center",
+      "service",
+      "center",
+      "服务中心",
+      "服务点",
+      "政务"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "stadium",
+    "componentName": "Stadium",
+    "sourceFile": "场馆体育场运动场.svg",
+    "zh": "体育场馆",
+    "en": "Stadium & Venue",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "体育场馆",
+      "stadium & venue",
+      "stadium",
+      "场馆",
+      "体育场",
+      "运动场",
+      "arena"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "study-base",
+    "componentName": "StudyBase",
+    "sourceFile": "研学基地教育读书学习学校.svg",
+    "zh": "研学教育基地",
+    "en": "Education & Study Base",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "研学教育基地",
+      "education & study base",
+      "study-base",
+      "study",
+      "base",
+      "研学",
+      "教育",
+      "读书",
+      "学习",
+      "book"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "temp-worker",
+    "componentName": "TempWorker",
+    "sourceFile": "人员临时人员.svg",
+    "zh": "临时人员",
+    "en": "Temporary Worker",
+    "category": "civic",
+    "sets": [
+      "industrial-park",
+      "admin-template"
+    ],
+    "keywords": [
+      "临时人员",
+      "temporary worker",
+      "temp-worker",
+      "temp",
+      "worker",
+      "人员",
+      "临时工",
+      "访客",
+      "visitor"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "temporary-office",
+    "componentName": "TemporaryOffice",
+    "sourceFile": "临时机构.svg",
+    "zh": "临时机构",
+    "en": "Temporary Command Post",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "临时机构",
+      "temporary command post",
+      "temporary-office",
+      "temporary",
+      "office",
+      "指挥部",
+      "帐篷",
+      "tent"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "testing-booth",
+    "componentName": "TestingBooth",
+    "sourceFile": "核酸检测点.svg",
+    "zh": "核酸采样点",
+    "en": "Testing Booth",
+    "category": "civic",
+    "sets": [
+      "smart-city"
+    ],
+    "keywords": [
+      "核酸采样点",
+      "testing booth",
+      "testing-booth",
+      "testing",
+      "booth",
+      "检测点",
+      "采样亭",
+      "医疗"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "third-party-staff",
+    "componentName": "ThirdPartyStaff",
+    "sourceFile": "第三方人员.svg",
+    "zh": "第三方人员",
+    "en": "Third-Party Personnel",
+    "category": "civic",
+    "sets": [
+      "industrial-park"
+    ],
+    "keywords": [
+      "第三方人员",
+      "third-party personnel",
+      "third-party-staff",
+      "third",
+      "party",
+      "staff",
+      "第三方",
+      "外包",
+      "运维",
+      "contractor"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "ai",
+    "componentName": "Ai",
+    "sourceFile": "AI.svg",
+    "zh": "人工智能",
+    "en": "AI",
+    "category": "data-tech",
+    "sets": [
+      "admin-template",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "人工智能",
+      "ai",
+      "智能",
+      "大模型",
+      "algorithm",
+      "artificial-intelligence"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "analytics-report",
+    "componentName": "AnalyticsReport",
+    "sourceFile": "统计2.svg",
+    "zh": "统计报表",
+    "en": "Analytics Report",
+    "category": "data-tech",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "统计报表",
+      "analytics report",
+      "analytics-report",
+      "analytics",
+      "report",
+      "统计",
+      "报表",
+      "dashboard",
+      "stats"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "bar-chart",
+    "componentName": "BarChart",
+    "sourceFile": "统计1.svg",
+    "zh": "柱状统计图",
+    "en": "Bar Chart",
+    "category": "data-tech",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "柱状统计图",
+      "bar chart",
+      "bar-chart",
+      "bar",
+      "chart",
+      "统计",
+      "柱状图",
+      "report",
+      "metrics"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "cockpit",
+    "componentName": "Cockpit",
+    "sourceFile": "驾驶舱.svg",
+    "zh": "综合驾驶舱",
+    "en": "Executive Cockpit",
+    "category": "data-tech",
+    "sets": [
+      "admin-template",
+      "smart-city"
+    ],
+    "keywords": [
+      "综合驾驶舱",
+      "executive cockpit",
+      "cockpit",
+      "驾驶舱",
+      "大屏",
+      "command",
+      "dashboard"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "command-plotting",
+    "componentName": "CommandPlotting",
+    "sourceFile": "指挥标绘.svg",
+    "zh": "指挥标绘",
+    "en": "Command Plotting",
+    "category": "data-tech",
+    "sets": [
+      "gis-map",
+      "smart-city"
+    ],
+    "keywords": [
+      "指挥标绘",
+      "command plotting",
+      "command-plotting",
+      "command",
+      "plotting",
+      "标绘",
+      "指挥",
+      "tactical",
+      "gis"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "coordinates",
+    "componentName": "Coordinates",
+    "sourceFile": "显示经纬度.svg",
+    "zh": "显示经纬度",
+    "en": "Coordinates",
+    "category": "data-tech",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "显示经纬度",
+      "coordinates",
+      "经纬度",
+      "坐标",
+      "latlng",
+      "gps"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "database",
+    "componentName": "Database",
+    "sourceFile": "数据.svg",
+    "zh": "数据库",
+    "en": "Database",
+    "category": "data-tech",
+    "sets": [
+      "admin-template",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "数据库",
+      "database",
+      "数据",
+      "存储",
+      "storage",
+      "data",
+      "server"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "diagnostics",
+    "componentName": "Diagnostics",
+    "sourceFile": "诊断.svg",
+    "zh": "智能诊断",
+    "en": "System Diagnostics",
+    "category": "data-tech",
+    "sets": [
+      "admin-template",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "智能诊断",
+      "system diagnostics",
+      "diagnostics",
+      "诊断",
+      "分析",
+      "checkup",
+      "health"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "dispersion-simulation",
+    "componentName": "DispersionSimulation",
+    "sourceFile": "扩散模型模拟事故模拟.svg",
+    "zh": "扩散模型模拟",
+    "en": "Dispersion Simulation",
+    "category": "data-tech",
+    "sets": [
+      "env-monitoring",
+      "air-quality"
+    ],
+    "keywords": [
+      "扩散模型模拟",
+      "dispersion simulation",
+      "dispersion-simulation",
+      "dispersion",
+      "simulation",
+      "模拟",
+      "事故模拟",
+      "plume",
+      "diffusion",
+      "model"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "iot",
+    "componentName": "Iot",
+    "sourceFile": "物联网.svg",
+    "zh": "物联网",
+    "en": "IoT Network",
+    "category": "data-tech",
+    "sets": [
+      "admin-template",
+      "industrial-park",
+      "smart-city"
+    ],
+    "keywords": [
+      "物联网",
+      "iot network",
+      "iot",
+      "传感",
+      "互联",
+      "sensor",
+      "network"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "kanban-board",
+    "componentName": "KanbanBoard",
+    "sourceFile": "看板.svg",
+    "zh": "数据看板",
+    "en": "Dashboard Board",
+    "category": "data-tech",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "数据看板",
+      "dashboard board",
+      "kanban-board",
+      "kanban",
+      "board",
+      "看板",
+      "仪表盘",
+      "dashboard"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "layers",
+    "componentName": "Layers",
+    "sourceFile": "图层.svg",
+    "zh": "图层",
+    "en": "Map Layers",
+    "category": "data-tech",
+    "sets": [
+      "gis-map",
+      "admin-template"
+    ],
+    "keywords": [
+      "图层",
+      "map layers",
+      "layers",
+      "叠加",
+      "stack"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "line-chart",
+    "componentName": "LineChart",
+    "sourceFile": "折线图.svg",
+    "zh": "折线图",
+    "en": "Line Chart",
+    "category": "data-tech",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "折线图",
+      "line chart",
+      "line-chart",
+      "line",
+      "chart",
+      "图表",
+      "trend",
+      "analytics"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "map",
+    "componentName": "Map",
+    "sourceFile": "地图.svg",
+    "zh": "地图",
+    "en": "Map",
+    "category": "data-tech",
+    "sets": [
+      "gis-map",
+      "admin-template"
+    ],
+    "keywords": [
+      "地图",
+      "map",
+      "导航",
+      "gis",
+      "location"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "measure-area",
+    "componentName": "MeasureArea",
+    "sourceFile": "测面积.svg",
+    "zh": "测面积",
+    "en": "Measure Area",
+    "category": "data-tech",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "测面积",
+      "measure area",
+      "measure-area",
+      "measure",
+      "area",
+      "测量",
+      "面积",
+      "polygon"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "measure-distance",
+    "componentName": "MeasureDistance",
+    "sourceFile": "测距.svg",
+    "zh": "测距",
+    "en": "Measure Distance",
+    "category": "data-tech",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "测距",
+      "measure distance",
+      "measure-distance",
+      "measure",
+      "distance",
+      "测量",
+      "距离",
+      "ruler"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "mode-2d",
+    "componentName": "Mode2d",
+    "sourceFile": "2D.svg",
+    "zh": "2D 视图",
+    "en": "2D View",
+    "category": "data-tech",
+    "sets": [
+      "admin-template",
+      "gis-map"
+    ],
+    "keywords": [
+      "2D 视图",
+      "2d view",
+      "mode-2d",
+      "mode",
+      "2d",
+      "平面",
+      "二维",
+      "flat",
+      "view"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "mode-3d",
+    "componentName": "Mode3d",
+    "sourceFile": "3D.svg",
+    "zh": "3D 视图",
+    "en": "3D View",
+    "category": "data-tech",
+    "sets": [
+      "admin-template",
+      "gis-map"
+    ],
+    "keywords": [
+      "3D 视图",
+      "3d view",
+      "mode-3d",
+      "mode",
+      "3d",
+      "立体",
+      "三维",
+      "spatial",
+      "view"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "monitoring-data",
+    "componentName": "MonitoringData",
+    "sourceFile": "监测数据.svg",
+    "zh": "监测数据",
+    "en": "Monitoring Data",
+    "category": "data-tech",
+    "sets": [
+      "env-monitoring",
+      "admin-template"
+    ],
+    "keywords": [
+      "监测数据",
+      "monitoring data",
+      "monitoring-data",
+      "monitoring",
+      "data",
+      "数据",
+      "监测",
+      "metrics",
+      "telemetry"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "pie-chart",
+    "componentName": "PieChart",
+    "sourceFile": "统计分析饼图.svg",
+    "zh": "饼图统计",
+    "en": "Pie Chart",
+    "category": "data-tech",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "饼图统计",
+      "pie chart",
+      "pie-chart",
+      "pie",
+      "chart",
+      "饼图",
+      "统计分析",
+      "proportion"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "plot-line",
+    "componentName": "PlotLine",
+    "sourceFile": "线标绘.svg",
+    "zh": "线标绘",
+    "en": "Plot Polyline",
+    "category": "data-tech",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "线标绘",
+      "plot polyline",
+      "plot-line",
+      "plot",
+      "line",
+      "标绘",
+      "折线",
+      "polyline",
+      "gis"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "plot-point",
+    "componentName": "PlotPoint",
+    "sourceFile": "点标绘.svg",
+    "zh": "点标绘",
+    "en": "Plot Point",
+    "category": "data-tech",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "点标绘",
+      "plot point",
+      "plot-point",
+      "plot",
+      "point",
+      "标绘",
+      "点位",
+      "pin",
+      "marker",
+      "gis"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "plot-text",
+    "componentName": "PlotText",
+    "sourceFile": "文本标绘.svg",
+    "zh": "文本标绘",
+    "en": "Plot Text",
+    "category": "data-tech",
+    "sets": [
+      "gis-map"
+    ],
+    "keywords": [
+      "文本标绘",
+      "plot text",
+      "plot-text",
+      "plot",
+      "text",
+      "标绘",
+      "文字",
+      "annotation",
+      "label",
+      "gis"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "qr-code",
+    "componentName": "QrCode",
+    "sourceFile": "二维码.svg",
+    "zh": "二维码",
+    "en": "QR Code",
+    "category": "data-tech",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "二维码",
+      "qr code",
+      "qr-code",
+      "qr",
+      "code",
+      "qrcode",
+      "扫码",
+      "scan",
+      "barcode"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "ranking",
+    "componentName": "Ranking",
+    "sourceFile": "排名.svg",
+    "zh": "排名榜单",
+    "en": "Ranking",
+    "category": "data-tech",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "排名榜单",
+      "ranking",
+      "排名",
+      "榜单",
+      "leaderboard",
+      "trophy"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "remote-desktop",
+    "componentName": "RemoteDesktop",
+    "sourceFile": "远程桌面.svg",
+    "zh": "远程桌面",
+    "en": "Remote Desktop",
+    "category": "data-tech",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "远程桌面",
+      "remote desktop",
+      "remote-desktop",
+      "remote",
+      "desktop",
+      "远程",
+      "桌面",
+      "screen",
+      "vnc"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "satellite-remote-sensing",
+    "componentName": "SatelliteRemoteSensing",
+    "sourceFile": "卫星遥感.svg",
+    "zh": "卫星遥感",
+    "en": "Satellite Remote Sensing",
+    "category": "data-tech",
+    "sets": [
+      "env-monitoring",
+      "gis-map"
+    ],
+    "keywords": [
+      "卫星遥感",
+      "satellite remote sensing",
+      "satellite-remote-sensing",
+      "satellite",
+      "remote",
+      "sensing",
+      "遥感",
+      "radar",
+      "space"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "select-region",
+    "componentName": "SelectRegion",
+    "sourceFile": "框选区域.svg",
+    "zh": "框选区域",
+    "en": "Select Region",
+    "category": "data-tech",
+    "sets": [
+      "gis-map",
+      "admin-template"
+    ],
+    "keywords": [
+      "框选区域",
+      "select region",
+      "select-region",
+      "select",
+      "region",
+      "框选",
+      "区域",
+      "selection",
+      "marquee"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "terrain",
+    "componentName": "Terrain",
+    "sourceFile": "地形.svg",
+    "zh": "地形",
+    "en": "Terrain",
+    "category": "data-tech",
+    "sets": [
+      "gis-map",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "地形",
+      "terrain",
+      "山体",
+      "topography",
+      "elevation"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "trend-chart",
+    "componentName": "TrendChart",
+    "sourceFile": "折线图统计分析趋势.svg",
+    "zh": "趋势分析图",
+    "en": "Trend Analytics Chart",
+    "category": "data-tech",
+    "sets": [
+      "admin-template",
+      "env-monitoring"
+    ],
+    "keywords": [
+      "趋势分析图",
+      "trend analytics chart",
+      "trend-chart",
+      "trend",
+      "chart",
+      "统计分析",
+      "趋势",
+      "折线图",
+      "analytics",
+      "graph"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "wechat-miniprogram",
+    "componentName": "WechatMiniprogram",
+    "sourceFile": "微信小程序.svg",
+    "zh": "微信小程序",
+    "en": "WeChat Mini Program",
+    "category": "data-tech",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "微信小程序",
+      "wechat mini program",
+      "wechat-miniprogram",
+      "wechat",
+      "miniprogram",
+      "小程序",
+      "微信",
+      "app"
+    ],
+    "styles": [
+      "fill"
+    ]
+  },
+  {
+    "slug": "workflow",
+    "componentName": "Workflow",
+    "sourceFile": "流程.svg",
+    "zh": "业务流程",
+    "en": "Workflow",
+    "category": "data-tech",
+    "sets": [
+      "admin-template"
+    ],
+    "keywords": [
+      "业务流程",
+      "workflow",
+      "流程",
+      "节点",
+      "pipeline",
+      "process"
+    ],
+    "styles": [
+      "fill"
+    ]
+  }
+]

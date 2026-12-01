@@ -1,0 +1,37 @@
+{
+  "name": "fpi-icons-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "FPI Icons: monochrome solid-fill open-source icon library for React, Vue, vanilla JS, and static SVG, plus an AI coding agent skill.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "site"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "normalize": "node tools/normalize.mjs",
+    "validate": "node tools/validate.mjs",
+    "audit": "node tools/audit.mjs",
+    "build": "node tools/build.mjs",
+    "preview:sheet": "node tools/preview-sheet.mjs",
+    "test": "vitest run",
+    "site:dev": "npm run build && npm run dev -w site",
+    "site:build": "npm run build && npm run build -w site"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@vue/server-renderer": "^3.5.13",
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "svgo": "^3.3.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5",
+    "vue": "^3.5.13"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "fpi-icons-static",
+  "version": "0.1.0",
+  "description": "Normalized static monochrome SVG files and manifest for FPI Icons.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./manifest.json": "./manifest.json",
+    "./svg/*": "./svg/*"
+  },
+  "files": [
+    "svg",
+    "manifest.json",
+    "README.md"
+  ],
+  "keywords": [
+    "icons",
+    "svg",
+    "static",
+    "fpi-icons"
+  ]
+}

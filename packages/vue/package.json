@@ -1,0 +1,34 @@
+{
+  "name": "fpi-icons-vue",
+  "version": "0.1.0",
+  "description": "Monochrome solid-fill Vue 3 icon components for FPI Icons.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./fill": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "vue": "^3.3.0"
+  },
+  "keywords": [
+    "icons",
+    "vue",
+    "svg",
+    "fpi-icons"
+  ]
+}

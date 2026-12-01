@@ -1,0 +1,131 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
+const FILL_DIR = path.join(ROOT, 'icons', 'fill');
+const META_DIR = path.join(ROOT, 'metadata');
+
+function fail(errors) {
+  console.error(`\nValidation failed with ${errors.length} error(s):`);
+  for (const err of errors) {
+    console.error(`  - ${err}`);
+  }
+  process.exit(1);
+}
+
+function main() {
+  const errors = [];
+
+  const categories = JSON.parse(fs.readFileSync(path.join(META_DIR, 'categories.json'), 'utf8'));
+  const sets = JSON.parse(fs.readFileSync(path.join(META_DIR, 'sets.json'), 'utf8'));
+  const icons = JSON.parse(fs.readFileSync(path.join(META_DIR, 'icons.json'), 'utf8'));
+
+  const categoryIds = new Set(categories.map((c) => c.id));
+  const setIds = new Set(sets.map((s) => s.id));
+  const seenSlugs = new Set();
+  const seenComponents = new Set();
+
+  for (const icon of icons) {
+    if (!/^[a-z][a-z0-9-]*$/.test(icon.slug)) {
+      errors.push(`Invalid slug "${icon.slug}"`);
+    }
+    if (seenSlugs.has(icon.slug)) {
+      errors.push(`Duplicate slug "${icon.slug}"`);
+    }
+    seenSlugs.add(icon.slug);
+
+    if (!/^[A-Z][A-Za-z0-9]*$/.test(icon.componentName)) {
+      errors.push(`Invalid componentName "${icon.componentName}" for "${icon.slug}"`);
+    }
+    if (seenComponents.has(icon.componentName)) {
+      errors.push(`Duplicate componentName "${icon.componentName}"`);
+    }
+    seenComponents.add(icon.componentName);
+
+    if (!icon.zh || !icon.en) {
+      errors.push(`Missing zh/en title for "${icon.slug}"`);
+    }
+    if (!categoryIds.has(icon.category)) {
+      errors.push(`Unknown category "${icon.category}" on "${icon.slug}"`);
+    }
+    if (!Array.isArray(icon.sets)) {
+      errors.push(`Invalid sets array on "${icon.slug}"`);
+    } else {
+      for (const sid of icon.sets) {
+        if (!setIds.has(sid)) {
+          errors.push(`Unknown set "${sid}" on "${icon.slug}"`);
+        }
+      }
+    }
+    if (!Array.isArray(icon.keywords) || icon.keywords.length === 0) {
+      errors.push(`Missing keywords on "${icon.slug}"`);
+    }
+    if (!Array.isArray(icon.styles) || !icon.styles.includes('fill')) {
+      errors.push(`Invalid styles on "${icon.slug}"`);
+    }
+  }
+
+  for (const s of sets) {
+    for (const slug of s.icons) {
+      if (!seenSlugs.has(slug)) {
+        errors.push(`Set "${s.id}" references unknown icon "${slug}"`);
+      }
+    }
+  }
+
+  if (!fs.existsSync(FILL_DIR)) {
+    errors.push(`Missing directory: ${FILL_DIR}`);
+  } else {
+    const svgFiles = fs.readdirSync(FILL_DIR).filter((f) => f.endsWith('.svg')).sort();
+    const svgSlugs = new Set(svgFiles.map((f) => f.slice(0, -4)));
+
+    for (const slug of seenSlugs) {
+      if (!svgSlugs.has(slug)) {
+        errors.push(`Missing SVG file for metadata icon "${slug}"`);
+      }
+    }
+    for (const slug of svgSlugs) {
+      if (!seenSlugs.has(slug)) {
+        errors.push(`Orphan SVG file "icons/fill/${slug}.svg" not in metadata/icons.json`);
+      }
+    }
+
+    for (const file of svgFiles) {
+      const content = fs.readFileSync(path.join(FILL_DIR, file), 'utf8');
+      if (!content.includes('xmlns="http://www.w3.org/2000/svg"')) {
+        errors.push(`${file}: missing canonical xmlns`);
+      }
+      if (!content.includes('viewBox="0 0 32 32"')) {
+        errors.push(`${file}: viewBox must be "0 0 32 32"`);
+      }
+      if (!content.includes('fill="currentColor"')) {
+        errors.push(`${file}: root <svg> must have fill="currentColor"`);
+      }
+      if (/\bstroke=/i.test(content)) {
+        errors.push(`${file}: forbidden stroke attribute`);
+      }
+      if (/\bid=/i.test(content)) {
+        errors.push(`${file}: forbidden id attribute`);
+      }
+      if (/<(mask|clipPath|style|script|image)\b/i.test(content)) {
+        errors.push(`${file}: forbidden element (<mask>/<clipPath>/<style>/<script>/<image>)`);
+      }
+      if (/#[0-9a-f]{3,8}|rgb\(/i.test(content)) {
+        errors.push(`${file}: hardcoded color detected`);
+      }
+      if (!/<(path|circle|rect|polygon|polyline|ellipse)\b/i.test(content)) {
+        errors.push(`${file}: missing vector geometry`);
+      }
+    }
+  }
+
+  if (errors.length > 0) {
+    fail(errors);
+  }
+
+  console.log(`Validation passed: ${icons.length} fill icons, ${categories.length} categories, ${sets.length} sets (0 errors).`);
+}
+
+main();

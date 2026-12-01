@@ -1,0 +1,42 @@
+{
+  "name": "fpi-icons",
+  "version": "0.1.0",
+  "description": "Core framework-free JS API and <fpi-icon> Web Component for FPI Icons.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./fill": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./element": {
+      "types": "./dist/element.d.ts",
+      "import": "./dist/element.js"
+    },
+    "./icons/*": {
+      "types": "./dist/icons/*.d.ts",
+      "import": "./dist/icons/*.js"
+    }
+  },
+  "sideEffects": [
+    "./dist/element.js",
+    "./dist/cdn/element.js"
+  ],
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "icons",
+    "svg",
+    "web-components",
+    "fpi-icons"
+  ]
+}

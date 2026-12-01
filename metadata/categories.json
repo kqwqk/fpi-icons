@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ui",
+    "zh": "通用界面",
+    "en": "Interface",
+    "description": "Core dashboard, editing, media playback, file, and system UI controls."
+  },
+  {
+    "id": "navigation",
+    "zh": "导航与箭头",
+    "en": "Navigation & Arrows",
+    "description": "Directional arrows, map navigation, zoom, pan, and view controls."
+  },
+  {
+    "id": "alerts",
+    "zh": "告警与安全",
+    "en": "Alerts & Security",
+    "description": "Warnings, emergency events, safety operations, hazards, and protection."
+  },
+  {
+    "id": "admin-badges",
+    "zh": "行政与点位标注",
+    "en": "Regions & Badges",
+    "description": "Administrative level station badges, map pins, zones, and boundaries."
+  },
+  {
+    "id": "water",
+    "zh": "水环境与水利",
+    "en": "Water & Hydrology",
+    "description": "Rivers, lakes, reservoirs, water quality, sewage, outfalls, and hydraulic gates."
+  },
+  {
+    "id": "air",
+    "zh": "大气与污染源",
+    "en": "Air & Emissions",
+    "description": "Air quality stations, exhaust emissions, VOCs, dust, odors, and treatment facilities."
+  },
+  {
+    "id": "ecology",
+    "zh": "生态与农林牧渔",
+    "en": "Ecology & Agriculture",
+    "description": "Forests, wildlife, crops, livestock, aquaculture, and ecological reserves."
+  },
+  {
+    "id": "weather-marine",
+    "zh": "气象与海洋",
+    "en": "Weather & Marine",
+    "description": "Weather conditions, wind, temperature, rainfall, ocean waves, and coastal zones."
+  },
+  {
+    "id": "industry",
+    "zh": "工业与监测设备",
+    "en": "Industry & Instruments",
+    "description": "Factories, chemical plants, tanks, sensors, drones, and monitoring devices."
+  },
+  {
+    "id": "transport",
+    "zh": "交通与市政设施",
+    "en": "Transport & Infrastructure",
+    "description": "Vehicles, vessels, roads, bridges, ports, lighting, and municipal utilities."
+  },
+  {
+    "id": "civic",
+    "zh": "民生与公共服务",
+    "en": "Civic & Public Services",
+    "description": "Personnel, hospitals, schools, communities, catering, and emergency rescue."
+  },
+  {
+    "id": "data-tech",
+    "zh": "数据与智能技术",
+    "en": "Data & AI",
+    "description": "Charts, analytics, 2D/3D, AI, IoT, remote sensing, and GIS plotting tools."
+  }
+]
