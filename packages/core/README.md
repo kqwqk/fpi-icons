@@ -1,6 +1,6 @@
 # fpi-icons
 
-Core JavaScript API and `<fpi-icon>` Web Component for **FPI Icons** (420 fill icons, 104 line icons).
+Core JavaScript API and `<fpi-icon>` Web Component for **FPI Icons** (420 fill icons, 160 line icons).
 
 ```js
 import { createIcon, Aquaculture } from 'fpi-icons';
