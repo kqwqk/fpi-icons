@@ -169,7 +169,6 @@ export function App() {
           lang={lang}
           theme={theme}
           tab={tab}
-          totalIcons={catalog.total}
           selectedLabel={activeFilterLabel}
           onToggleLang={() => setLang((l) => (l === 'zh' ? 'en' : 'zh'))}
           onToggleTheme={() => setTheme((th) => (th === 'light' ? 'dark' : 'light'))}

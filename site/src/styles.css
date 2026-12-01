@@ -225,6 +225,31 @@ button {
   color: var(--muted);
 }
 
+.fpi-capsule-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  color: var(--fg);
+  text-decoration: none;
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+.fpi-capsule-icon-link:hover {
+  background: rgba(128, 128, 134, 0.16);
+}
+
+.fpi-capsule-icon-link:active {
+  transform: scale(0.95);
+}
+
+.fpi-capsule-icon-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 /* --- Editorial & Browser Layout --- */
 .fpi-main {
   width: 100%;
