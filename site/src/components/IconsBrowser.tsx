@@ -1,19 +1,8 @@
 import { useMemo, useRef, useState } from 'react';
-import {
-  Button,
-  ContextMenu,
-  Glass,
-  SearchField,
-  SegmentedControl,
-  Select,
-  Slider,
-  Switch,
-  Toolbar,
-  ToolbarTitle,
-} from 'glisse';
+import { Button, ContextMenu, SearchField, Slider, Toolbar, ToolbarTitle } from 'glisse';
 import { getCopy } from '../i18n';
 import type { CatalogData, IconItem, Lang } from '../types';
-import { buildSvgString, downloadSvgFile, downloadSvgZip } from '../utils/svg';
+import { buildSvgString, downloadSvgFile } from '../utils/svg';
 import { IconGlyph } from './IconGlyph';
 
 interface IconsBrowserProps {
@@ -29,9 +18,6 @@ interface IconsBrowserProps {
   onPreviewColorChange: (color: string) => void;
   previewSize: number;
   onPreviewSizeChange: (size: number) => void;
-  bulkSelection: Set<string>;
-  onToggleBulkItem: (slug: string) => void;
-  onClearBulk: () => void;
   onSelectIcon: (icon: IconItem) => void;
 }
 
@@ -41,12 +27,8 @@ const COLOR_PRESETS = [
   { id: 'emerald', value: '#34C759', swatch: '#34C759' },
   { id: 'teal', value: '#0D9488', swatch: '#0D9488' },
   { id: 'amber', value: '#F59E0B', swatch: '#F59E0B' },
-  { id: 'rose', value: '#FF383C', swatch: '#FF383C' },
   { id: 'violet', value: '#AF52DE', swatch: '#AF52DE' },
-  { id: 'slate', value: '#64748B', swatch: '#64748B' },
 ];
-
-const SIZE_PRESETS = [16, 24, 32, 48] as const;
 
 export function IconsBrowser({
   catalog,
@@ -61,16 +43,11 @@ export function IconsBrowser({
   onPreviewColorChange,
   previewSize,
   onPreviewSizeChange,
-  bulkSelection,
-  onToggleBulkItem,
-  onClearBulk,
   onSelectIcon,
 }: IconsBrowserProps) {
   const t = getCopy(lang);
   const searchRef = useRef<HTMLInputElement>(null);
-  const [bulkMode, setBulkMode] = useState(false);
   const [copiedSlug, setCopiedSlug] = useState<string | null>(null);
-  const [zipBusy, setZipBusy] = useState(false);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -111,30 +88,13 @@ export function IconsBrowser({
     copyText(icon.slug, buildSvgString(icon, { size: previewSize, color: previewColor }));
   }
 
-  async function handleDownloadZip() {
-    const items = catalog.icons.filter((ic) => bulkSelection.has(ic.slug));
-    if (items.length === 0) return;
-    setZipBusy(true);
-    try {
-      await downloadSvgZip(items, previewSize, previewColor);
-    } finally {
-      setZipBusy(false);
-    }
+  function resetAllFilters() {
+    onQueryChange('');
+    onCategoryChange(null);
+    onSetChange(null);
   }
 
   const hasFilters = Boolean(query || selectedCategory || selectedSet);
-
-  const categorySelectItems = [
-    { value: '__all__', label: t.browser.filterAllCategories },
-    ...catalog.categories.map((cat) => ({
-      value: cat.id,
-      label: lang === 'zh' ? cat.zh : cat.en,
-    })),
-  ];
-
-  const snappedSizeValue = SIZE_PRESETS.includes(previewSize as (typeof SIZE_PRESETS)[number])
-    ? String(previewSize)
-    : null;
 
   return (
     <div>
@@ -142,11 +102,7 @@ export function IconsBrowser({
         <Toolbar
           aria-label="Icons Toolbar"
           items={[
-            <ToolbarTitle
-              key="title"
-              title={activeTitle}
-              subtitle={t.browser.showing(filtered.length, catalog.total)}
-            />,
+            <ToolbarTitle key="title" title={activeTitle} subtitle={`${filtered.length}`} />,
             'spacer',
             <SearchField
               key="search"
@@ -157,56 +113,33 @@ export function IconsBrowser({
               onValueChange={onQueryChange}
               style={{ minWidth: 220 }}
             />,
-            <Select
-              key="cat-select"
-              size="sm"
-              aria-label={t.browser.categoriesTitle}
-              value={selectedCategory ?? '__all__'}
-              onValueChange={(val) => {
-                onCategoryChange(val === '__all__' ? null : val);
-                onSetChange(null);
-              }}
-              items={categorySelectItems}
-            />,
+            hasFilters ? (
+              <Button key="reset" size="sm" variant="glass" onClick={resetAllFilters}>
+                {t.browser.resetFilters}
+              </Button>
+            ) : null,
           ]}
         />
       </div>
 
       <div className="fpi-browser-controls">
-        <div className="fpi-control-group">
-          <span>{t.browser.colorLabel}</span>
-          <div className="fpi-swatches">
-            {COLOR_PRESETS.map((c) => (
-              <button
-                key={c.id}
-                className={`fpi-swatch ${previewColor === c.value ? 'active' : ''}`}
-                style={{ background: c.swatch }}
-                aria-label={c.id}
-                onClick={() => onPreviewColorChange(c.value)}
-              />
-            ))}
-            <input
-              type="color"
-              className="fpi-color-native"
-              title={t.browser.customColor}
-              value={previewColor === 'currentColor' ? '#0a0a0a' : previewColor}
-              onChange={(e) => onPreviewColorChange(e.target.value)}
+        <div className="fpi-swatches">
+          {COLOR_PRESETS.map((c) => (
+            <button
+              key={c.id}
+              className={`fpi-swatch ${previewColor === c.value ? 'active' : ''}`}
+              style={{ background: c.swatch }}
+              aria-label={c.id}
+              onClick={() => onPreviewColorChange(c.value)}
             />
-          </div>
+          ))}
         </div>
 
         <div className="fpi-control-group">
-          <span>{t.browser.sizeLabel}</span>
-          <SegmentedControl
-            size="sm"
-            value={snappedSizeValue}
-            onValueChange={(v) => onPreviewSizeChange(Number(v))}
-            items={SIZE_PRESETS.map((sz) => ({ value: String(sz), label: `${sz}` }))}
-          />
           <div className="fpi-slider-wrap">
             <Slider
               min={16}
-              max={64}
+              max={48}
               value={previewSize}
               onValueChange={onPreviewSizeChange}
               aria-label="Icon size"
@@ -214,56 +147,18 @@ export function IconsBrowser({
           </div>
           <span className="mono">{previewSize}px</span>
         </div>
-
-        <div className="fpi-control-group">
-          <span>
-            {bulkMode ? t.browser.bulkDone : t.browser.bulkSelect}
-            {bulkSelection.size > 0 ? ` (${bulkSelection.size})` : ''}
-          </span>
-          <Switch
-            checked={bulkMode}
-            onCheckedChange={setBulkMode}
-            aria-label={t.browser.bulkSelect}
-          />
-        </div>
       </div>
-
-      {hasFilters && (
-        <div className="fpi-browser-meta">
-          <span>{t.browser.showing(filtered.length, catalog.total)}</span>
-          <Button
-            size="sm"
-            variant="glass"
-            onClick={() => {
-              onQueryChange('');
-              onCategoryChange(null);
-              onSetChange(null);
-            }}
-          >
-            {t.browser.resetFilters}
-          </Button>
-        </div>
-      )}
 
       {filtered.length === 0 ? (
         <div className="fpi-empty-state">
           <h3>{t.browser.emptyTitle}</h3>
-          <p>{t.browser.emptyDesc}</p>
-          <Button
-            variant="glass"
-            onClick={() => {
-              onQueryChange('');
-              onCategoryChange(null);
-              onSetChange(null);
-            }}
-          >
+          <Button variant="glass" onClick={resetAllFilters}>
             {t.browser.resetFilters}
           </Button>
         </div>
       ) : (
         <div className="fpi-icons-grid">
           {filtered.map((icon) => {
-            const isSelected = bulkSelection.has(icon.slug);
             const colorProp = previewColor === 'currentColor' ? '' : ` color="${previewColor}"`;
             const reactSnippet = `<${icon.componentName} size={${previewSize}}${colorProp} />`;
 
@@ -282,33 +177,24 @@ export function IconsBrowser({
                     onSelect: () => copyText(icon.slug, reactSnippet),
                   },
                   {
-                    label: t.modal.copySlug,
+                    label: t.browser.copySlug,
                     onSelect: () => copyText(icon.slug, icon.slug),
                   },
                   {
-                    label: t.modal.downloadSvg,
+                    label: t.browser.downloadSvg,
                     onSelect: () => downloadSvgFile(icon, previewSize, previewColor),
-                  },
-                  'separator',
-                  {
-                    label: isSelected ? t.modal.removeFromCollection : t.modal.addToCollection,
-                    onSelect: () => onToggleBulkItem(icon.slug),
                   },
                 ]}
               >
                 <div
                   role="button"
                   tabIndex={0}
-                  className={`fpi-icon-tile ${isSelected ? 'selected' : ''}`}
-                  onClick={() => {
-                    if (bulkMode) onToggleBulkItem(icon.slug);
-                    else onSelectIcon(icon);
-                  }}
+                  className="fpi-icon-tile"
+                  onClick={() => onSelectIcon(icon)}
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
                       e.preventDefault();
-                      if (bulkMode) onToggleBulkItem(icon.slug);
-                      else onSelectIcon(icon);
+                      onSelectIcon(icon);
                     }
                   }}
                 >
@@ -320,17 +206,6 @@ export function IconsBrowser({
                       onClick={(e) => handleQuickCopy(e, icon)}
                     >
                       {copiedSlug === icon.slug ? '✓' : '⧉'}
-                    </button>
-                    <button
-                      type="button"
-                      className="fpi-tile-mini-btn"
-                      title={isSelected ? t.modal.removeFromCollection : t.modal.addToCollection}
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onToggleBulkItem(icon.slug);
-                      }}
-                    >
-                      {isSelected ? '★' : '☆'}
                     </button>
                   </div>
 
@@ -351,18 +226,6 @@ export function IconsBrowser({
             );
           })}
         </div>
-      )}
-
-      {bulkSelection.size > 0 && (
-        <Glass className="fpi-bulk-dock">
-          <span>{t.browser.selectedCount(bulkSelection.size)}</span>
-          <Button variant="filled" size="sm" loading={zipBusy} onClick={handleDownloadZip}>
-            {t.browser.downloadZip}
-          </Button>
-          <Button variant="glass" size="sm" onClick={onClearBulk}>
-            {t.browser.clearSelection}
-          </Button>
-        </Glass>
       )}
     </div>
   );

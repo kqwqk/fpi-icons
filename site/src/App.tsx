@@ -46,7 +46,6 @@ export function App() {
   );
   const [previewColor, setPreviewColor] = useState('currentColor');
   const [previewSize, setPreviewSize] = useState(28);
-  const [bulkSelection, setBulkSelection] = useState<Set<string>>(() => new Set());
   const [activeIconSlug, setActiveIconSlug] = useState<string | null>(
     () => new URLSearchParams(window.location.search).get('icon'),
   );
@@ -120,15 +119,6 @@ export function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
-  function handleToggleBulk(slug: string) {
-    setBulkSelection((prev) => {
-      const next = new Set(prev);
-      if (next.has(slug)) next.delete(slug);
-      else next.add(slug);
-      return next;
-    });
-  }
-
   const t = getCopy(lang);
 
   if (error) {
@@ -199,9 +189,6 @@ export function App() {
               onPreviewColorChange={setPreviewColor}
               previewSize={previewSize}
               onPreviewSizeChange={setPreviewSize}
-              bulkSelection={bulkSelection}
-              onToggleBulkItem={handleToggleBulk}
-              onClearBulk={() => setBulkSelection(new Set())}
               onSelectIcon={(ic) => setActiveIconSlug(ic.slug)}
             />
           )}
@@ -232,13 +219,7 @@ export function App() {
           lang={lang}
           size={previewSize}
           color={previewColor}
-          isSelected={bulkSelection.has(activeIcon.slug)}
-          onToggleSelected={() => handleToggleBulk(activeIcon.slug)}
           onCategoryClick={(catId) => handleNavigate('icons', { catId })}
-          onKeywordClick={(kw) => {
-            setTab('icons');
-            setQuery(kw);
-          }}
           onClose={() => setActiveIconSlug(null)}
         />
       )}

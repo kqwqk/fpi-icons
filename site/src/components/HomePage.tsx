@@ -79,19 +79,11 @@ export function HomePage({ catalog, lang, onNavigate, onSelectIcon }: HomePagePr
   return (
     <main>
       <div className="fpi-article-header">
-        <div className="fpi-badge-row">
-          <span className="fpi-pill accent">{t.hero.pillCount(catalog.total)}</span>
-          <span className="fpi-pill">{t.hero.pillLicense}</span>
-          <span className="fpi-pill mono">v{catalog.version}</span>
-        </div>
         <h1>{t.hero.title}</h1>
         <p className="fpi-lead">{t.hero.subtitle}</p>
         <div className="fpi-cta-row">
           <Button variant="filled" size="lg" onClick={() => onNavigate('icons')}>
-            {t.hero.browseBtn} ({catalog.total})
-          </Button>
-          <Button variant="glass" size="lg" onClick={() => onNavigate('sets')}>
-            {t.hero.setsBtn}
+            {t.hero.browseBtn}
           </Button>
           <Button variant="glass" size="lg" onClick={() => onNavigate('docs')}>
             {t.hero.docsBtn}
@@ -107,13 +99,12 @@ export function HomePage({ catalog, lang, onNavigate, onSelectIcon }: HomePagePr
             onValueChange={(v) => setInstallTab(v as (typeof INSTALL_TABS)[number]['id'])}
             items={INSTALL_TABS.map((item) => ({ value: item.id, label: item.label }))}
           />
-          <span style={{ fontSize: 12, color: 'var(--muted)' }}>{t.hero.previewTitle}</span>
         </div>
 
         <div className="fpi-preview-cmd">
           <code>{activeCmd}</code>
           <Button size="sm" variant="glass" onClick={copyInstall}>
-            {copiedCmd ? t.browser.copied : 'Copy'}
+            {copiedCmd ? t.browser.copied : t.modal.copyCode}
           </Button>
         </div>
 
@@ -132,7 +123,6 @@ export function HomePage({ catalog, lang, onNavigate, onSelectIcon }: HomePagePr
             </div>
 
             <div className="fpi-control-group">
-              <span>{t.browser.sizeLabel}</span>
               <div className="fpi-slider-wrap">
                 <Slider
                   min={18}
@@ -159,11 +149,6 @@ export function HomePage({ catalog, lang, onNavigate, onSelectIcon }: HomePagePr
               </button>
             ))}
           </div>
-
-          <div className="fpi-preview-foot">
-            <span>{t.hero.previewHint}</span>
-            <span className="mono">viewBox=&quot;0 0 32 32&quot;</span>
-          </div>
         </div>
       </section>
 
@@ -174,7 +159,6 @@ export function HomePage({ catalog, lang, onNavigate, onSelectIcon }: HomePagePr
             {t.hero.viewAllSets} →
           </Button>
         </div>
-        <p className="fpi-section-sub">{t.hero.setsSubheading}</p>
 
         <div className="fpi-sets-grid">
           {catalog.sets.map((setItem) => {
@@ -183,29 +167,22 @@ export function HomePage({ catalog, lang, onNavigate, onSelectIcon }: HomePagePr
               .map((s) => iconMap.get(s))
               .filter(Boolean) as IconItem[];
             return (
-              <div key={setItem.id} className="fpi-set-card">
+              <button
+                key={setItem.id}
+                type="button"
+                className="fpi-set-card clickable"
+                onClick={() => onNavigate('icons', { setId: setItem.id })}
+              >
                 <div className="fpi-set-head">
                   <span className="fpi-set-title">{lang === 'zh' ? setItem.zh : setItem.en}</span>
                   <span className="fpi-pill mono">{setItem.icons.length}</span>
                 </div>
-                <p className="fpi-set-desc">
-                  {lang === 'zh' ? setItem.descriptionZh || setItem.description : setItem.description}
-                </p>
                 <div className="fpi-set-samples">
                   {samples.map((ic) => (
                     <IconGlyph key={ic.slug} icon={ic} size={22} />
                   ))}
                 </div>
-                <div>
-                  <Button
-                    size="sm"
-                    variant="glass"
-                    onClick={() => onNavigate('icons', { setId: setItem.id })}
-                  >
-                    {t.sets.openInBrowser} →
-                  </Button>
-                </div>
-              </div>
+              </button>
             );
           })}
         </div>

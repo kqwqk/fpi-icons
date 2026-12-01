@@ -284,13 +284,6 @@ button {
   max-width: 68ch;
 }
 
-.fpi-badge-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 14px;
-}
-
 .fpi-pill {
   display: inline-flex;
   align-items: center;
@@ -334,12 +327,6 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-}
-
-.fpi-section-sub {
-  margin: -8px 0 18px;
-  color: var(--muted);
-  font-size: 14px;
 }
 
 /* --- Glisse Dot-Grid Preview Cards --- */
@@ -423,15 +410,6 @@ button {
   background: var(--bg);
 }
 
-.fpi-preview-foot {
-  margin-top: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 12px;
-  color: var(--muted);
-}
-
 /* --- Swatches --- */
 .fpi-swatches {
   display: inline-flex;
@@ -457,17 +435,6 @@ button {
   box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent);
 }
 
-.fpi-color-native {
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  border: 1px solid var(--line);
-  padding: 0;
-  background: none;
-  cursor: pointer;
-  overflow: hidden;
-}
-
 /* --- Sets Cards Grid --- */
 .fpi-sets-grid {
   display: grid;
@@ -487,9 +454,20 @@ button {
   transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
 }
 
+.fpi-set-card.clickable {
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
 .fpi-set-card:hover {
   border-color: var(--accent);
   background: var(--subtle);
+}
+
+.fpi-set-card.clickable:hover {
+  transform: translateY(-1px);
 }
 
 .fpi-set-head {
@@ -503,14 +481,6 @@ button {
   font-size: 15px;
   font-weight: 600;
   color: var(--fg);
-}
-
-.fpi-set-desc {
-  margin: 0;
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--muted);
-  flex: 1;
 }
 
 .fpi-set-samples {
@@ -568,16 +538,6 @@ button {
   align-items: center;
 }
 
-.fpi-browser-meta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 12px;
-  font-size: 13px;
-  color: var(--muted);
-}
-
 .fpi-icons-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(126px, 1fr));
@@ -614,12 +574,6 @@ button {
   outline-offset: 1px;
 }
 
-.fpi-icon-tile.selected {
-  border-color: var(--accent);
-  background: var(--accent-soft);
-  box-shadow: inset 0 0 0 1px var(--accent);
-}
-
 .fpi-tile-actions {
   position: absolute;
   top: 6px;
@@ -631,8 +585,7 @@ button {
 }
 
 .fpi-icon-tile:hover .fpi-tile-actions,
-.fpi-icon-tile:focus-within .fpi-tile-actions,
-.fpi-icon-tile.selected .fpi-tile-actions {
+.fpi-icon-tile:focus-within .fpi-tile-actions {
   opacity: 1;
 }
 
@@ -685,23 +638,8 @@ button {
   text-overflow: ellipsis;
 }
 
-.fpi-bulk-dock {
-  position: fixed;
-  left: 50%;
-  bottom: 20px;
-  transform: translateX(-50%);
-  z-index: 40;
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 6px 8px 6px 14px;
-  border-radius: 999px;
-  font-size: 13px;
-  font-weight: 500;
-}
-
 .fpi-empty-state {
-  padding: 52px 24px;
+  padding: 48px 24px;
   text-align: center;
   border: 1px dashed var(--line);
   border-radius: 14px;
@@ -709,26 +647,20 @@ button {
 }
 
 .fpi-empty-state h3 {
-  margin: 0 0 6px;
+  margin: 0 0 14px;
   font-size: 16px;
   font-weight: 600;
 }
 
-.fpi-empty-state p {
-  margin: 0 0 16px;
-  color: var(--muted);
-  font-size: 14px;
-}
-
 /* --- Icon Inspector Modal --- */
 .fpi-icon-modal {
-  --lg-modal-width: 860px;
+  --lg-modal-width: 780px;
 }
 
 .fpi-modal-grid {
   display: grid;
-  grid-template-columns: 280px minmax(0, 1fr);
-  gap: 24px;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 20px;
   align-items: start;
 }
 
@@ -739,7 +671,7 @@ button {
 }
 
 .fpi-modal-stage {
-  height: 220px;
+  height: 196px;
   border-radius: 14px;
   border: 1px solid var(--line);
   display: flex;
@@ -760,31 +692,10 @@ button {
   background-image: radial-gradient(circle, rgba(255, 255, 255, 0.14) 1px, transparent 1px);
 }
 
-.fpi-size-strip {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 8px;
-}
-
-.fpi-size-chip {
-  padding: 10px 6px;
-  border-radius: 10px;
-  border: 1px solid var(--line);
-  background: var(--subtle);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 6px;
-  font-family: 'Geist Mono', ui-monospace, monospace;
-  font-size: 11px;
-  color: var(--muted);
-}
-
 .fpi-modal-right {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
   min-width: 0;
 }
 
@@ -820,6 +731,18 @@ button {
   background: var(--subtle);
 }
 
+.fpi-docs-install-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--line);
+  font-family: 'Geist Mono', ui-monospace, monospace;
+  font-size: 13px;
+  color: var(--fg);
+}
+
 .fpi-code-pre {
   margin: 0;
   padding: 14px 16px;
@@ -833,12 +756,6 @@ button {
 .fpi-code-pre.wrap {
   white-space: pre-wrap;
   word-break: break-word;
-}
-
-.fpi-chip-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
 }
 
 .fpi-chip {

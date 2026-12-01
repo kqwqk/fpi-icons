@@ -11,10 +11,7 @@ interface IconModalProps {
   lang: Lang;
   size: number;
   color: string;
-  isSelected: boolean;
-  onToggleSelected: () => void;
   onCategoryClick: (catId: string) => void;
-  onKeywordClick: (keyword: string) => void;
   onClose: () => void;
 }
 
@@ -26,10 +23,7 @@ export function IconModal({
   lang,
   size,
   color,
-  isSelected,
-  onToggleSelected,
   onCategoryClick,
-  onKeywordClick,
   onClose,
 }: IconModalProps) {
   const t = getCopy(lang);
@@ -99,20 +93,6 @@ export function IconModal({
               { value: 'dark', label: t.modal.previewDark },
             ]}
           />
-
-          <div>
-            <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 6 }}>
-              {t.modal.sizeCompare}
-            </div>
-            <div className="fpi-size-strip">
-              {[16, 24, 32, 48].map((sz) => (
-                <div key={sz} className="fpi-size-chip" style={{ color }}>
-                  <IconGlyph icon={icon} size={sz} color={color} />
-                  <span>{sz}</span>
-                </div>
-              ))}
-            </div>
-          </div>
         </div>
 
         <div className="fpi-modal-right">
@@ -129,11 +109,7 @@ export function IconModal({
                 {lang === 'zh' ? category.zh : category.en}
               </button>
             )}
-            <span>{lang === 'zh' ? icon.en : icon.zh}</span>
-            <span>·</span>
             <code>{icon.slug}</code>
-            <span>·</span>
-            <code>{icon.componentName}</code>
           </div>
 
           <div className="fpi-modal-actions">
@@ -142,12 +118,6 @@ export function IconModal({
             </Button>
             <Button size="sm" variant="glass" onClick={() => downloadPngFile(icon, size, color)}>
               {t.modal.downloadPng}
-            </Button>
-            <Button size="sm" variant="glass" onClick={() => copyValue('slug', icon.slug)}>
-              {copiedKey === 'slug' ? t.browser.copied : t.modal.copySlug}
-            </Button>
-            <Button size="sm" variant="glass" onClick={onToggleSelected}>
-              {isSelected ? t.modal.removeFromCollection : t.modal.addToCollection}
             </Button>
           </div>
 
@@ -171,27 +141,6 @@ export function IconModal({
             <pre className="fpi-code-pre">
               <code>{snippets[codeTab]}</code>
             </pre>
-          </div>
-
-          <div>
-            <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 8 }}>
-              {t.modal.keywordsTitle}
-            </div>
-            <div className="fpi-chip-list">
-              {icon.keywords.map((kw) => (
-                <button
-                  key={kw}
-                  type="button"
-                  className="fpi-chip"
-                  onClick={() => {
-                    onKeywordClick(kw);
-                    onClose();
-                  }}
-                >
-                  {kw}
-                </button>
-              ))}
-            </div>
           </div>
         </div>
       </div>

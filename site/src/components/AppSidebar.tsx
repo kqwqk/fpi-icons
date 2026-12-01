@@ -138,7 +138,6 @@ export function AppSidebar({
               </svg>
             </span>
             <span>{t.brand}</span>
-            <span className="fpi-version-tag">v{catalog.version}</span>
           </button>
 
           <SidebarTrigger size="sm" aria-label={t.nav.toggleSidebar} />
@@ -249,8 +248,8 @@ export function AppSidebar({
 
       <SidebarFooter>
         <div className="fpi-sidebar-foot-text">
-          <span>FPI Icons · Fill</span>
-          <span className="mono">{catalog.total} SVGs</span>
+          <span>MIT</span>
+          <span className="mono">{catalog.total} SVG</span>
         </div>
       </SidebarFooter>
     </Sidebar>

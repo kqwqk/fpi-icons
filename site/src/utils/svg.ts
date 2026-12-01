@@ -1,4 +1,3 @@
-import JSZip from 'jszip';
 import type { IconItem } from '../types';
 
 export function buildSvgString(
@@ -59,14 +58,4 @@ export async function downloadPngFile(icon: IconItem, size: number, color: strin
     };
     img.src = url;
   });
-}
-
-export async function downloadSvgZip(icons: IconItem[], size: number, color: string) {
-  const zip = new JSZip();
-  for (const icon of icons) {
-    const svg = buildSvgString(icon, { size, color, withDimensions: true });
-    zip.file(`${icon.slug}.svg`, svg + '\n');
-  }
-  const blob = await zip.generateAsync({ type: 'blob' });
-  triggerDownload(blob, `fpi-icons-fill-${icons.length}.zip`);
 }

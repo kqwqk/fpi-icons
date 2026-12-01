@@ -23,7 +23,6 @@ export function SetsPage({ catalog, lang, onOpenSet, onSelectIcon }: SetsPagePro
     <main>
       <div className="fpi-article-header">
         <h1>{t.sets.title}</h1>
-        <p className="fpi-lead">{t.sets.subtitle}</p>
       </div>
 
       <div className="fpi-sets-grid">
@@ -36,11 +35,8 @@ export function SetsPage({ catalog, lang, onOpenSet, onSelectIcon }: SetsPagePro
             <div key={s.id} className="fpi-set-card">
               <div className="fpi-set-head">
                 <span className="fpi-set-title">{lang === 'zh' ? s.zh : s.en}</span>
-                <span className="fpi-pill mono">{t.sets.countLabel(s.icons.length)}</span>
+                <span className="fpi-pill mono">{s.icons.length}</span>
               </div>
-              <p className="fpi-set-desc">
-                {lang === 'zh' ? s.descriptionZh || s.description : s.description}
-              </p>
               <div
                 className="fpi-set-samples"
                 style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: 8 }}
