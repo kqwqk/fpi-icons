@@ -180,7 +180,7 @@ export function AppSidebar({
                         closeMobileIfNeeded();
                       }}
                     >
-                      {item.glyph && <IconGlyph icon={item.glyph} size={18} />}
+                      {item.glyph && <IconGlyph icon={item.glyph} size={18} style="line" />}
                       <span>{item.label}</span>
                     </SidebarMenuButton>
                     {item.badge !== undefined && <SidebarMenuBadge>{item.badge}</SidebarMenuBadge>}
@@ -207,7 +207,7 @@ export function AppSidebar({
                         closeMobileIfNeeded();
                       }}
                     >
-                      {glyph && <IconGlyph icon={glyph} size={18} />}
+                      {glyph && <IconGlyph icon={glyph} size={18} style="line" />}
                       <span>{lang === 'zh' ? cat.zh : cat.en}</span>
                     </SidebarMenuButton>
                     <SidebarMenuBadge>{catCounts[cat.id] || 0}</SidebarMenuBadge>
@@ -234,7 +234,7 @@ export function AppSidebar({
                         closeMobileIfNeeded();
                       }}
                     >
-                      {glyph && <IconGlyph icon={glyph} size={18} />}
+                      {glyph && <IconGlyph icon={glyph} size={18} style="line" />}
                       <span>{lang === 'zh' ? s.zh : s.en}</span>
                     </SidebarMenuButton>
                     <SidebarMenuBadge>{s.icons.length}</SidebarMenuBadge>
