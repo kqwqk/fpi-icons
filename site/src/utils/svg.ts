@@ -18,11 +18,13 @@ export function buildSvgString(
     withDimensions = true,
   } = options;
   const dims = withDimensions ? ` width="${size}" height="${size}"` : '';
-  const useLine = style === 'line' && Boolean(icon.lineBody);
-  if (useLine) {
+  const useLineStroke =
+    style === 'line' && Boolean(icon.lineBody) && icon.lineRenderMode !== 'fill';
+  if (useLineStroke) {
     return `<svg xmlns="http://www.w3.org/2000/svg"${dims} viewBox="${icon.viewBox}" fill="none" stroke="${color}" stroke-width="${strokeWidth}" stroke-linecap="round" stroke-linejoin="round">${icon.lineBody}</svg>`;
   }
-  return `<svg xmlns="http://www.w3.org/2000/svg"${dims} viewBox="${icon.viewBox}" fill="${color}">${icon.body}</svg>`;
+  const fillBody = style === 'line' && icon.lineBody ? icon.lineBody : icon.body;
+  return `<svg xmlns="http://www.w3.org/2000/svg"${dims} viewBox="${icon.viewBox}" fill="${color}">${fillBody}</svg>`;
 }
 
 export function triggerDownload(blob: Blob, filename: string) {

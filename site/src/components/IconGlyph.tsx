@@ -15,9 +15,11 @@ export function IconGlyph({
   style = 'fill',
   strokeWidth = 2.5,
 }: IconGlyphProps) {
-  const useLine = style === 'line' && Boolean(icon.lineBody);
+  const useLineStroke =
+    style === 'line' && Boolean(icon.lineBody) && icon.lineRenderMode !== 'fill';
+  const fillBody = style === 'line' && icon.lineBody ? icon.lineBody : icon.body;
 
-  if (useLine) {
+  if (useLineStroke) {
     return (
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -43,7 +45,7 @@ export function IconGlyph({
       viewBox={icon.viewBox}
       fill={color}
       aria-hidden="true"
-      dangerouslySetInnerHTML={{ __html: icon.body }}
+      dangerouslySetInnerHTML={{ __html: fillBody }}
     />
   );
 }

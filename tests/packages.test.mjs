@@ -191,6 +191,24 @@ describe('FPI Icons packages', async () => {
     expect(coreLine.Hospital).toBeDefined();
     expect(coreLine.Ai).toBeDefined();
 
+    // Chinese-character icons in /line reuse Fill paths directly with fill color support
+    const reactQuarantineLine = renderToStaticMarkup(
+      React.createElement(reactLine.QuarantineSite, { size: 24, color: '#0088FF' }),
+    );
+    expect(reactQuarantineLine).toContain('fill="#0088FF"');
+    expect(reactQuarantineLine).not.toContain('stroke="#0088FF"');
+
+    const coreNationalLineHtml = coreLine.renderIconToString(coreLine.StationNational, {
+      size: 24,
+      color: '#112233',
+    });
+    expect(coreNationalLineHtml).toContain('fill="#112233"');
+    expect(coreNationalLineHtml).not.toContain('stroke="#112233"');
+
+    const schoolLineSvg = fs.readFileSync(path.join(staticLineDir, 'school.svg'), 'utf8');
+    expect(schoolLineSvg).toContain('fill="currentColor"');
+    expect(schoolLineSvg).not.toContain('stroke="currentColor"');
+
     const reactCustomLine = renderToStaticMarkup(
       React.createElement(reactLine.Wind, { size: 28, color: '#0088FF', strokeWidth: 2, title: 'Wind' }),
     );

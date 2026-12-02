@@ -112,7 +112,10 @@ function buildStatic(iconsData, lineIconsData) {
   }
 
   for (const icon of lineIconsData) {
-    const lineSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${icon.lineBody}</svg>\n`;
+    const lineSvg =
+      icon.lineRenderMode === 'fill'
+        ? `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="currentColor">${icon.lineBody}</svg>\n`
+        : `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">${icon.lineBody}</svg>\n`;
     fs.writeFileSync(path.join(lineSvgOut, `${icon.slug}.svg`), lineSvg, 'utf8');
   }
 
@@ -187,11 +190,12 @@ export interface CreateIconOptions {
   }
 
   for (const icon of lineIconsData) {
+    const iconStyle = icon.lineRenderMode === 'fill' ? 'fill' : 'line';
     const payload = {
       name: icon.slug,
       componentName: icon.componentName,
       viewBox: '0 0 32 32',
-      style: 'line',
+      style: iconStyle,
       body: icon.lineBody,
     };
     fs.writeFileSync(
@@ -199,7 +203,7 @@ export interface CreateIconOptions {
       `export const name = ${JSON.stringify(payload.name)};\n` +
         `export const componentName = ${JSON.stringify(payload.componentName)};\n` +
         `export const viewBox = ${JSON.stringify(payload.viewBox)};\n` +
-        `export const style = 'line';\n` +
+        `export const style = ${JSON.stringify(iconStyle)};\n` +
         `export const body = ${JSON.stringify(payload.body)};\n` +
         `const icon = { name, componentName, viewBox, style, body };\n` +
         `export default icon;\n`,
@@ -210,7 +214,7 @@ export interface CreateIconOptions {
       `export declare const name: ${JSON.stringify(payload.name)};\n` +
         `export declare const componentName: ${JSON.stringify(payload.componentName)};\n` +
         `export declare const viewBox: "0 0 32 32";\n` +
-        `export declare const style: "line";\n` +
+        `export declare const style: ${JSON.stringify(iconStyle)};\n` +
         `export declare const body: string;\n` +
         `declare const icon: {\n  readonly name: typeof name;\n  readonly componentName: typeof componentName;\n  readonly viewBox: typeof viewBox;\n  readonly style: typeof style;\n  readonly body: typeof body;\n};\n` +
         `export default icon;\n`,
@@ -511,8 +515,9 @@ export function createReactIcon(displayName, elements, style = 'fill') {
   const lineLines = [`import { createReactIcon } from './createReactIcon.js';`];
   for (const icon of lineIconsData) {
     const els = icon.lineElements.map(([tag, attrs]) => [tag, toReactAttrs(attrs)]);
+    const reactStyle = icon.lineRenderMode === 'fill' ? 'fill' : 'line';
     lineLines.push(
-      `export const ${icon.componentName} = /* @__PURE__ */ createReactIcon(${JSON.stringify(icon.componentName)}, ${JSON.stringify(els)}, 'line');`,
+      `export const ${icon.componentName} = /* @__PURE__ */ createReactIcon(${JSON.stringify(icon.componentName)}, ${JSON.stringify(els)}, ${JSON.stringify(reactStyle)});`,
     );
   }
   const lineEntryPath = path.join(tmpSrc, 'line.js');
@@ -653,8 +658,9 @@ export function createVueIcon(name, elements, style = 'fill') {
 
   const lineLines = [`import { createVueIcon } from './createVueIcon.js';`];
   for (const icon of lineIconsData) {
+    const vueStyle = icon.lineRenderMode === 'fill' ? 'fill' : 'line';
     lineLines.push(
-      `export const ${icon.componentName} = /* @__PURE__ */ createVueIcon(${JSON.stringify(icon.componentName)}, ${JSON.stringify(icon.lineElements)}, 'line');`,
+      `export const ${icon.componentName} = /* @__PURE__ */ createVueIcon(${JSON.stringify(icon.componentName)}, ${JSON.stringify(icon.lineElements)}, ${JSON.stringify(vueStyle)});`,
     );
   }
   const lineEntryPath = path.join(tmpSrc, 'line.js');
@@ -733,6 +739,9 @@ function buildSiteCatalog(iconsData, lineIconsData, categories, sets) {
       };
       if (i.lineBody) {
         entry.lineBody = i.lineBody;
+        if (i.lineRenderMode === 'fill') {
+          entry.lineRenderMode = 'fill';
+        }
       }
       return entry;
     }),
@@ -754,13 +763,18 @@ async function main() {
     const hasLine = Array.isArray(icon.styles) && icon.styles.includes('line');
     let lineBody = null;
     let lineElements = null;
+    let lineRenderMode = null;
     if (hasLine) {
       const lineSvgPath = path.join(LINE_DIR, `${icon.slug}.svg`);
       const rawLineSvg = fs.readFileSync(lineSvgPath, 'utf8');
+      lineRenderMode =
+        rawLineSvg.includes('fill="currentColor"') && !/\bstroke=/i.test(rawLineSvg)
+          ? 'fill'
+          : 'stroke';
       lineBody = parseSvgBody(rawLineSvg);
       lineElements = parseElements(lineBody);
     }
-    return { ...icon, body, elements, lineBody, lineElements };
+    return { ...icon, body, elements, lineBody, lineElements, lineRenderMode };
   });
 
   const lineIconsData = iconsData.filter((i) => Boolean(i.lineBody));

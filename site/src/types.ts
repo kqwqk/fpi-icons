@@ -31,6 +31,7 @@ export interface IconItem {
   viewBox: string;
   body: string;
   lineBody?: string;
+  lineRenderMode?: 'stroke' | 'fill';
 }
 
 export interface CatalogData {

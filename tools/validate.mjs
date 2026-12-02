@@ -143,8 +143,36 @@ function main() {
         }
       }
 
+      let fillReusedLineCount = 0;
       for (const file of lineFiles) {
         const content = fs.readFileSync(path.join(LINE_DIR, file), 'utf8');
+        const isFillReuse = content.includes('fill="currentColor"') && !/\bstroke=/i.test(content);
+        if (isFillReuse) {
+          fillReusedLineCount++;
+          const fillPath = path.join(FILL_DIR, file);
+          if (!fs.existsSync(fillPath) || fs.readFileSync(fillPath, 'utf8') !== content) {
+            errors.push(`line/${file}: fill-reused glyph must match fill/${file} verbatim`);
+          }
+          if (!content.includes('xmlns="http://www.w3.org/2000/svg"')) {
+            errors.push(`line/${file}: missing canonical xmlns`);
+          }
+          if (!content.includes('viewBox="0 0 32 32"')) {
+            errors.push(`line/${file}: viewBox must be "0 0 32 32"`);
+          }
+          if (/\bid=/i.test(content)) {
+            errors.push(`line/${file}: forbidden id attribute`);
+          }
+          if (/<(mask|clipPath|style|script|image)\b/i.test(content)) {
+            errors.push(`line/${file}: forbidden element (<mask>/<clipPath>/<style>/<script>/<image>)`);
+          }
+          if (/#[0-9a-f]{3,8}|rgb\(/i.test(content)) {
+            errors.push(`line/${file}: hardcoded color detected`);
+          }
+          if (!/<(path|circle|rect|polygon|polyline|ellipse)\b/i.test(content)) {
+            errors.push(`line/${file}: missing vector geometry`);
+          }
+          continue;
+        }
         if (!content.includes('xmlns="http://www.w3.org/2000/svg"')) {
           errors.push(`line/${file}: missing canonical xmlns`);
         }
@@ -186,6 +214,13 @@ function main() {
         if (strippedBody.length > 0) {
           errors.push(`line/${file}: unexpected bare text or unclosed nodes: ${strippedBody.slice(0, 60)}`);
         }
+      }
+      if (errors.length === 0) {
+        const strokeCount = lineFiles.length - fillReusedLineCount;
+        console.log(
+          `Validation passed: ${icons.length} fill icons, ${expectedLineSlugs.size} line icons (${strokeCount} stroke, ${fillReusedLineCount} fill-reused), ${categories.length} categories, ${sets.length} sets (0 errors).`,
+        );
+        return;
       }
     }
   }
