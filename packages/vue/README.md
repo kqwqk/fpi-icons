@@ -1,6 +1,6 @@
 # fpi-icons-vue
 
-Monochrome Vue 3 components for **FPI Icons** (420 fill icons, 326 line icons).
+Monochrome Vue 3 components for **FPI Icons** (420 fill icons, 420 line icons).
 
 ```vue
 <script setup>

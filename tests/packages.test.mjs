@@ -133,7 +133,8 @@ describe('FPI Icons packages', async () => {
 
   it('maintains /line subpath export parity and stroke rendering across packages', async () => {
     const lineMetaIcons = metaIcons.filter((i) => Array.isArray(i.styles) && i.styles.includes('line'));
-    expect(lineMetaIcons.length).toBe(326);
+    expect(lineMetaIcons.length).toBe(420);
+    expect(lineMetaIcons.length).toBe(metaIcons.length);
 
     const coreLine = await import('../packages/core/dist/line/index.js');
     const reactLine = await import('../packages/react/dist/line/index.js');
@@ -184,6 +185,11 @@ describe('FPI Icons packages', async () => {
     const reactTankLine = renderToStaticMarkup(React.createElement(reactLine.StorageTank, { size: 24 }));
     expect(reactTankLine).toContain('stroke="currentColor"');
     expect(coreLine.TrafficLight).toBeDefined();
+
+    const reactAdminLine = renderToStaticMarkup(React.createElement(reactLine.AdminDivision, { size: 24 }));
+    expect(reactAdminLine).toContain('stroke="currentColor"');
+    expect(coreLine.Hospital).toBeDefined();
+    expect(coreLine.Ai).toBeDefined();
 
     const reactCustomLine = renderToStaticMarkup(
       React.createElement(reactLine.Wind, { size: 28, color: '#0088FF', strokeWidth: 2, title: 'Wind' }),
