@@ -53,11 +53,9 @@ export function TopUtilityBar({
         ? t.nav.home
         : tab === 'icons'
           ? t.nav.icons
-          : tab === 'sets'
-            ? t.nav.sets
-            : tab === 'docs'
-              ? t.nav.docs
-              : t.nav.skill;
+          : tab === 'docs'
+            ? t.nav.docs
+            : t.nav.skill;
 
   return (
     <header className="site-bar">

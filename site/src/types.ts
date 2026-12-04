@@ -1,6 +1,6 @@
 export type Lang = 'zh' | 'en';
 export type Theme = 'light' | 'dark';
-export type PageTab = 'home' | 'icons' | 'sets' | 'docs' | 'skill';
+export type PageTab = 'home' | 'icons' | 'docs' | 'skill';
 export type IconStyle = 'fill' | 'line';
 
 export interface Category {

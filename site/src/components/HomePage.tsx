@@ -173,9 +173,6 @@ export function HomePage({
       <section className="fpi-section">
         <div className="fpi-section-title">
           <span>{t.hero.setsHeading}</span>
-          <Button size="sm" variant="glass" onClick={() => onNavigate('sets')}>
-            {t.hero.viewAllSets} →
-          </Button>
         </div>
 
         <div className="fpi-sets-grid">

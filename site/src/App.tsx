@@ -5,7 +5,6 @@ import { DocsPage } from './components/DocsPage';
 import { HomePage } from './components/HomePage';
 import { IconModal } from './components/IconModal';
 import { IconsBrowser } from './components/IconsBrowser';
-import { SetsPage } from './components/SetsPage';
 import { SkillPage } from './components/SkillPage';
 import { TopUtilityBar } from './components/TopUtilityBar';
 import { getCopy } from './i18n';
@@ -32,7 +31,7 @@ export function App() {
   const [tab, setTab] = useState<PageTab>(() => {
     const p = new URLSearchParams(window.location.search);
     const t = p.get('tab');
-    if (t === 'icons' || t === 'sets' || t === 'docs' || t === 'skill' || t === 'home') return t;
+    if (t === 'icons' || t === 'docs' || t === 'skill' || t === 'home') return t;
     if (p.get('icon') || p.get('set') || p.get('cat')) return 'icons';
     return 'home';
   });
@@ -175,7 +174,7 @@ export function App() {
           onGoHome={() => handleNavigate('home')}
         />
 
-        <div className={`fpi-main ${tab === 'icons' || tab === 'sets' ? 'wide' : ''}`}>
+        <div className={`fpi-main ${tab === 'icons' ? 'wide' : ''}`}>
           {tab === 'home' && (
             <HomePage
               catalog={catalog}
@@ -201,15 +200,6 @@ export function App() {
               onSetChange={setSelectedSet}
               previewColor={previewColor}
               previewSize={previewSize}
-              onSelectIcon={(ic) => setActiveIconSlug(ic.slug)}
-            />
-          )}
-
-          {tab === 'sets' && (
-            <SetsPage
-              catalog={catalog}
-              lang={lang}
-              onOpenSet={(setId) => handleNavigate('icons', { setId })}
               onSelectIcon={(ic) => setActiveIconSlug(ic.slug)}
             />
           )}

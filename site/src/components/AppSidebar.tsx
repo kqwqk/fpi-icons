@@ -113,7 +113,6 @@ export function AppSidebar({
   const navOverview: { id: PageTab; label: string; glyph?: IconItem; badge?: number }[] = [
     { id: 'home', label: t.nav.home, glyph: pickGlyph('home') },
     { id: 'icons', label: t.nav.icons, glyph: pickGlyph('search'), badge: catalog.total },
-    { id: 'sets', label: t.nav.sets, glyph: pickGlyph('kanban-board'), badge: catalog.sets.length },
     { id: 'docs', label: t.nav.docs, glyph: pickGlyph('study-base') },
     { id: 'skill', label: t.nav.skill, glyph: pickGlyph('ai') },
   ];
